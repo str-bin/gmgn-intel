@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-05-trenches-x-card",
+  "date": "2026-12-05",
+  "datetime": "2026-12-05T13:22:14+08:00",
+  "category": "功能",
+  "title": "官方宣布战壕上线 X Card：带 X 链接的代币可在卡片上直接看到推文、主页或社区，不必再悬停",
+  "summary": "2026-12-05 13:22 Asia/Shanghai，官方 @gmgnai 发文「⚡️ GMGN Update / X Card - Skip the hover, see tweets」：在战壕里，带 X 链接的代币会把推文、主页或社区直接展示在卡片上，不用再悬停，叙事一眼就能看清。试用入口指向 https://gmgn.ai。\n官方配图标题为「X Card — Skip the hover, see tweets」，标注 GMGN // TRENCHES、2026.12。图中是战壕代币列表：代币行可见 @handle（示例 @ElonMusk），并以内嵌 X 卡片展开一条推文（示例为 Elon Musk 的推文，含配图与中文翻译），左侧有绿色 X CARD 标记；列表仍保留市值、成交、持仓和买卖按钮。\n官方在该帖下尚未回复。评论区目前主要是称赞，没有官方补充说明。@gmgnapp001 与 @haze0x 本窗口无新帖。\n【已有】\n• 官方宣布战壕已上线 X Card\n• 带 X 链接的代币可在卡片上直接展示对应推文、主页或社区，不必再悬停查看\n• 官方配图显示战壕列表内嵌 X 推文卡片，代币行可露出 @handle，并有绿色 X CARD 标记\n• 试用入口为 gmgn.ai（指向网站首页/战壕）\n【在推】\n• 把推文/主页/社区叙事直接做到战壕扫盘卡片上，降低「先悬停再看叙事」的操作成本\n• 用一眼可见的社交内容帮助判断新盘叙事\n【要做】\n• App / Telegram / CLI 是否同步未说明，目前只看到网页战壕配图\n• 官方写的是可展示「post, profile or community」，但未说明如何切换、默认展示哪一种、是否只取最新一条推文\n• 哪些代币会出 X Card（仅「带 X 链接」），链接从代币社交资料还是提及推文来，未细说\n• 展示延迟、选帖规则与误挂风险官方未说明\n• 官方尚未在帖下补充更多细节",
+  "source_url": "https://x.com/gmgnai/status/2129083908461588917",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://gmgn.ai"
+  ],
+  "collected_at": "2026-12-05T15:12:28+08:00"
+}

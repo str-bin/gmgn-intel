@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-16-deposit-rewards-first-deposit-match",
+  "date": "2026-12-16",
+  "datetime": "2026-12-16T19:55:30+08:00",
+  "category": "功能",
+  "title": "官方宣布 Deposit Rewards 在 GMGN App 上线：首充最高匹配 50 USDC（12-15「First deposit matched ?」预告落地）",
+  "summary": "2026-12-16 19:55:30 Asia/Shanghai（晚于当日 15:10:18 扫描），官方 App 号 @gmgnapp001 发文「Get your deposit doubled 🎁 / Deposit Rewards is live on GMGN App. / Get up to 50 USDC on your first deposit. / Card, Apple Pay and more, from $30.」，链接到活动页 https://gmgn.ai/activities/deposit-rewards。配图写「Make your first deposit. We'll match it — Up to 50 USDC」，与 12-15 22:07 的「First deposit matched ?」COMING SOON 预告对应，即该预告已正式上线。\n随后 19:59 官方在帖下连发 3 条规则（UTC 时间）：\n• 玩法：在 App 入金 $30+；入金后 7 天内任意 4 天每天交易 $100+（买卖都算）；每个交易日次日发放奖励，比例依次 20% / 20% / 20% / 40%。\n• 对象：面向美国、澳大利亚、瑞士、挪威及 17 个欧盟国家，且从未在 GMGN 入金或交易过的账户；部分老用户也会在 App 内看到特别优惠。\n• 时间与限制：首次入金需在 12-16 00:00 至 12-22 23:59 UTC（即 12-16 08:00 至 12-23 07:59 UTC+8）之间完成，首充后 24 小时内的追加充值也计入；奖励预算用完即止。4 笔奖励全部发放前，提现、转出到外部地址或导出私钥会取消剩余奖励。\n活动页为前端渲染，静态抓取未取到规则正文。评论区多为用户询问所在国家是否开放（印尼、印度、巴西、孟加拉、拉美等）或抱怨仅限部分国家，官方在评论区没有补充回复。\n【已有】\n• GMGN App 上线 Deposit Rewards（首充匹配）：首次入金最高匹配 50 USDC\n• 入金渠道包括银行卡、Apple Pay 等，门槛 $30 起\n• 奖励不是一次到账：入金后 7 天内任意 4 天各交易 $100+（买卖都算），次日按 20% / 20% / 20% / 40% 分 4 次发放\n• 限地区（美国、澳大利亚、瑞士、挪威及 17 个欧盟国家）、限从未入金或交易过的新账户；部分老用户在 App 内有特别优惠\n• 活动窗口 12-16 00:00 至 12-22 23:59 UTC；首充后 24 小时内追加充值计入；预算用完即止\n• 4 笔奖励发完前提现 / 转出到外部地址 / 导出私钥，取消剩余奖励\n【在推】\n• 用首充匹配补贴拉新用户入金，并用「7 天内 4 个交易日」的分期发放把入金用户转成持续交易用户；与招聘中「下载 → 注册 → 入金 → 首单」转化漏斗方向一致\n【要做】\n• 匹配比例（是否 1:1 翻倍）、奖励以何种形式发放（USDC 还是交易金）、能否提现，官方帖文未说明\n• 部分老用户的「特别优惠」内容未公布\n• 网页端是否同步、活动结束后是否常态化，未说明",
+  "source_url": "https://x.com/gmgnapp001/status/2133169141083406807",
+  "source_label": "X @gmgnapp001",
+  "related_urls": [
+    "https://x.com/gmgnapp001/status/2133170041533370761",
+    "https://x.com/gmgnapp001/status/2133170107564364040",
+    "https://x.com/gmgnapp001/status/2133170160873926972",
+    "https://gmgn.ai/activities/deposit-rewards",
+    "https://pbs.twimg.com/media/HZqIrv5a0AA-A_3.jpg",
+    "https://x.com/gmgnapp001/status/2132839934876955040"
+  ],
+  "collected_at": "2026-12-17T09:07:06+08:00"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-11-25-clans-web-live",
+  "date": "2026-11-25",
+  "datetime": "2026-11-25T21:52:56+08:00",
+  "category": "功能",
+  "title": "Clans / 战队上线 GMGN Web：网页端战队榜 + 实时战队 PnL，免费开放战队申请",
+  "summary": "2026-11-25 15:13 Asia/Shanghai，@gmgnapp001 宣布「Clans are now live on GMGN Web」：在浏览器里即可看 Clan Leaderboard（战队榜），点进任一战队查看 PnL、Top 代币与成员；当前榜首 WASTED WHALES +$25.81K PnL。21:52 官方 @gmgnai 正式发文「GMGN Clans Are Live」：战队实时 PnL、持仓、交易动态与喊单（token calls），一起冲榜；并宣布战队申请免费开放（Google Form）。此前 11-10 Clans 以 App/战队主页口径上线，本次是 Web 端全面开放 + 官方号正式公告。\n【已有】\n• Web 端战队榜（Clan Leaderboard），支持 1d/7d 等周期、按链（如 SOL）查看\n• 战队详情页：实时战队 PnL、持仓、交易动态、成员、Top 代币、喊单\n• 免费战队申请入口（表单审核后开通）\n【在推】\n• 战队冲榜/排行运营（官方点名榜首战队），把 KOL/社群交易群搬进终端\n【要做】\n• 观察战队内跟单/一键跟战队、战队专属奖励或积分是否跟进；「加入战队」自助能力是否补齐",
+  "source_url": "https://x.com/gmgnai/status/2125588551731683695",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://x.com/gmgnapp001/status/2125487991682646221",
+    "https://gmgn.ai/clan/01M6ZVA93Q9KAE0K9RX6CAG9PK?period=7d&chain=sol",
+    "https://forms.gle/MpwhhdZ6y2buqMY87"
+  ],
+  "collected_at": "2026-11-26T09:05:17+08:00"
+}

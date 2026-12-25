@@ -1,0 +1,16 @@
+{
+  "id": "feat-2026-11-09-elysium-live",
+  "date": "2026-11-09",
+  "datetime": "2026-11-09T21:08:07+08:00",
+  "category": "功能",
+  "title": "Elysium 链已上线：GMGN Web/App 可交易新币（Hyperliquid L2）",
+  "summary": "相对 2026-11-04「Day-1 预告 / 【在推】」：主网窗口日当晚官方确认 LIVE。@gmgnai（2026-11-09 21:08 Asia/Shanghai）：「GMGN is now live on @Enter_Elysium」并引导交易；@gmgnapp001（21:23）：「Elysium is live on the GMGN app. The Hyperliquid L2, tradable from day one.」深链落地页 https://gmgn.ai/?chain=elysium。\n【已有】\n• Elysium 链交易/发现已 live（Web + App），可交易链上新币\n• 口径对标此前 Arc / Robinhood 的首日接入，现已从预告兑现\n【在推】\n• gmgn.ai/llms.txt 仍列 6 链（Solana/ETH/Base/BSC/Monad/Tron），尚未写入 Elysium；文档更新页仍只指向 X Highlights + 站内 Feature Updates\n【要做】\n• 核对战壕/买卖/跟单/安全检查在 Elysium 的覆盖范围与 Gas（HYPE）体验；观察是否补进 llms.txt / 正式文档",
+  "source_url": "https://x.com/gmgnai/status/2119779066341655035",
+  "source_label": "X @gmgnai + @gmgnapp001",
+  "related_urls": [
+    "https://x.com/gmgnapp001/status/2119782960107024839",
+    "https://gmgn.ai/?chain=elysium",
+    "https://x.com/gmgnai/status/2117995870704869879"
+  ],
+  "collected_at": "2026-11-10T09:10:22+08:00"
+}

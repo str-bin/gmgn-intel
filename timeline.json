@@ -1,14 +1,731 @@
 [
   {
-    "id": "d35713063c9f735e",
-    "date": "2026-11-09",
-    "datetime": "2026-11-09T12:00:00+08:00",
+    "id": "4e36446e95ad939b",
+    "date": "2026-12-25",
+    "datetime": "2026-12-25T12:00:00+08:00",
     "category": "招聘",
     "title": "招聘信号汇总：GMGN 正在加码的产品能力",
     "summary": "从全量 JD 抽出的产品方向（不以岗位名为中心）：Web 高频 Meme/热点交易产品化；跨链资产兑换 + Gas 代付；自建 Launchpad；EVM 聚合路由扩 DEX/发射台；多链数据采集；交易后端低延迟高并发；App 社交社区（喊单/关注/Feed/信誉）；下载→首单转化漏斗；买卖/跟单/限价/K 线迭代；热门榜人工 curation；战壕出币再压延迟。\n【要做/从招聘推断｜总览】\n• Web 高频 Meme/热点交易产品化 — 例：链上新玩法监控与机制拆解→产品方案\n• 跨链资产兑换 + 高并发 Gas 代付 — 例：跨链请求处理：源链入金识别 → 目标链执行 → 结算状态跟踪\n• 自建 Launchpad（Bonding Curve 发射台） — 例：Bonding Curve 定价合约\n• EVM 聚合路由扩容（新 DEX / 新发射台） — 例：流动性池发现 + 交易构建\n• 多链数据采集与协议解析 — 例：新增 EVM 链与 Solana 生态采集（节点、区块、日志、下游链路）\n• 链上交易后端：更低延迟、更高并发、更稳故障恢复 — 例：慢查询/锁竞争/内存优化，降高峰延迟\n• 工具 → 社交交易社区（喊单/关注/Feed/信誉） — 例：喊单、关注与追踪、信息流、个人主页、榜单迭代\n• App 下载→注册→入金→首单转化与召回 — 例：下载→注册→入金→首笔交易全漏斗\n• App 交易体验：买卖 / 跟单 / K 线 / 限价单 — 例：买卖、跟单、行情 K 线、限价单需求与体验升级\n• 跨链热门 MEME 榜人工 curation — 例：全链热门 MEME 第一时间发现与榜单 curation\n• 战壕出币再压延迟 + 百倍流量基建 — 例：可扛百倍流量的交易/行情基础设施",
     "source_url": "https://gmgn.ai/blog/zh-cn/careers/",
     "source_label": "Careers 汇总",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
+  },
+  {
+    "id": "2026-12-25-ink-chain-live",
+    "date": "2026-12-25",
+    "datetime": "2026-12-25T01:23:29+08:00",
+    "category": "功能",
+    "title": "官方 @gmgnai 宣布 GMGN 已在 Ink 链上线：可交易 Ink 上的新代币，入口 gmgn.ai/?chain=ink；网页前端同步把 USDC 钱包支持链加上 Ink，并新增 InkySwap 等 DEX 名称",
+    "summary": "2026-12-25 01:23:29 Asia/Shanghai，官方 @gmgnai 发文：「GMGN is now live on @inkonchain 🟣 / Trade new tokens on Ink / Start trading 👉🏻 https://gmgn.ai/?chain=ink」（https://x.com/gmgnai/status/2136150786631770193）。配图为 GMGN × INK，底部「NOW LIVE」。此前官方对 Ink 只回复过「Soon! Ing ink」「soon」，以及 Haze「我们在做2.0升级，所以接链有点麻烦。不过也在接了。」，均未宣布上线；12-24 19:18:34 @gmgnai 仍回复询问 Ink 的用户「soon」。本次是首次正式宣布 Ink 上线。\n网页前端对照：本次扫描 build id 由 wZyr9QOjfgJ9rUJUnf8LZ 变为 pyKq2cgHLLAycISv4slsY，构建标记由 20261224-2453-main-7b4b286b 变为 20261224-2490-main-1b77fb90，路由无增减。i18n 无新增键，仅 2 条 USDC 钱包文案改动：支持链由「SOL, BSC, ETH, Base, Robinhood」改为「SOL, BSC, ETH, Base, Robinhood, Ink」（中/英/繁等语言同步）。代码新增网络枚举 Ink，并把它和 Avalanche、Elysium 一起列入 toDexNetwork 不识别的网络集合。池子/交易所显示名新增 Calamari V4、DyorSwap V2、InkySwap V2、Squidswap V2、Tsunami V3、Velodrome，Aerodrome 计数增加。docs、llms.txt、博客未同步写明 Ink。\n评论区有用户表示 App 看不到 Ink，也有人在公告后仍询问何时接入，开放范围未获官方补充。\n【已有】\n• GMGN 已支持 Ink 链，官方称可交易 Ink 上的新代币\n• 入口：https://gmgn.ai/?chain=ink\n• 网页 USDC 钱包文案的支持链新增 Ink\n• 前端新增 Ink 相关交易所显示名，如 InkySwap V2、Squidswap V2、Tsunami V3\n【在推】\n• 把此前多次「soon / 也在接了」的 Ink 链正式接入多链 Meme 交易\n• USDC 钱包跨链交易范围扩展到 Ink\n【要做】\n• 官方未说明 App / Telegram / Agent API 是否同步支持；有用户反馈 App 看不到\n• Ink 上支持哪些发射平台、交易类型（买卖、限价、跟单）官方未逐项说明\n• docs 与 llms.txt 尚未列出 Ink",
+    "source_url": "https://x.com/gmgnai/status/2136150786631770193",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://gmgn.ai/?chain=ink",
+      "https://gmgn.ai/?build=pyKq2cgHLLAycISv4slsY"
+    ],
+    "collected_at": "2026-12-25T09:12:28+08:00"
+  },
+  {
+    "id": "2026-12-24-mobile-perps-closed-beta",
+    "date": "2026-12-24",
+    "datetime": "2026-12-24T21:01:43+08:00",
+    "category": "功能",
+    "title": "官方 @gmgnapp001 宣布 GMGN App 永续合约进入手机端封闭测试：Discover → Perps，可在 App 内看合约列表并开多/开空；Haze 称需在苹果商店更新 iOS App，目前为测试阶段",
+    "summary": "2026-12-24 21:01:43 Asia/Shanghai，官方 @gmgnapp001 发文：「GMGN Perps is now in closed beta on mobile! / Hunt memes. Trade perps. All in one app. / Go long or short, wherever you are. / 📱 GMGN App → Discover → Perps」（https://x.com/gmgnapp001/status/2136084908447805905）。配图/动图标注「GMGN APP」「PERPS CLOSED BETA」。画面中 Discover 页有 Watchlist / Tokens / Perps 三个标签，Perps 列表展示 BTC 40x、ETH 25x、BNB 10x、UNI 10x、AAVE 10x 及价格与 24h 涨跌；进入 BTC/USDC 40x 后有价格、涨跌幅、24h Turnover、K 线周期 15m / 1H / 4H / 1D / 1W / More、成交量，底部按钮 Buy/Long 与 Sell/Short。\n2026-12-24 21:03:54 @haze0x 引用该帖：「在苹果商店更新你的IOS APP。你就可以在手机端交易合约了。目前是一个测试阶段，还有一些体验做的不够好，我们正在快速改进。没有圣诞节。冲！」（https://x.com/haze0x/status/2136085458161738133）。21:14:39 @gmgnapp001 回复 Haze「Trade perps, hunt memes, all in gmgn app」；21:36:32 回复 @Velio_xyz「perp is in」。用户问「No android yet?」，Haze 21:30:59 回复「sooon」，安卓尚未确认上线。\n网页永续合约 2026-12-02 已收录上线（Futures, Powered by Velio）。本次是官方首次宣布手机 App 内的合约封闭测试，不是网页合约本身的新上线。\n【已有】\n• GMGN App 永续合约进入封闭测试，入口 Discover → Perps\n• 手机端可浏览合约列表（画面含 BTC 40x、ETH 25x、BNB / UNI / AAVE 10x）并进入交易页，提供 Buy/Long 与 Sell/Short\n• Haze 说明需在苹果商店更新 iOS App 后才能在手机端交易合约，并称目前是测试阶段\n• 网页端永续合约此前已上线\n【在推】\n• 把刷 Meme 和交易合约放进同一个 App，手机上随时开多或开空\n• 先以封闭测试放出 iOS，再改进体验\n【要做】\n• 封闭测试的开放范围、何时公测，官方未说明\n• 安卓：用户询问后 Haze 只回复「sooon」，未宣布上线\n• 杠杆上限、费率、强平规则在手机端是否与网页一致，官方未说明\n• iOS 商店页本次仍为 3.3.7（2026-12-21），更新说明仍是 Bug fixes and stability improvements，商店文案未体现合约封闭测试",
+    "source_url": "https://x.com/gmgnapp001/status/2136084908447805905",
+    "source_label": "X @gmgnapp001",
+    "related_urls": [
+      "https://x.com/haze0x/status/2136085458161738133",
+      "https://x.com/gmgnapp001/status/2136088162355331582",
+      "https://x.com/gmgnapp001/status/2136093672412463377"
+    ],
+    "collected_at": "2026-12-25T09:12:28+08:00"
+  },
+  {
+    "id": "2026-12-24-web-build-callout-hold-rate-clanker-fee-perps-cancel-all-flap-charity",
+    "date": "2026-12-24",
+    "datetime": "2026-12-24T15:10:21+08:00",
+    "category": "功能",
+    "title": "网页前端新构建出现：战壕新增「喊单持仓」占比指标；Cooking 的 Clanker 发币新增税率、手续费收款钱包（最多 7 个）与自定义出资币；合约新增「一键撤单」和一键全平「同时撤销未成交订单」及撤单/平仓结果提示；公益代币标签扩展到 Flap 慈善代币（前端发现，官方未公告）",
+    "summary": "2026-12-24 下午扫描发现 gmgn.ai 网页前端构建更新：build id 由 nvMq4mfs71VQTCWo0GP4_ 变为 wZyr9QOjfgJ9rUJUnf8LZ，构建标记由 20261223-2420-main-bba12811 变为 20261224-2453-main-7b4b286b（即 12-24 的构建）。新增路由 /twitterbind/start（GO 个人页绑定 X 的起始页，属已有 X 绑定流程）。i18n 新增 23 条文案（en / 简中 / 繁中），另有合约内联文案约 46 条。官方 X、博客、docs 均未公告这些变化。\n1）战壕「喊单持仓」：新增字段 callout_hold_rate，中文「喊单持仓」，英文标签「Callouts」、悬浮标题「Holdings of callers / 喊单持仓」。位于战壕自定义显示的「审计」分组，排在「DEV 持仓」之后，与 Top10、DEV、老鼠仓、捆绑、狙击等持仓占比并列，以百分比徽标展示，超过阈值高亮；默认显示，可在自定义里开关；旧的自定义配置会自动把该字段插到 DEV 持仓之后。悬浮可查看喊单人数/喊单持仓详情（复用喊单人数悬浮组件）。部分链或 hubV2 条件下才显示。\n2）Cooking × Clanker 发币配置：新增一组 clanker_* 文案：「买卖税率需在 1%–10% 之间」「选填，留空默认发币钱包」「该地址不可作为手续费收款地址」「收款地址不能与出资币合约地址相同」「每个钱包的分配比例需大于 0%」「最多支持 7 个收款钱包」「发币费：{amount} {symbol}」「该代币暂不可作为 Clanker 出资币」「请输入有效的 Base 合约地址」「当前没有可用的建池报价币」。代码新增 Clanker 手续费收款钱包列表、分配比例、自定义出资币校验（clanker-quote-check）和发币费展示。另新增通用发币预检错误文案：当前链暂不支持发币、图片不可用或格式不支持、代币名称或符号超出长度限制、税费或分红参数不合法、当前计价币不支持兑换所选分红代币、预检服务繁忙、发币订单已提交但链上确认耗时较长等。Clanker 此前已是 Cooking 支持的发射平台，本次是补上税率 / 手续费分配 / 出资币等配置。\n3）合约（Perpetual）：新增「一键撤单」（Cancel All）：确认弹窗「确认撤销以下共 N 笔委托订单？」，可按限价委托、条件委托、策略委托分类撤销；条件委托数量变化时提示「条件委托数量已更新为 N 笔，请再次确认」。一键全平新增选项「同时撤销 N 笔未成交订单」（限价单/条件单/未完成策略单），休市币对的未成交订单会跳过撤销。新增操作结果提示：撤单未完成（仍有 N 笔未撤销，按限价/条件/策略列出）、「平仓未完成」（一键全平未全部完成，仍有 N 个仓位未平仓，可确认平仓/重试，余仓待查询）、「市价平仓未完全成交」（部分成交/未成交、剩余数量，可「继续市价平仓」，触发最大滑点保护提示）、TWAP 策略 / 追价单「已执行完成 / 已终止」及终止原因、查看订单历史；另有「委托数据可能已过期」提示和「暂时无法获取可减少金额」。一键全平本身此前已有。\n4）公益代币标签扩展：原有 BSC 公益代币标签（币安慈善代币 / Giggle 慈善代币，12-10 已收录）之外，新增「慈善代币」（Charity Token）标签，说明「税费收入捐给慈善机构，用于公益事业」；判定为代币是金库（is_vault）且金库工厂地址在该链的 flapCharityVaultFactories 列表中。\n5）其他小改动：「额外优先费(Gwei)」去掉「(Gwei)」；监控页金额「最低($)/最高($)」改为「Min($)/Max($)」；新增合约下单区横幅位 velio_trade_order_banner；图表工具栏样式调整。\n【已有】\n• 战壕代币卡片新增「喊单持仓」占比：喊单者合计持仓比例，位于审计指标区、DEV 持仓之后，可自定义开关\n• Cooking 在 Clanker 发币时可设置买卖税率（1%–10%）、手续费收款钱包（最多 7 个，按比例分配，留空默认发币钱包）、自定义 Base 出资币，并显示发币费\n• 合约新增「一键撤单」，可按限价 / 条件 / 策略委托批量撤销；一键全平时可勾选同时撤销未成交订单\n• 合约撤单、平仓、策略单的结果提示更完整：未完成时列出剩余数量并可重试 / 继续市价平仓\n• 公益代币标签新增 Flap 慈善代币「慈善代币」\n【在推】\n• 用喊单者持仓占比衡量喊单的真实分量，配合 K 线喊单标记过滤\n• 发币工具补齐 Base 上 Clanker 的税费与收益分配配置\n• 合约批量操作（全撤、全平）的可控性和失败反馈\n【要做】\n• 均为网页前端代码发现，官方未公告，是否已对所有用户开放、App 是否同步未知\n• 「喊单持仓」的统计口径（哪些喊单者计入）和支持的链未说明",
+    "source_url": "https://gmgn.ai/?build=wZyr9QOjfgJ9rUJUnf8LZ",
+    "source_label": "gmgn.ai 网页前端构建",
+    "related_urls": [],
+    "collected_at": "2026-12-24T15:10:21+08:00"
+  },
+  {
+    "id": "2026-12-24-kline-markers-callout-filter-holdings-followers",
+    "date": "2026-12-24",
+    "datetime": "2026-12-24T12:27:09+08:00",
+    "category": "功能",
+    "title": "官方 @gmgnai 宣传 K 线喊单标记新增「Callout Filter」：在 Display → Markers 按喊单持仓（$）和喊单粉丝数设置区间，过滤 $0 持仓、低粉丝的垃圾喊单标记",
+    "summary": "2026-12-24 12:27:09 Asia/Shanghai 官方 @gmgnai 引用自家 Callout Radar 宣传帖：「🧹 $0 holdings, 5 followers — why are they still on your chart? Filter spam callouts on GMGN by min holdings & followers (Display → Markers).」\n配图标注「NEW · K-LINE MARKERS」，标题「Filter Out Spam Callouts. Only real signals on your chart.」，说明「Clear K-line noise by filtering callers on real skin in the game and audience size」：\n• Callout Holdings ($)：Cut zero-skin-in-the-game shillers（按喊单者持仓金额过滤）\n• Callout Followers：Block burner & low-follower spam（按喊单者粉丝数过滤小号/低粉刷屏）\n• Cleaner K-Line：Spot high-conviction entries fast\n路径：Display → Markers → Callout Filter；截图中 Display 菜单的 Markers 面板里有「Callout Holdings ($)」「Callout Followers」两组区间输入（最小值 to 最大值），并标「CALLOUT FILTER」。\n前端早已有对应文案 mark_filter_callout_holding「喊单持仓 ($)」、mark_filter_callout_followers「喊单粉丝数」（12-19 上午的前端快照已存在），此前各轮未单独收录；本次为官方首次以「NEW」宣传该 K 线标记过滤。\n同日 12:20:26 @gmgnai 的 Callout Radar 宣传帖（All-in-One Callout Feed：GMGN / FOMO / PUMP / Axiom + 14 chains；Live Stacking (Conviction)；Chart Callout History）为已有功能的宣传，不另计。\n【已有】\n• K 线喊单标记可按喊单持仓金额（$）和喊单粉丝数设置区间过滤\n• 入口：图表 Display → Markers → Callout Filter\n【在推】\n• 清理 K 线上 $0 持仓、低粉丝小号的垃圾喊单标记，让真正有持仓、有影响力的喊单更容易被看到\n【要做】\n• 适用端（Web / App）、默认是否开启、与喊单 Feed 的 5 个筛选是否共用设置，官方未说明",
+    "source_url": "https://x.com/gmgnai/status/2135955412990238958",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://x.com/gmgnai/status/2135953724434497726",
+      "https://pbs.twimg.com/media/HaRwHaca0AAmuhq.jpg"
+    ],
+    "collected_at": "2026-12-24T15:10:21+08:00"
+  },
+  {
+    "id": "2026-12-24-web-build-dev-split-tag-holder-activity-columns-perp-order-tpsl-edit",
+    "date": "2026-12-24",
+    "datetime": "2026-12-24T09:10:00+08:00",
+    "category": "功能",
+    "title": "网页前端新构建出现：新增「DEV 分仓」地址标签并红色高亮；持有者/交易者表区分「本币活跃」与「钱包创建/活跃时间」；合约支持修改绑定订单的止盈止损（前端发现，官方未公告）",
+    "summary": "2026-12-24 上午扫描发现 gmgn.ai 网页前端构建更新：build id 由 v97aVBYoTnSFhFVHVo5Mm 变为 nvMq4mfs71VQTCWo0GP4_，构建标记由 20261222-2380-main-495e821c 变为 20261223-2420-main-bba12811（即 12-23 的构建）。页面路由无增减。i18n 新增 17 条文案（en / 简中 / 繁中），另有若干内联文案。官方 X、博客、docs 均未公告这些变化。\n1）DEV 分仓标签：新增标签 dev_split，文案「DEV分仓：DEV向该地址转入过该代币」（英文「Dev Split: Dev transferred this token to this address」）。持有者表中，带 dev_split 标签的地址与可疑地址一样整行红色高亮（highlightDevSplit 默认开启），地址旁显示 dev_split 小图标。\n2）持有者 / 交易者表活跃时间拆分：原先「余额/最后活跃」列改为「余额/本币活跃」（Token Active，指该地址在这个币上的活跃）；原先默认隐藏的「钱包创建时间」列改为「钱包创建/活跃时间」，并新增字段 wallet_last_active_timestamp（钱包整体最近活跃时间），该列默认为不勾选。\n3）合约止盈止损：新增「修改委托止盈止损」（Edit Order TP/SL）等文案：「该止盈止损已绑定订单，平仓数量与订单实际成交数量保持一致，仅支持修改触发价格」「主单已结束，该止盈止损暂不支持修改，请撤销后重新添加」「止盈止损已变更，请重新打开后编辑」「订单已失效」「成交快照」，以及止损价低于/高于/接近预估强平价的提示。说明随开仓委托附带的止盈止损现在可以修改触发价。\n4）其他：X Tracker 视频播放器新增播放/暂停、静音、音量、倍速、进度、时间轴、「放大预览」等控件文案，对应 12-23 已收录的 X Tracker 视频自动播放/预览帧；合约充值出现「BSC 测试网 RPC」节点选择（自动 / 官方 1 / 官方 2 / PublicNode / dRPC，可测速），属测试网配置；「暂无策略单」「暂无历史策略单」空状态文案。\n【已有】\n• 新增「DEV 分仓」地址标签：DEV 向该地址转入过该代币的地址会被标记，在持有者表中红色高亮并显示图标\n• 持有者/交易者表「余额」列的活跃时间改为「本币活跃」（该地址在本币上的最近活跃）；「钱包创建」列增加钱包整体「活跃时间」\n• 合约中绑定订单的止盈止损可修改：平仓数量跟随订单实际成交数量，只能改触发价；主单已结束后不可修改\n• 合约止损价接近或越过预估强平价时给出提示\n【在推】\n• 识别 DEV 把币分散到多个地址的行为，帮助用户发现 DEV 关联持仓\n• 把「在这个币上的活跃」和「钱包本身的活跃/创建时间」分开，便于判断新钱包和刷量地址\n• 合约风控体验：挂单附带的止盈止损可事后调整\n【要做】\n• 均为网页前端代码发现，官方未公告，是否已对所有用户开放、App 是否同步未知\n• DEV 分仓的判定规则（转入比例、层级）未说明",
+    "source_url": "https://gmgn.ai/?build=nvMq4mfs71VQTCWo0GP4_",
+    "source_label": "gmgn.ai 网页前端构建",
+    "related_urls": [],
+    "collected_at": "2026-12-24T09:10:00+08:00"
+  },
+  {
+    "id": "2026-12-23-gmgn-send-username-search-solana-address",
+    "date": "2026-12-23",
+    "datetime": "2026-12-23T17:45:06+08:00",
+    "category": "功能",
+    "title": "官方宣布 GMGN Send 更新：可直接搜索好友，用 GMGN 用户名或已关联的 Solana 地址转账（新增「Send to」收款人搜索入口）",
+    "summary": "2026-12-23 17:45:06 Asia/Shanghai（晚于当日 15:09:31 扫描），@gmgnapp001 发文（附约 27 秒演示视频）：「GMGN Send just got an update! / You can now search for friends directly and send funds using a GMGN username or a linked Solana address. / Drop your GMGN username or linked Solana address below.」（https://x.com/gmgnapp001/status/2135673042122707029）。\n视频内容：开头「GMGN Send — Send USDC to frens · New or Address」；在个人主页点「…」菜单进入 Send；打开「Send to」页面，搜索框提示「Username or wallet address」，右侧有扫码图标和联系人图标；字幕「Search by username」「Or paste a linked Solana address」；输入用户名 @0xSunNFT 后出现搜索结果（头像 + 0xSunNFT @0xSunNFT）；选中后进入金额页，收款人显示在顶部「To 0xSunNFT @0xSunNFT」，金额 $20.27、币种 USDC，来源 GO Wallet，可用余额 100.00 USDC，快捷比例 10% / 25% / 50% / Max；确认页可填写个人留言（示例「Happy New Year 🎉」，计数 18/200），列出 Amount 20.27 USDC、To、From GO Wallet、Fee $0.001，点 Send；结尾「Try Send on GMGN」配 App Store / Google Play 和二维码。\n背景：12-10 收录的 GMGN Send 上线版是「在对方个人主页直接按用户名转账」（从对方主页 Follow 旁的纸飞机按钮发起）；本次新增独立的收款人搜索入口，并且除用户名外也支持粘贴对方已关联的 Solana 地址。\n【已有】\n• GMGN Send 新增「Send to」收款人搜索：可直接搜索好友用户名，或粘贴对方已关联的 Solana 地址来转账，不必先进入对方主页\n• 搜索框支持「Username or wallet address」，带扫码和联系人入口；输入后展示匹配用户（头像、昵称、@用户名）\n• 入口演示为个人主页「…」菜单；金额以 USDC 计，从 GO Wallet 发出，支持 10% / 25% / 50% / Max\n• 确认页可附留言（上限 200 字），显示 Amount / To / From / Fee（演示 Fee $0.001）\n【在推】\n• 把按用户名转账从「去对方主页」扩展为「主动搜索/粘贴地址」，降低转账门槛，配合年末互发 gm 的社交玩法\n【要做】\n• 演示为 App 界面，网页端是否同步未说明\n• 「linked Solana address」具体指哪类关联地址、是否支持其他链地址，官方未说明",
+    "source_url": "https://x.com/gmgnapp001/status/2135673042122707029",
+    "source_label": "X @gmgnapp001",
+    "related_urls": [
+      "https://x.com/gmgnapp001/status/2130996940624293989"
+    ],
+    "collected_at": "2026-12-24T09:10:00+08:00"
+  },
+  {
+    "id": "2026-12-23-x-tracker-video-autoplay-preview-frames",
+    "date": "2026-12-23",
+    "datetime": "2026-12-23T14:03:37+08:00",
+    "category": "功能",
+    "title": "官方宣布 X Tracker 支持视频自动播放和点击预览帧：推文视频在信息流内直接播放，点帧条可跳到关键画面",
+    "summary": "2026-12-23 14:03:37 Asia/Shanghai（晚于当日 09:08:49 扫描），官方 @gmgnai 发文（配图「X TRACKER VIDEO」，标「LIVE NOW」）：「Breaking news hits video first — clicking out to X costs you the entry. / GMGN X Tracker now supports: ▸ Auto-Play Videos right in your feed ▸ Click-to-Preview Frames to jump straight to key moments / Catch breaking news faster, before CT reacts. / Live now」（https://x.com/gmgnai/status/2135617302871842986）。\n配图：X Tracker 面板（Mine / Featured / Recommended 标签）内一条带视频的推文，视频下方显示进度 1:13 / 2:54、倍速 1x、音量和全屏按钮，视频下方有一排预览帧缩略图，标注「Auto-Play」；右侧放大展示帧条，提示「Click any frame to preview」。\n前端对照：网页前端多语言文案此前已有「开启自动播放 / Enable auto-play：开启后，社媒视频预览会静音自动播放；关闭后不自动播放，点击播放时带声音」设置项；本次网页构建与上次扫描相同（build id v97aVBYoTnSFhFVHVo5Mm）。时间线和基线此前未收录 X Tracker 视频自动播放 / 预览帧。\n评论区只有用户互动（如「预览栏」），官方无补充。\n【已有】\n• X Tracker 信息流内视频自动播放，不必跳转到 X 观看\n• 视频下方显示预览帧条，点击任意帧可预览 / 跳到关键画面\n• 播放控件：进度、倍速 1x、音量、全屏\n【在推】\n• 突发消息往往先出现在视频里，在 GMGN 内直接看视频和关键帧，比跳去 X 更快捕捉消息\n【要做】\n• 官方未说明适用端（网页 / App）和覆盖哪些链\n• 自动播放默认开启还是关闭、是否静音，官方未说明（前端已有自动播放开关）",
+    "source_url": "https://x.com/gmgnai/status/2135617302871842986",
+    "source_label": "X @gmgnai",
+    "related_urls": [],
+    "collected_at": "2026-12-23T15:08:10+08:00"
+  },
+  {
+    "id": "2026-12-23-callout-feed-5-filters",
+    "date": "2026-12-23",
+    "datetime": "2026-12-23T11:48:18+08:00",
+    "category": "功能",
+    "title": "官方宣布喊单 Feed 新增 5 个筛选条件：持仓金额、喊单市值、粉丝数、代币创建时间、喊单字数，入口为 Callers → Feed → Filter",
+    "summary": "2026-12-23 11:48:18 Asia/Shanghai（晚于当日 09:08:49 扫描），官方 @gmgnai 发文（配图「CALLOUT FEED NEW FILTERS」）：「Following 30+ callers shouldn't mean drowning in zero-bag shills. / 5 new Callout Feed filters are now live on GMGN — so only real conviction hits your screen: - Holding Amount — verify real skin in the game - Callout MC — lock in your target entry cap - Followers — filter by caller reach - Token Age — catch fresh launches or proven runners - Callout Length — cut out one-word spam / Callers → Feed → Filter」（https://x.com/gmgnai/status/2135583251033169995）。\n配图：网页端 Callers 页，顶部标签 Leaderboard / Following 12 / Feed，右上角筛选图标；筛选面板含 Activity（Trades / Callout）、RWA Token Trades（Show / Hide）、Minimum trade amount、Token market cap，以及新增区域「NEW · 5 FILTERS」：Holding Amount、Callout MC、Followers（Min / Max）、Token Age（Min / Max，单位 m）、Callout Length（Min，单位字），按钮 Apply。\n前端对照：12-19 已收录的网页前端构建条目记录过喊单筛选新增「粉丝数」「代币创建时间」、移除「喊单者持仓 ≥」；当前网页前端 i18n（i18n-callout）已有「持仓金额」「喊单市值」「粉丝数」「代币创建时间」「喊单字数」等文案，且本次网页构建与上次扫描相同（build id v97aVBYoTnSFhFVHVo5Mm），说明这些筛选项此前已在前端代码中，本次是官方首次公开宣布上线。\n评论区：用户问「So I should update my app?」，官方未回复；另有用户在该帖下问 Ink 链，官方回复「soon」（模糊暗示）。\n【已有】\n• 喊单（Callers）Feed 支持 5 个筛选：持仓金额（Holding Amount）、喊单市值（Callout MC）、粉丝数（Followers）、代币创建时间（Token Age）、喊单字数（Callout Length）\n• 入口：Callers → Feed → Filter，设置后点 Apply\n• 持仓金额、粉丝数、代币创建时间、喊单市值等支持区间（Min / Max）设置\n• 与既有筛选项（Activity、RWA Token Trades、Minimum trade amount、Token market cap）并列\n【在推】\n• 过滤「零持仓喊单」和一句话刷屏，让用户只看到有真实持仓、有分析内容的喊单\n• 按喊单市值和代币创建时间锁定目标入场市值、抓新盘或已验证的币\n【要做】\n• 官方配图为网页端，App 是否同步、是否需要更新 App 官方未说明\n• 各筛选项默认值和单位细节（如持仓金额按什么计价）官方未说明",
+    "source_url": "https://x.com/gmgnai/status/2135583251033169995",
+    "source_label": "X @gmgnai",
+    "related_urls": [],
+    "collected_at": "2026-12-23T15:08:10+08:00"
+  },
+  {
+    "id": "2026-12-22-spark-livestream-partner",
+    "date": "2026-12-22",
+    "datetime": "2026-12-22T21:09:51+08:00",
+    "category": "功能",
+    "title": "Haze 宣布链上直播平台 Spark 为 GMGN「官方直播合作伙伴」：交易者可直播展示交易技巧、积累粉丝并获得 USDC 直播打赏；双方称将探索链上交易与直播的深度结合",
+    "summary": "2026-12-22 20:55:33 Asia/Shanghai，链上直播平台 SparK（@tryspark_live）发文宣布与 GMGN 战略合作：「GMGN × Spark 🐊⚡️🔥 See the Top 1% Trade. Live. 👀 … By combining GMGN's on-chain analytics, smart money tracking, and trading capabilities with Spark's livestreaming and real-time community interaction, we'll explore a deeper integration of on-chain trading and livestreaming.」（https://x.com/tryspark_live/status/2135358580706730191）\n21:09:51 创始人 @haze0x 引用该帖：「很高兴为GMGN的P小将提供WEB3直播服务。. @tryspark_live 是我们的官方直播合作伙伴。你可以通过直播展示自己的交易技巧、积累粉丝，打造自己的真实交易职业生涯，并获得USDC直播打赏。欢迎有兴趣成为交易直播主的P小将们选择SparK作为直播平台。他们将提供从直播软件设置、直播间设置、交易精彩片段剪辑传播等一系列服务，帮助你成为知名的交易员。」（https://x.com/haze0x/status/2135362179587289096）\n21:36:11 @gmgnapp001 回复 Spark「🐊 ⚡️ 🔥 Hey live!」。\n22:51:50 用户 @Lesliex886 发帖「gmgn 总是在熊市建设，希望能为这个圈子带来新的流量玩法，直播是最有效的途径 keep building @gmgnapp001 @haze0x」；12-23 00:33:32 @gmgnapp001 回复并转发了这条。\n社区：有用户建议「应该在gmgn上增加直播入口」。\n与已收录的 12-08 Streamers channel（把 Twitch / Kick / X 上的 meme 交易直播聚合到 GMGN 网页展示）方向一致，本次新增的是确定了官方直播合作伙伴 Spark，并提到 USDC 直播打赏。\n【已有】\n• 12-08 官方宣布 Streamers channel：征集在 Twitch / Kick / X 直播 meme 交易的主播，在 GMGN 网页展示；Haze 当时说后续还有其他功能\n【在推】\n• Spark 成为 GMGN 官方直播合作伙伴，为 GMGN 用户提供 Web3 交易直播服务\n• 交易者通过直播展示交易技巧、积累粉丝，获得 USDC 直播打赏\n• 双方探索把 GMGN 的链上分析、聪明钱追踪、交易能力与 Spark 的直播和实时社区互动深度结合\n【要做】\n• 是否在 GMGN 站内嵌入 Spark 直播或增加直播入口，官方未说明\n• USDC 打赏是否走 GMGN 钱包 / GMGN Send，官方未说明\n• 与 Streamers channel 的关系、上线时间未说明",
+    "source_url": "https://x.com/haze0x/status/2135362179587289096",
+    "source_label": "X @haze0x",
+    "related_urls": [
+      "https://x.com/tryspark_live/status/2135358580706730191",
+      "https://x.com/gmgnapp001/status/2135368805102858646",
+      "https://x.com/gmgnai/status/2130224146508640657"
+    ],
+    "collected_at": "2026-12-23T09:08:49+08:00"
+  },
+  {
+    "id": "2026-12-22-gmgn-2-0-rewrite-details-bsc",
+    "date": "2026-12-22",
+    "datetime": "2026-12-22T17:38:35+08:00",
+    "category": "功能",
+    "title": "Haze 首次说明 GMGN 2.0 内容：相当于整体重写，全面优化速度、稳定、安全性；战壕新币推送和图片出现速度至少提升 1 倍，交易速度提升，网络延迟优化，Web 和 App 都适配；正在适配 BSC，预计 2 天",
+    "summary": "2026-12-22 17:38:35 Asia/Shanghai（晚于当日 15:07:45 扫描），创始人 @haze0x 发帖：「我们正在升级GMGN 2.0适配BSC链。刚才由于GMGN2.0的新币推送速度太快，用户首秒点进去时币的总供应量还没落库，导致有些用户遇到了K线打开没有数据的情况。该问题已经优化完毕。感谢大家的反馈。目前BSC的适配，还在进行中，预计2天时间。结束后大家会用上极速的GMGN。」（https://x.com/haze0x/status/2135309011834884499）\n背景：15:25 起有用户反馈「扫链的新币……如果不买k线就显示不了」「新开盘第一秒就直接点进去就会出现这个问题」，另有用户回复「关V2」；客服 @gmgncom 15:50 回复在跟进。\n17:40:12 Haze 回复反馈用户「已经优化好了，刷新一下就行。」\n17:45:41 用户 @Jizhang00 截图提问「目前已经是2.0了？V2要不要开」，截图是网页调试面板，含开关「Temporarily disable domain Workers」「Hub V2 - BSC」「Hufu」；Haze 回复「不用开，这是测试按钮」（https://x.com/haze0x/status/2135310799845683567）。这些开关在 12-22 下午的网页前端构建里已经存在，不是本次新增。\n17:50:52 Haze 发帖说明 2.0：「大家应该对GMGN2.0比较好奇。升级以后会给大家带来什么样的价值。GMGN 2.0 相当于整个重写了GMGN。从速度、稳定、安全性做了全面的优化。对于P小将的价值在哪里？1、战壕的新币推送、图片出现的速度会提升至少1倍速。2、交易速度会提升。3、网络连接延迟得到优化。4、WEB和APP都会直接适配。」（https://x.com/haze0x/status/2135312103003259359）\n17:56:39 用户问「监控会变快吗」，Haze 回复「监控需要另外优化，这个也会努力做的。」\n19:08:49 @gmgnapp001 在 2.0 适配帖下回复「2.0 is coming! ⚡️⚡️⚡️」。\n与已收录的 12-18「GMGN 2.0 — Coming soon」预告相比，这是官方第一次说明 2.0 的具体内容和进度（BSC 适配中、部分用户已接触到 2.0 推送），因此作为新增记录。\n【已有】\n• 12-18 Haze 预告「GMGN 2.0 Coming soon」，并说「这次不改Ui」；12-21 又发了「GMGN 2.0 / Fast. Faster. Fastest.」视频\n• 部分用户已在 BSC 上接触到 GMGN 2.0（新币推送），调试面板里有「Hub V2 - BSC」测试开关\n【在推】\n• GMGN 2.0：整体重写，优化速度、稳定性和安全性\n• 战壕新币推送、图片出现速度至少提升 1 倍；交易速度提升；网络连接延迟优化\n• Web 和 App 都会直接适配\n• BSC 链适配进行中，预计约 2 天（约 12-24）完成\n【要做】\n• 2.0 正式全面开放的时间和方式（是否需要手动切换）官方未说明\n• 监控（钱包 / X 监控等）速度 Haze 说需要另外优化，尚未给出时间\n• 除 BSC 外其他链的适配顺序未说明",
+    "source_url": "https://x.com/haze0x/status/2135309011834884499",
+    "source_label": "X @haze0x",
+    "related_urls": [
+      "https://x.com/haze0x/status/2135312103003259359",
+      "https://x.com/haze0x/status/2135310799845683567",
+      "https://x.com/haze0x/status/2135313559362183306",
+      "https://x.com/gmgnapp001/status/2135331721168216103"
+    ],
+    "collected_at": "2026-12-23T09:08:49+08:00"
+  },
+  {
+    "id": "2026-12-22-gmgn-notifications-center",
+    "date": "2026-12-22",
+    "datetime": "2026-12-22T15:42:51+08:00",
+    "category": "功能",
+    "title": "官方推出 App「GMGN Notifications（通知中心）」：新提醒和历史提醒集中在一处，按 Social / Orders / Account / Price Alerts 分类，可一键回关、查看订单失败提醒、一键全部已读",
+    "summary": "2026-12-22 15:42:51 Asia/Shanghai（晚于当日 15:07:45 扫描），官方 App 账号 @gmgnapp001 发文（附约 29.5 秒演示视频）：「Meet GMGN Notifications 🔔 / New and past alerts, all in one place.」（https://x.com/gmgnapp001/status/2135279888450126327）。\n16:04:41 官方 @gmgnai 引用该帖：「Swiped away a price alert? / Tap the bell in the GMGN app to catch up on what you missed.」（https://x.com/gmgnai/status/2135285381226799148）。\n视频画面：开头「Notifications in one place」；App 首页右上角铃铛带红色未读点，字幕「Tap the bell」；进入「Notifications」页，顶部分类标签为 All / Social / Orders / Account / Price Alerts，右上角有设置（齿轮）和「全部已读」图标。\n• Social：关注提醒，如「CryptoKal Started following you」旁有「Follow back」按钮，已互关显示「Following」；多人关注合并为「Kai and 21 others followed you」，可展开查看每个人并逐个回关（字幕「Follow back in one tap」）。\n• 账号相关：盈亏排行榜名次变化，如「#1 on the 24h PnL leaderboard — You moved up to first place.」。\n• Orders（字幕「Check order alerts」）：按 Today / Yesterday 分组的订单提醒，示例均为失败订单并带「Failed」标记：「Copy trade on SOL — Your BONK copy trade failed.」（可展开「5 orders」）、「Signal copy trade — Your GOAT buy order failed.」、「Limit buy — Your POPCAT buy order failed.」、「Limit sell — Your WIF sell order failed.」、「Take profit — Your WIF take-profit order failed.」、「Stop loss — Your MEW stop-loss order failed.」。\n• 点「全部已读」弹出确认框「Mark all as read? All notifications will be marked as read. Pins and unread dots will disappear.」，按钮 Cancel / Confirm。\n• 结尾字幕「Key updates」「In one place」，最后是「Get the GMGN app」二维码。\n社区：有用户回复「把新提醒和历史提醒都放进一个地方，这个功能确实切中痛点，不用来回翻记录」。\n此前时间线和基线均未收录 App 通知中心；网页前端多语言文案里有「通知设置 / Notifications Settings」，但没有通知中心相关的新文案变化。\n【已有】\n• GMGN App 新增统一通知中心，入口是首页右上角铃铛（带未读红点）\n• 新提醒和历史提醒集中保存，划掉的价格提醒等可以回来补看\n• 分类标签：All / Social / Orders / Account / Price Alerts\n• Social：关注提醒，一键「Follow back」回关，多人关注合并展示并可展开\n• Orders：跟单、信号跟单、限价买 / 卖、止盈、止损等订单失败提醒，按日期分组\n• Account：盈亏排行榜名次变化等账号通知\n• 一键全部已读（确认后清除置顶和未读点）\n【在推】\n• 提醒不遗漏：把价格提醒、订单结果、社交通知聚合到一个入口，提升盯盘效率\n• 借关注通知促进互相关注，强化 App 内社交关系\n【要做】\n• 官方只展示了 App，网页端是否有同样的通知中心未说明\n• 通知设置（齿轮）里能配置哪些开关、Price Alerts 分类的具体内容，视频未展示\n• 上线版本号、覆盖哪些链，官方未说明",
+    "source_url": "https://x.com/gmgnapp001/status/2135279888450126327",
+    "source_label": "X @gmgnapp001",
+    "related_urls": [
+      "https://x.com/gmgnai/status/2135285381226799148"
+    ],
+    "collected_at": "2026-12-23T09:08:49+08:00"
+  },
+  {
+    "id": "2026-12-21-featured-callouts",
+    "date": "2026-12-21",
+    "datetime": "2026-12-21T22:22:29+08:00",
+    "category": "功能",
+    "title": "官方宣传「Featured Callouts（精选观点）」：AI 按分析质量和代币叙事，从大量喊单中挑出持币者的优质喊单展示，不要求喊单后涨 100 倍或粉丝多",
+    "summary": "官方 @gmgnapp001 于 2026-12-21 22:22:29 Asia/Shanghai 发帖（附视频）：「GMGN now features callouts from actual holders based on the quality of their analysis and the token's narrative. No 100x required. No large following needed. Good research deserves to be seen before the chart makes it obvious.」视频文字：「Featured Callouts — Too many callouts? AI picks one to read. Scroll less. Learn more.」\n这是 GMGN 已有 / 推出并官方宣传的具体产品功能，此前时间线和基线都没有收录过。前端多语言文案里早已有「精选观点 / Featured」（community_featured_callout，另有「最佳 Callout」community_best_callout），但从未作为情报记录。2026-12-22 上午扫描当时把它当作对已有标签的宣传、未计为新增，经复核改为计入本次新增。\n视频画面：手机端代币页「Callouts」标签下的喊单列表，顶部有「Following」开关和「Latest」排序；列表第一条喊单上方带紫色「Featured」标记并置顶显示，示例为用户 Yama 的喊单「I'm still holding. Market cap dipped below $32M twice and closed the hour above it both times. Now I'm watching volume.」，右侧显示喊单时市值和涨跌幅，下方显示点赞（Callback）数；其余喊单依次排在后面。结尾是「Get GMGN」二维码。\n社区：有用户发帖「I like this new featured callout … for good holder callouts」，配图为一条带紫色「Featured」标记的喊单；有用户回复希望能看到喊单人持有了多久、喊单后如何处理仓位；也有用户回复「Improve the callout rewards」。\n【已有】\n• GMGN 在喊单（Callout）列表中用 AI 按分析质量和代币叙事，从大量喊单里挑出持币者的优质喊单作为「精选观点 / Featured」展示，不要求喊单人事后涨了 100 倍或有大量粉丝\n• 视频中精选喊单带「Featured」标记，显示在代币页 Callouts 列表顶部\n【在推】\n• 喊单内容质量导向：让优质研究在行情走出来之前被看到\n• 社交交易社区：给普通持币者的分析更多曝光\n【要做】\n• 评选规则细节、是否有奖励、覆盖哪些端官方未说明\n• 精选是每个代币只选一条还是多条、多久更新一次，官方未说明",
+    "source_url": "https://x.com/gmgnapp001/status/2135018070469116386",
+    "source_label": "X @gmgnapp001",
+    "related_urls": [],
+    "collected_at": "2026-12-22T09:38:24+08:00"
+  },
+  {
+    "id": "2026-12-21-batch-rename-official-live",
+    "date": "2026-12-21",
+    "datetime": "2026-12-21T15:19:42+08:00",
+    "category": "功能",
+    "title": "官方宣布批量备注（Batch Rename）已在 Holders & Top Traders 上线：自定义备注模版自动带排名，一键批量备注最多 TOP 20，可编辑预览，自动跳过已备注地址（承接 12-19 前端发现的跟进 / 官方确认）",
+    "summary": "官方 @gmgnai 于 2026-12-21 15:19:42 Asia/Shanghai 发帖：「Now on GMGN — Batch Rename is live under Holders & Top Traders」。该帖发布于上一轮扫描（2026-12-21 15:06:14）之后。12-19 时间线条目只把「批量备注」作为网页前端代码 / 文案发现记录，并写明「是否已对用户开放、适用端和上线时间官方未说明」；本次官方公告确认该功能已正式上线，因此作为 12-19 条目的跟进 / 确认收录（与 10-31「App 一笔 USDC 买多链代币已正式可用（官方确认 live）」同类）。2026-12-22 上午扫描当时把它判为已收录功能的公告、未计为新增，经复核改为计入本次新增。\n官方原文要点：\n• 开头：「Still renaming top wallets one by one after spotting a runner?」「Tagging 20 top addresses manually takes 60+ clicks. By the time you're done, the next play is already gone.」\n• 「Custom rename template with auto-ranking」\n• 「Batch tag up to TOP 20 wallets in 1 click (editable preview)」\n• 「Auto-skip already renamed wallets — your existing alpha list stays untouched」\n• 「Turn every runner's top wallets into your personal alpha list in 1 seconds.」\n配图：代币页 Holders & Top Traders 标签旁有「Batch Rename」按钮（「1-Click Batch Rename」）；弹窗标题「Batch Rename」，含「Rename Template」（示例 MISANTHROPIC_Holding_TOP）、「Rename Range (Max TOP 20)」（示例 TOP: 10）、勾选项「Skip already renamed addresses」，预览表列为 Rank / Address / Current / Preview (Editable)，按排名 1–10 列出，底部「Submit」；配图底部文案「Custom template · Up to TOP 20 · Skip already renamed」。\n与 12-19 前端文案对应：中文界面为「批量备注」，「备注模版」「备注范围（最多TOP {max}）」「跳过已有备注地址」，预览表「排名 / 已有备注 / 备注预览（可单独修改）」，提交前显示「将提交 {submitCount} 条备注，跳过 {skipCount} 条已有备注」，成功后「已成功备注 {count} 个钱包地址」。\n社区回复：有用户称「auto-skipping wallets I've already labeled is the real W」；有用户希望 App 也有（「I hope so in app version」）；有用户建议以后加一个选项，自动跳过 GMGN 默认打了标签的钱包（如 KOL 等）。\n【已有】\n• 批量备注入口在代币页「Holders & Top Traders」下（官方确认已上线）\n• 自定义备注模版，自动带排名（配图示例：代币名_Holding_TOP）\n• 一键批量备注排名靠前的钱包，最多 TOP 20（范围可选 TOP N）\n• 备注预览可逐条单独修改\n• 可跳过已有备注的地址，保留用户已有备注\n• 提交前显示将提交 / 跳过条数（前端文案），可移除单行\n【在推】\n• 把热门币（runner）的头部持仓 / 交易钱包快速变成自己的「alpha list」，减少逐个备注的点击（官方称手动备注 20 个地址需要 60+ 次点击）\n• 钱包标注与地址追踪效率\n【要做】\n• 官方公告未说明是否支持 App（有用户在评论区询问 App 版）\n• 确切上线时间、支持哪些链、模版可用的变量，官方未说明\n• 12-19 前端发现时的其余待确认项（适用端）仍待官方说明",
+    "source_url": "https://x.com/gmgnai/status/2134911676029837552",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://gmgn.ai/portfolio",
+      "https://pbs.twimg.com/media/HaC6wc1a0AAHwK0.jpg"
+    ],
+    "collected_at": "2026-12-22T09:38:24+08:00"
+  },
+  {
+    "id": "2026-12-19-usdc-wallet-web-replaces-stablecoin-mode",
+    "date": "2026-12-19",
+    "datetime": "2026-12-19T09:10:04+08:00",
+    "category": "功能",
+    "title": "网页前端出现「USDC 钱包」交易模式：用一份 Solana USDC 余额在 SOL、BSC、ETH、Base、Robinhood 交易，提示「稳定币交易模式将逐步由 USDC 钱包取代」（前端发现，官方未公告）",
+    "summary": "2026-12-19 上午扫描对比 gmgn.ai 网页前端构建（build id BZJ-GSvoE0UnXZAJ5jZei → T3ccjKfg7R31fvEKmQvXL，客户端版本 20261217-2143 → 20261218-2255） 的多语言文案和代码，发现新的「USDC 钱包」交易模式（代码内沿用 go 命名，界面上原「GO 钱包」的提示已改为「USDC 钱包」，如「GO 钱包不支持此操作」→「USDC 钱包不支持此操作」）。官方 @gmgnai / @gmgnapp001 / @haze0x 没有发公告，docs / llms / 博客也没有说明。发现时间为本扫描时间；构建版本号 20261218-2255 推测对应 12-18 22:55 左右的构建。\n前端文案要点：\n• 模式切换：「原生钱包：使用各链原生代币交易，如 SOL、BNB、ETH」/「USDC 钱包：用 USDC 交易 SOL、BSC、ETH、Base、RH 上的资产，默认防夹保护，Gas 与贿赂费自动调节，不支持捆绑。」\n• 引导：「稳定币交易模式将逐步由 USDC 钱包取代。建议把资金归集到 USDC 钱包并转为 Solana USDC，一份美元余额即可在多条链交易。」没有 USDC 钱包时提示「请前往 GMGN App 开通」。\n• 资金：「一个 USDC 余额，跨链交易。Gas 费用以 USDC 支付。支持链：SOL, BSC, ETH, Base, Robinhood」；只能往 Solana 地址充值 USDC，其他 GMGN 钱包的资产可直接转入 USDC 或跨链转入其他代币；交易扣的是 Solana 链 USDC 钱包的余额。\n• 限制：不支持归集 / 分发 / 隐私归集 / 隐私分发 / 隐私转账，只能作为接收方；暂不支持按金额卖出（按比例或数量）；暂不支持高级策略；交易不能低于 $2，余额需至少预留 $1；「USDC 钱包未激活或当前地区暂未开放」。\n关联：12-17 14:03 用户问 @gmgnai「all trades in USDC now ?」，官方只回复「soon」；截至本次扫描该对话没有新回复，也没有官方上线公告。11-26 已收录「App 跨链 USDC 交易正式上线：一笔余额买多链」。\n【已有】\n• App 端跨链 USDC 交易（11-26 官方宣布）；App 的 Deposit Rewards 规则里已使用「USDC 钱包」\n• 网页端稳定币交易模式\n【在推】\n• 网页前端加入「原生钱包 / USDC 钱包」模式切换，USDC 钱包用一份 Solana USDC 余额跨 SOL、BSC、ETH、Base、Robinhood 交易，Gas 用 USDC 支付，默认防夹\n• 官方引导把稳定币模式的资金归集到 USDC 钱包，并写明稳定币交易模式将逐步被 USDC 钱包取代，可视为对 12-17「all trades in USDC now?」的产品层回应\n【要做】\n• 是否已对所有用户开放、网页端能否直接开通 USDC 钱包（文案指向 App 开通）、地区限制范围，官方未说明\n• 稳定币模式何时下线、与 11-26 App 跨链 USDC 交易的关系，官方未说明\n• 官方尚未在 X / docs 公告",
+    "source_url": "https://gmgn.ai",
+    "source_label": "gmgn.ai 网页前端构建（i18n 文案对比）",
+    "related_urls": [
+      "https://x.com/gmgnai/status/2133442949103202349",
+      "https://x.com/gmgnai/status/2133440412341977598"
+    ],
+    "collected_at": "2026-12-19T09:10:04+08:00"
+  },
+  {
+    "id": "2026-12-19-web-build-callout-moderation-wallet-groups-batch-remark",
+    "date": "2026-12-19",
+    "datetime": "2026-12-19T09:10:04+08:00",
+    "category": "功能",
+    "title": "网页前端新增多项功能文案：喊单可举报 / 拉黑、喊单最多带 3 个链接；钱包分组支持随机选钱包和分组自定义买卖延时；持仓榜批量备注；盈亏日历新增「2026 盈亏年报」入口（前端发现，官方未公告）",
+    "summary": "2026-12-19 上午扫描对比 gmgn.ai 网页前端构建（build id BZJ-GSvoE0UnXZAJ5jZei → T3ccjKfg7R31fvEKmQvXL，客户端版本 20261217-2143 → 20261218-2255），新增多组界面文案和组件，官方 X / docs / 博客均未公告。发现时间为本扫描时间。\n1）喊单 Callout 治理与链接：新增「举报喊单」，举报原因包括垃圾信息或诈骗、虚假或误导信息、冒充他人、骚扰或仇恨言论、色情或暴力内容、钓鱼链接或虚假空投、其他，可附补充说明；提示「团队将在 24 小时内处理。作者不会收到您举报的通知」，并有每日上限、重复举报提示。新增对喊单用户「拉黑 / 取消拉黑」，黑名单支持按名字查找用户；喊单黑名单的说明从「屏蔽指定用户的K线喊单头像」改为「屏蔽指定用户喊单推送、及k线喊单打点」。喊单筛选新增「粉丝数」「代币创建时间」，原「喊单者持仓 ≥」筛选项文案被移除。链接规则从「Callout 中不允许包含链接」变为允许链接：「单条喊单最多包含 3 个链接」「仅支持 X、Instagram 和 TikTok 链接」。\n2）多钱包分组交易：钱包分组配置面板新增「钱包选择」：全选或「随机」（点击分组随机选中组内若干个钱包，组内至少 2 个钱包）；新增「买入默认延迟 / 卖出默认延迟」，「钱包分组可自定义延时，分组买入/卖出时生效」，每个分组可跟随默认或自定义每个钱包提交间隔，并显示「延时Xs买/Ys卖」「实时交易」。\n3）批量备注：新增「批量备注」，按「备注范围（最多TOP N）」给排名靠前的钱包地址批量设备注，可用备注模版，显示已有备注与备注预览（可单独修改），可「跳过已有备注地址」，提交前显示将提交 / 跳过条数（接口 /api/v1/batch_remark_wallets 在上一版已存在）。\n4）年度盈亏年报入口：盈亏日历相关组件新增「2026 盈亏年报」（AnnualPnlEntryButton），新增 annual-wrapped 多语言包：年度称号（如 Comeback Kid、钻石手、战壕老兵）、在战壕天数、按月盈亏与月份标签、最佳月 / 最佳日、总盈亏、交易笔数、交易天数/盈利天数，可分享到 X；需登录，至少 2 个交易日才能生成战绩回放，入口显示至 2027-01-31。内容与 12-13 已收录的 GMGN Wrapped 2026 年度回顾高度重合，可能是网页端新增入口。\n5）其他小改动：监控页可一键取消关注「近 N 天不活跃地址」；战壕新增「多链代币，可能存在跨链套利风险，请谨慎交易」提示；用户菜单新增「钱包账户 / 合约账户」标签。\n【已有】\n• 喊单 Callout、喊单黑名单（原只屏蔽 K 线喊单头像）、钱包分组多钱包交易、钱包备注、盈亏日历、GMGN Wrapped 2026 年度回顾\n【在推】\n• 喊单社区化运营：开放举报、拉黑和有限链接，配合粉丝数 / 代币创建时间筛选\n• 多钱包交易精细化：分组随机选钱包、分组级别买卖延时\n• 批量给榜单钱包做备注，提高钱包标注效率\n• 在盈亏日历放置年度盈亏年报入口\n【要做】\n• 以上均为前端代码 / 文案发现，是否已对用户开放、适用端和上线时间官方未说明\n• 「2026 盈亏年报」与 12-13 Wrapped 年度回顾是否为同一功能，官方未说明",
+    "source_url": "https://gmgn.ai/portfolio",
+    "source_label": "gmgn.ai 网页前端构建（i18n 文案对比；盈亏年报入口在盈亏日历）",
+    "related_urls": [],
+    "collected_at": "2026-12-19T09:10:04+08:00"
+  },
+  {
+    "id": "2026-12-18-gmgn-2-0-coming-soon",
+    "date": "2026-12-18",
+    "datetime": "2026-12-18T22:52:32+08:00",
+    "category": "功能",
+    "title": "创始人 @haze0x 预告「GMGN 2.0 — Coming soon」：只发了一段 6.5 秒黑底文字视频，@gmgnapp001 跟进「What's gmgn 2.0 👀」；Haze 回复用户「这次不改Ui」",
+    "summary": "2026-12-18 22:52:32 Asia/Shanghai，创始人 @haze0x 发帖，正文只有一段 6.5 秒视频：黑底白字「GMGN 2.0 / Coming soon」，没有其他文字说明（https://x.com/haze0x/status/2133938469538025964）。\n23:47:25 用户 @SuperL9 回复「我求你别改了，真的别改UI，你卷别的好不好，求你了真别改UI了」，23:47:43 Haze 回复「这次不改Ui」（https://x.com/haze0x/status/2133952356773662841）；另有用户追问「不改UI，那是加了AI吗」，Haze 未回答。\n00:20:09 @gmgnapp001 在该帖下回复「👀」；00:43:16 @gmgnapp001 引用该视频发文「What's gmgn 2.0 👀」（https://x.com/gmgnapp001/status/2133966334602215547）。\n评论区多为「👀」「期待」「Wen ?」，也有猜测：「期待 2.0，社交+交易+直播」「gmgn也要接入hyperliquid做全市场交易终端了么」「Privacy or Quantum update ?」「better than Saxiom ?」；均非官方说法。\n官方 @gmgnai 自 12-17 16:56 起没有发帖；docs、llms、博客、网页前端中都没有 GMGN 2.0 的说明。\n【已有】\n• GMGN 目前是多链 Meme 交易终端（网页 + App + Telegram + Agent/CLI），已有喊单 Callout、Clans、直播 Streamers、永续合约等\n【在推】\n• 创始人以「GMGN 2.0 Coming soon」预告下一代版本，官方 App 账号转发式跟进吊胃口，但未公布任何具体功能\n• Haze 对用户表示「这次不改Ui」，暗示 2.0 的重点不在界面改版\n【要做】\n• 2.0 包含哪些能力、上线时间、适用端，官方均未说明\n• 是否与网页前端新出现的 USDC 钱包（稳定币模式将由 USDC 钱包取代）、年度盈亏年报入口等有关，官方未说明",
+    "source_url": "https://x.com/haze0x/status/2133938469538025964",
+    "source_label": "X @haze0x",
+    "related_urls": [
+      "https://x.com/haze0x/status/2133952356773662841",
+      "https://x.com/gmgnapp001/status/2133966334602215547",
+      "https://pbs.twimg.com/amplify_video_thumb/2133937805944590336/img/3Xp7whvKhMjdnW87.jpg"
+    ],
+    "collected_at": "2026-12-19T09:10:04+08:00"
+  },
+  {
+    "id": "2026-12-18-search-by-tweet-link-id",
+    "date": "2026-12-18",
+    "datetime": "2026-12-18T13:46:31+08:00",
+    "category": "功能",
+    "title": "GMGN 搜索支持按推文链接 / 推文 ID 找币：粘贴 X 推文链接或推文 ID，搜出 GMGN 收录且绑定了该推文的代币（创始人 @haze0x 引用社区「扫链小贴士」确认）",
+    "summary": "2026-12-18 11:54:39 Asia/Shanghai，社区用户 @feibo03 发「扫链小贴士 #03 🐄」：「GMGN 最近新增了一个挺实用的搜索功能。直接复制推文链接，或者链接末尾的推文 ID，就能搜索到所有被 GMGN 收录、且绑定了该推文的代币。这个功能特别适合以下场景：看到一个不错的叙事，想知道有没有人发币，但又不知道币名叫什么。」配图是 GMGN 搜索面板：搜索框内为 https://x.com/MGGA_BSC/status/2133508247470662085（推文 ID 被红框标出），下方「代币 / 交易者 / 钱包」标签，结果列出 2 个绑定该推文的 BSC 代币（善绵绵等）。\n12:24:16 另一位用户 @0xTechMelon 发文：「这两天跟 GMGN @gmgnai 提了一下搜索新功能，不到半天就做出来了。功能就是根据推文 ID 直接能搜到对应的 CA，之前经常出现某个推文在过了半天才被二圣提及的情况，现在直接搜对应的推文，能搜到对应的 CA 了」。配图同样在搜索框分别输入推文 ID 2133508247470662085 和完整推文链接，均返回 4 个绑定该推文的代币（同一「善绵绵」形象、不同合约）。\n13:46:31 创始人 @haze0x 引用 @feibo03 的帖子：「期待大家发掘更多GMGN的“冷门”功能。」相当于创始人确认这是 GMGN 已有的功能。评论区有用户回复「wow... it's working really..」「That's actually a fire feature」；也有用户在 @feibo03 帖下说「搜不到啊牛子」，另有用户称这对同名 PVP 有用，可先把绑定同一叙事的盘子拉出来再筛。\n官方 @gmgnai / @gmgnapp001 没有单独发更新公告；docs / llms / 博客中也还没有这项说明。已对照基线与时间线：此前只收录过「钱包列表可按用户名、钱包地址或 X 链接搜索」（12-03）和战壕 X Card（12-05），按推文链接/ID 反查代币此前未收录。\n【已有】\n• GMGN 搜索框支持直接粘贴 X 推文链接，或只输入链接末尾的推文 ID\n• 返回所有被 GMGN 收录、且绑定了该推文的代币（同一推文可对应多个合约/同名盘）\n• 配图为网页搜索面板，结果在「代币」标签下，沿用战壕列表样式（市值、成交、持有人、快捷买入等）\n• 创始人 @haze0x 引用社区介绍并称之为 GMGN 的「冷门」功能\n【在推】\n• 从叙事源头（一条推文）反查围绕它发的币，不必先知道币名；适合追热点叙事、辨别同名盘\n• 社区用户称是向 GMGN 提需求后「不到半天」上线，体现按用户反馈快速迭代搜索能力；创始人鼓励社区继续发掘冷门功能\n【要做】\n• 上线时间、适用端（网页 / App）、支持哪些链，官方未说明\n• 「绑定了该推文」的判定规则（代币社交资料里填了该推文，还是被该推文提及）官方未说明\n• 有用户反馈搜不到，覆盖范围与收录延迟待观察",
+    "source_url": "https://x.com/haze0x/status/2133801061018382486",
+    "source_label": "X @haze0x（引用社区帖）",
+    "related_urls": [
+      "https://x.com/feibo03/status/2133772905926496481",
+      "https://x.com/0xTechMelon/status/2133780359435473393",
+      "https://pbs.twimg.com/media/HZyuT5fbAAAux9u.jpg",
+      "https://pbs.twimg.com/media/HZy160YasAApM9r.jpg",
+      "https://pbs.twimg.com/media/HZy17McbEAA-y_r.jpg"
+    ],
+    "collected_at": "2026-12-18T15:06:41+08:00"
+  },
+  {
+    "id": "2026-12-17-wrapped-trenches-universe-quiz",
+    "date": "2026-12-17",
+    "datetime": "2026-12-17T16:30:56+08:00",
+    "category": "功能",
+    "title": "官方推出 GMGN Wrapped 2026「Trenches Universe（战壕宇宙）」人格测试：12 道二选一题 + 年度链上数据，匹配 18 个交易人格之一，结果卡带 RIVAL / DUO 与邀请链接",
+    "summary": "2026-12-17 16:30:56 Asia/Shanghai（晚于当日 15:04:50 扫描），官方 @gmgnai 发文：「What kind of Degen are you? 💎 / Newton who sells low and buys back higher? / Icarus who buys the exact top? / Or Midas who finds a 100x but only puts in $10? / 18 characters. One Trenches Universe. / GMGN Wrapped 2026 is here. / Take the quiz and find out!」，链接 https://gmgn.ai/2026。该帖随后被设为 @gmgnai 置顶（原置顶为 12-08 Streamers channel）。\n16:49:10 @haze0x 跟进：「GMGN说我像罗宾汉，劫富济贫。我盯着大户的钱包，发现他们偷偷买了什么就发群里。结果群友赚的比我还多。今年你吃到肉了吗？快来测测看，你像战壕宇宙里的谁？」（带自己的邀请链接）；16:56:06 @gmgnai 再发一条晒结果：「I watched a coin climb for eight hours without buying. Finally bought in. Ten seconds without a new high and I'm starting to think this project has no future. / I got Icarus on GMGN. Who's your match?」。配图是一张「GMGN WRAPPED 2026 · @gmgnai」结果卡：「In the Trenches Universe, you are:」伊卡洛斯形象 + 「Icarus」+「That buy closest to the sun? Yours.」，下方 RIVAL「Zeus: He called liftoff. I flew straight to the top.」、DUO「Newton: He told me not to chase. Then he asked where I bought.」，底部 GMGN.AI / gmgn.ai/2026。\n页面 https://gmgn.ai/2026 标题为「GMGN Trenches Universe」，描述「Who are you in the Trenches Universe? View your 2026 on-chain wrapped and discover your trenches character on GMGN.AI.」。从前端代码和活动配置（config 版本 2026-12-14）看：\n• 流程为年度回顾故事页（交易量、交易过的链、按月盈亏、喊单 Callout 表现、买入的热门币等，D2–D7）→ 回顾页提供「开始测试」和「随机」入口 → 12 道二选一题（左右两个选项，可返回、可随机作答）→ 人格结果页。\n• 结果由 12 题答案与年度链上数据（交易量、盈亏、热门币盈亏、喊单数、链数等分档）加权得出；答题越少，链上数据权重越高；交易量分小户 / 中户 / 大户 / 巨鲸档。\n• 18 个人格（配置中的中文名）：牛顿、利弗莫尔、魔豆杰克、摩根、伊卡洛斯、巴菲特、芒格、马可·波罗、宙斯、孙正义、洛克菲勒、黑胡子、罗宾汉、西西弗斯、格雷厄姆、赫尔墨斯、迈达斯、花衣魔笛手。每个人格配一句 slogan、一个 RIVAL（对手）和一个 DUO（搭档）。\n• 需要登录 GMGN 账号读取年度数据；结果会保存到账号（记录人格、答题数、是否直接出结果）；支持中英文切换、背景音乐开关；结果可分享到 X（带邀请码和 #GMGN2026）或保存为图片。\n• 站内有 Wrapped 2026 入口 banner 和弹窗。\n12-13 上线的 GMGN Wrapped 2026 是年度交易回顾（年度称号、PnL 曲线等，生成分享视频）；本次是在 Wrapped 之上新增的人格测试玩法。评论区多为用户晒自己的人格，官方没有补充说明。\n【已有】\n• GMGN Wrapped 2026 新增「Trenches Universe（战壕宇宙）」人格测试，入口 https://gmgn.ai/2026\n• 年度回顾故事页之后进入 12 道二选一测试题，也可随机作答\n• 按答题结果 + 年度链上数据（交易量、盈亏、喊单、链数等）匹配 18 个交易人格之一（牛顿、伊卡洛斯、迈达斯、罗宾汉、摩根、马可·波罗等）\n• 结果卡展示人格形象、slogan、RIVAL（对手）和 DUO（搭档），可分享到 X（带邀请码、#GMGN2026）或保存图片\n• 需登录读取年度数据，结果保存到账号；支持中英文切换\n• 该推广帖已被设为 @gmgnai 置顶\n【在推】\n• 在年终 Wrapped 之上叠加可晒、可比较的人格标签（对手 / 搭档），配合邀请链接和 #GMGN2026 做社交传播与拉新；创始人 @haze0x 同步晒自己的结果带节奏\n【要做】\n• 人格与链上数据的具体计算规则、各人格占比，官方未公开\n• 适用端（网页 / App）、活动截止时间、是否有奖励，官方未说明",
+    "source_url": "https://x.com/gmgnai/status/2133480049986916759",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://gmgn.ai/2026",
+      "https://x.com/haze0x/status/2133484638379315341",
+      "https://x.com/gmgnai/status/2133486381372670222",
+      "https://pbs.twimg.com/media/HZuqhJOaoAE3Lsq.jpg",
+      "https://x.com/gmgnapp001/status/2131986034602950688"
+    ],
+    "collected_at": "2026-12-18T09:07:20+08:00"
+  },
+  {
+    "id": "2026-12-16-deposit-rewards-first-deposit-match",
+    "date": "2026-12-16",
+    "datetime": "2026-12-16T19:55:30+08:00",
+    "category": "功能",
+    "title": "官方宣布 Deposit Rewards 在 GMGN App 上线：首充最高匹配 50 USDC（12-15「First deposit matched ?」预告落地）",
+    "summary": "2026-12-16 19:55:30 Asia/Shanghai（晚于当日 15:10:18 扫描），官方 App 号 @gmgnapp001 发文「Get your deposit doubled 🎁 / Deposit Rewards is live on GMGN App. / Get up to 50 USDC on your first deposit. / Card, Apple Pay and more, from $30.」，链接到活动页 https://gmgn.ai/activities/deposit-rewards。配图写「Make your first deposit. We'll match it — Up to 50 USDC」，与 12-15 22:07 的「First deposit matched ?」COMING SOON 预告对应，即该预告已正式上线。\n随后 19:59 官方在帖下连发 3 条规则（UTC 时间）：\n• 玩法：在 App 入金 $30+；入金后 7 天内任意 4 天每天交易 $100+（买卖都算）；每个交易日次日发放奖励，比例依次 20% / 20% / 20% / 40%。\n• 对象：面向美国、澳大利亚、瑞士、挪威及 17 个欧盟国家，且从未在 GMGN 入金或交易过的账户；部分老用户也会在 App 内看到特别优惠。\n• 时间与限制：首次入金需在 12-16 00:00 至 12-22 23:59 UTC（即 12-16 08:00 至 12-23 07:59 UTC+8）之间完成，首充后 24 小时内的追加充值也计入；奖励预算用完即止。4 笔奖励全部发放前，提现、转出到外部地址或导出私钥会取消剩余奖励。\n活动页为前端渲染，静态抓取未取到规则正文。评论区多为用户询问所在国家是否开放（印尼、印度、巴西、孟加拉、拉美等）或抱怨仅限部分国家，官方在评论区没有补充回复。\n【已有】\n• GMGN App 上线 Deposit Rewards（首充匹配）：首次入金最高匹配 50 USDC\n• 入金渠道包括银行卡、Apple Pay 等，门槛 $30 起\n• 奖励不是一次到账：入金后 7 天内任意 4 天各交易 $100+（买卖都算），次日按 20% / 20% / 20% / 40% 分 4 次发放\n• 限地区（美国、澳大利亚、瑞士、挪威及 17 个欧盟国家）、限从未入金或交易过的新账户；部分老用户在 App 内有特别优惠\n• 活动窗口 12-16 00:00 至 12-22 23:59 UTC；首充后 24 小时内追加充值计入；预算用完即止\n• 4 笔奖励发完前提现 / 转出到外部地址 / 导出私钥，取消剩余奖励\n【在推】\n• 用首充匹配补贴拉新用户入金，并用「7 天内 4 个交易日」的分期发放把入金用户转成持续交易用户；与招聘中「下载 → 注册 → 入金 → 首单」转化漏斗方向一致\n【要做】\n• 匹配比例（是否 1:1 翻倍）、奖励以何种形式发放（USDC 还是交易金）、能否提现，官方帖文未说明\n• 部分老用户的「特别优惠」内容未公布\n• 网页端是否同步、活动结束后是否常态化，未说明",
+    "source_url": "https://x.com/gmgnapp001/status/2133169141083406807",
+    "source_label": "X @gmgnapp001",
+    "related_urls": [
+      "https://x.com/gmgnapp001/status/2133170041533370761",
+      "https://x.com/gmgnapp001/status/2133170107564364040",
+      "https://x.com/gmgnapp001/status/2133170160873926972",
+      "https://gmgn.ai/activities/deposit-rewards",
+      "https://pbs.twimg.com/media/HZqIrv5a0AA-A_3.jpg",
+      "https://x.com/gmgnapp001/status/2132839934876955040"
+    ],
+    "collected_at": "2026-12-17T09:07:06+08:00"
+  },
+  {
+    "id": "2026-12-16-wallet-profile-clan-popup",
+    "date": "2026-12-16",
+    "datetime": "2026-12-16T10:43:40+08:00",
+    "category": "功能",
+    "title": "官方宣布钱包/主页/战队详情弹窗：点击任意钱包、个人主页或战队即在弹窗中查看详情，不离开当前页面，可一键展开为完整页",
+    "summary": "2026-12-16 10:43:40 Asia/Shanghai（晚于当日 09:10:38 扫描），官方 @gmgnai 发文「Stop opening 10+ tabs just to DD wallets.」：Click any wallet, profile, or clan on GMGN to view details in a popup—never leave your page. Hit the top-right expand icon for full view. Switch anytime: Settings → Wallet/Profile/Clan Settings → Click Address.\n配图：背景是代币详情页（左侧 K 线、持有人列表），前景浮出一个钱包详情弹窗。弹窗头部是钱包「阿峰_Afeng」（X 56.86K 粉丝）、地址与钱包年龄 634d，右上有 Track、Wallet Copy、分享、（疑似）特别关注/标记图标，以及展开为完整页的图标；右上角可选 1D / 7D / 30D。弹窗内容包括 7D Realized PnL -26.01% / +$37K、Win Rate 66.82%、12 月盈亏日历、Analysis（余额、7D 平均持仓时长、7D 成本、7D 平均成本/平均卖出、7D 平均已实现利润、7D 手续费、7D 成交量、被追踪/备注数）、收益分布（Token 506）、Phishing check（Blacklist / Didn’t buy / Sold > Bought / Buy/Sell in 5s）、Avg Buy MC Distribution，下方有 Recent PnL / Holdings / Activity / Callout / Deployed Tokens 标签和代币搜索框。\n评论区有用户称「popup view saves the scroll fatigue」；官方在帖下没有补充回复。\n【已有】\n• 在 GMGN 上点击任意钱包、个人主页（profile）或战队（clan），以弹窗形式打开其详情，不用离开当前页面、不用新开多个标签页\n• 弹窗右上角展开图标可切换到完整详情页\n• 可随时切换点击行为：Settings → Wallet/Profile/Clan Settings → Click Address\n• 钱包弹窗内可直接看盈亏/胜率/盈亏日历/分析/收益与买入市值分布/Phishing check，以及 Recent PnL、Holdings、Activity、Callout、Deployed Tokens，并可 Track、Wallet Copy\n【在推】\n• 减少研究钱包（DD）时反复开标签页、来回跳转，把钱包/主页/战队尽调留在当前交易或追踪页面内完成\n【要做】\n• 适用端（网页 / App / TG）、覆盖哪些链，官方未说明\n• 默认点击是弹窗还是跳转、个人主页与战队弹窗展示哪些内容，官方未细说",
+    "source_url": "https://x.com/gmgnai/status/2133030268714061946",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://pbs.twimg.com/media/HZoLoJ_boAAlhqf.jpg"
+    ],
+    "collected_at": "2026-12-16T15:10:18+08:00"
+  },
+  {
+    "id": "2026-12-15-first-deposit-matched-teaser",
+    "date": "2026-12-15",
+    "datetime": "2026-12-15T22:07:21+08:00",
+    "category": "功能",
+    "title": "官方 @gmgnapp001 预告「First deposit matched ?」Coming Soon：疑似首充匹配/入金奖励活动，细节未公布",
+    "summary": "2026-12-15 22:07:21 Asia/Shanghai，官方 App 号 @gmgnapp001 发了一条只有「👀」的推文，配图是 GMGN logo + 一块被黑布盖住、底部发绿光的物体，上方写「First deposit matched ?」，中间大字「COMING SOON」。官方没有配文字说明，也没有在评论区回复；评论多为「👀」「What's coming」等猜测，另有用户提到某代币社区的「first buy matched」，与 GMGN 活动的关系不明。\n【已有】\n• 暂无：目前只有官方预告图，没有入口或规则\n【在推】\n• 「First deposit matched」即将推出（Coming Soon），从字面看可能是针对首次入金的匹配奖励/入金激励，与招聘中「下载 → 注册 → 入金 → 首单」转化漏斗方向一致；也可能与代币/交易相关，尚不能确定\n【要做】\n• 活动形式（匹配比例、上限、币种）、适用端（App / 网页）、上线时间、面向新用户还是全部用户，均未公布，待正式发布确认",
+    "source_url": "https://x.com/gmgnapp001/status/2132839934876955040",
+    "source_label": "X @gmgnapp001",
+    "related_urls": [
+      "https://pbs.twimg.com/media/HZlegQHb0AAz8c3.jpg"
+    ],
+    "collected_at": "2026-12-16T09:10:38+08:00"
+  },
+  {
+    "id": "2026-12-15-cooking-skip-block0-fee",
+    "date": "2026-12-15",
+    "datetime": "2026-12-15T15:59:44+08:00",
+    "category": "功能",
+    "title": "官方宣布 GMGN Cooking 支持跳过 Block-0 费用：在 Pumpfun 发币时可开启「Skip Block-0 fee」，并选择 Same-block swap 或 Direct transfer",
+    "summary": "2026-12-15 15:59:44 Asia/Shanghai（晚于当日 15:04:11 扫描），官方 @gmgnai 发文「⚡️ GMGN Update - Skip Block-0 Fee」：GMGN Cooking now lets you skip the Block-0 fee when you create a memecoin on Pumpfun. Simply enable “Skip Block-0 fee” before launch and choose between Same-block swap and Direct transfer.\n配图标题「Skip Block-0 Fee」，副标题「The creator buys the full bundle allocation in the launch transaction.」。左侧是 Cooking 发币设置：Presets（SOL / Fee Split / Mayhem）、开关行（0B+0S、Auto-sell(0)、Send Supply），下方「Bundle/Sniper Configuration」（Bundle (0/3)、Manual / Random、Group 1–6）；其中「Skip Block-0 fee」开关已打开，下面是「Same-block swap」「Direct transfer」两个选项，再下方列出 Creator（Dev Wallet）与 Wallet 01 / Wallet 02 及各自 SOL 金额。右侧说明两种方式：Same-block swap——Creator 先 Sell，经兑换后 Buy，由 Wallet 01 / Wallet 02 买入，标「SAME BLOCK」；Direct transfer——Creator 直接 Send tokens 给 Wallet 01 / Wallet 02。\n评论区部分用户不满（认为这是在帮开发者隐藏/规避捆绑买入的痕迹），也有「all of these will show on bubblemaps」等说法；官方在帖下没有补充回复。\n【已有】\n• GMGN Cooking 在 Pumpfun 创建 meme 币时，可跳过 Block-0 费用\n• 发币前开启「Skip Block-0 fee」，可选 Same-block swap（创建者卖出、捆绑钱包在同一区块买入）或 Direct transfer（创建者直接把代币转给捆绑钱包）\n• 配图说明：创建者在发币交易中买入全部捆绑份额（creator buys the full bundle allocation in the launch transaction）；入口在 Cooking 的 Bundle/Sniper Configuration 区域\n【在推】\n• 降低 Pumpfun 发币方的发币/捆绑成本，把 Cooking 做成更顺手的开发者发币工具\n【要做】\n• 是否支持 Pumpfun 以外的发射台、具体省多少费用、App/网页端覆盖范围，官方未说明\n• 两种模式对链上痕迹/捆绑检测展示的影响，官方未说明",
+    "source_url": "https://x.com/gmgnai/status/2132747420136309110",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://pbs.twimg.com/media/HZkKFfqaEAAAv69.jpg"
+    ],
+    "collected_at": "2026-12-16T09:10:38+08:00"
+  },
+  {
+    "id": "2026-12-14-follow-crossplatform-callouts-callers",
+    "date": "2026-12-14",
+    "datetime": "2026-12-14T20:30:30+08:00",
+    "category": "功能",
+    "title": "官方宣布跨平台关注喊单：可关注 FOMO / Pump / Axiom 上的喊单人，并追踪其交易（喊了什么、是否买入、赚了多少）",
+    "summary": "2026-12-14 20:30:30 Asia/Shanghai（晚于当日 15:04 扫描），官方 @gmgnai 发文「Follow Callouts Across Every Platform, and Track the Callers」：GMGN now lets you follow callers on FOMO / Pump / Axiom and track their trades: what they called, whether they bought, and how much they made.\n配图标题「Follow Every Callout」：左侧是追踪流面板，顶部有 Following 101 / Following 105 / Feed 标签和 Trades / Callout 切换；流里按喊单人展示其来源平台（如 lastunknown 带 X 来源图标、Butronmrxpump 带 Pump 图标）、喊单时间、买入/持仓金额与市值、喊单原文；面板底部写「GMGN / FOMO / PUMP / Axiom, all in one feed」。右侧是喊单人主页（xet_X），右上有 Follow 和 Share 按钮；页面展示 7D RPnL +9.07% / +$3,939.09、胜率 51.91%、12 月盈亏日历，以及 Analysis 栏（7D 盈亏、未实现盈亏、平均持仓时长、7D 成本、平均成本、7D 平均卖出额、余额、持仓分布），下方有持仓列表。\n相对 10-27 的 Callout Dashboard / Callout Radar（聚合 GMGN/FOMO/PUMP 喊单），本次新增了 Axiom 来源、对喊单人本身的关注，以及把喊单与喊单人真实交易/盈亏对照起来看。\n评论区用户关注点：「whether they actually bought 是唯一重要的过滤条件」「喊了不买最没意思」；官方在该帖下没有补充回复。\n【已有】\n• 可关注 FOMO / Pump / Axiom 上的喊单人（Follow callers）\n• 追踪喊单人的交易：喊了什么、是否买入、赚了多少\n• GMGN / FOMO / PUMP / Axiom 喊单汇总到一个 Feed；Following / Feed 标签，Trades / Callout 切换\n• 喊单人主页：Follow / Share、7D 已实现盈亏与胜率、盈亏日历、持仓分析与持仓列表\n【在推】\n• 把跨平台喊单情报做成「关注喊单人 → 核对喊单与真实买卖/盈亏」的社交跟单入口，识别「喊了不买」的喊单人\n【要做】\n• 入口位置（网页 / App / TG）、关注后是否有推送提醒、Axiom 喊单的覆盖范围，官方未说明\n• 与既有 Callout Dashboard / Callout Radar、KOL 自动标注的关系未说明",
+    "source_url": "https://x.com/gmgnai/status/2132453172849639740",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://pbs.twimg.com/media/HZf-1NebEAAxEXF.jpg",
+      "https://x.com/gmgnai/status/2114915062511173650"
+    ],
+    "collected_at": "2026-12-15T09:08:35+08:00"
+  },
+  {
+    "id": "2026-12-13-gmgn-wrapped-2026",
+    "date": "2026-12-13",
+    "datetime": "2026-12-13T13:34:15+08:00",
+    "category": "功能",
+    "title": "官方宣布 GMGN Wrapped 上线：2026 年度交易回顾，可生成带邀请码的分享视频",
+    "summary": "2026-12-13 13:34 Asia/Shanghai（晚于当日 09:02 扫描），@gmgnapp001 发文：「GMGN Wrapped is live. how was your 2026, and what meme are you holding into 2027?」。此前 12-13 04:16 有用户在 @gmgnai 下问「when gmgn wrapped???」，官方 13:29 回复「soon」，随后约 5 分钟宣布上线。评论区多名用户晒出自己的年度回顾。\n从用户 @InsiderFlips 晒出的 16 秒年度回顾视频看，内容包括：\n• 开场「MY 2026 WRAPPED」工牌卡：头像、用户名、年度称号（例：「Comeback Kid」）、「332 days in the trenches」（在战壕的天数）、二维码 + 邀请码（Ref Code）\n• 动画累计盈亏曲线：按月标注节点（亏损段粉色、盈利段绿色），标出最佳月份、最佳单日\n• 总结页：2026 总盈亏（Total PnL），以及交易天数 / 交易笔数 / 盈利天数三项\n• 底部带 GMGN 品牌和「Trade like the top 1% GMGN.AI」，整段是可导出的分享视频\n【已有】\n• GMGN Wrapped 2026 年度交易回顾：年度称号、在战壕天数、按月累计 PnL 曲线、最佳月/最佳日、总盈亏、交易天数/笔数/盈利天数，生成带二维码和邀请码的分享视频\n【在推】\n• 用年终回顾做社交传播 + 拉新：分享素材自带邀请码和二维码，官方在评论区引导用户晒图、聊明年拿什么币\n【要做】\n• 入口在 App 还是网页、是否有排名/百分位、能否选年度最赚代币，官方未说明（本次视频中未出现最赚代币和排名）",
+    "source_url": "https://x.com/gmgnapp001/status/2131986034602950688",
+    "source_label": "X @gmgnapp001",
+    "related_urls": [
+      "https://x.com/gmgnai/status/2131984879588098132",
+      "https://x.com/bettervision7/status/2131845717568426366",
+      "https://x.com/InsiderFlips/status/2131991063552545007"
+    ],
+    "collected_at": "2026-12-13T15:09:05+08:00"
+  },
+  {
+    "id": "2026-12-11-foresight-interview-tw-stocks",
+    "date": "2026-12-11",
+    "datetime": "2026-12-11T13:59:50+08:00",
+    "category": "功能",
+    "title": "官方转发 Haze 专访：Velio 称 AI 相关台股资产已与 GMGN 完成一轮内测，预计很快可在 GMGN 直接交易",
+    "summary": "2026-12-11 13:59 Asia/Shanghai（晚于当日 09:09 扫描），@gmgnapp001 引用 Foresight News 12-10 14:22 发布的 Haze 深度专访长文：「Some build for the bull. We build through the bear. Our co-founder Haze sat down with Foresight News: security, new assets, and what's next for GMGN.」随后回复 Foresight 两条「感谢专访」。此前几次扫描未收录这篇专访，本次随官方转发补记。\n专访里的产品动向：\n• Velio 负责人 Dave：短期紧扣 AI 产业链，「我们和 GMGN 刚完成一轮内测，预计很快用户就能在 GMGN 上直接交易到这些 AI 相关的台股资产」，后续按赛道拓展（如太空赛道）。\n• Velio 中期尝试把「聪明钱」原生整合进 Perp DEX：看擅长某类股票或高控盘币的巨鲸如何进出场、清算价在哪、有没有大户集中开仓。\n• Haze：选 Velio 不选 Hyperliquid，是因为 Velio 能让用户交易到 Hyperliquid 上没有的新资产，不做「又一个 Hyperliquid 前端」。\n• Haze：网站前后端整体性能升级正在内测，数据表现很好，很快上线更快的专业交易终端。\n• Haze：App 改版以降门槛为主——算法热门榜（筛 24 小时最热代币）、Apple Pay 法币买币（只筛有一定市值、社区基础、波动不极端的代币）、展示交易员和战队；Web 端服务专业交易员，App 面向圈外新手。\n• Haze：支付上目前没有更宏大的新计划，只借合作伙伴轻量解决合规地区消费便利；跨链、Apple Pay 买币、GMGN Card 底层由 Tenon 支撑；Rill Wallet 用物理隔离存储 + 用户本地授权与服务端联合签名，签名延迟压到 10 毫秒以内。\n【已有】\n• 网页永续合约（Powered by Velio，加密 + 美股/RWA，BTC 最高 40x，12-02 上线）\n• App 热门榜、Apple Pay 买币、USDC 跨链交易、GMGN Card\n【在推】\n• 借专访强调「新资产」路线：永续合约走 Velio 的差异化资产，而不是接 Hyperliquid\n• 网页前后端性能升级内测中\n【要做】\n• 在 GMGN 永续合约里上线 AI 相关台股资产（Velio 称已完成一轮内测、预计很快；官方尚未公布上线时间）\n• 后续按赛道扩展更多差异化资产（Velio 提到太空赛道等）\n• Velio 中期计划把聪明钱/巨鲸进出场、清算价、集中开仓等信息原生做进永续合约（合作方规划，GMGN 侧未确认）",
+    "source_url": "https://x.com/gmgnapp001/status/2131267697648476606",
+    "source_label": "X @gmgnapp001 转发 Foresight News 专访",
+    "related_urls": [
+      "https://x.com/Foresight_News/status/2130911000815895005",
+      "https://x.com/Foresight_News/status/2130912080299741619"
+    ],
+    "collected_at": "2026-12-11T15:05:57+08:00"
+  },
+  {
+    "id": "2026-12-10-bsc-charity-token-label",
+    "date": "2026-12-10",
+    "datetime": "2026-12-10T20:25:31+08:00",
+    "category": "功能",
+    "title": "官方宣布 BSC 公益代币标签：代币税流向 Binance Charity 或 Giggle Academy 的代币，GMGN 会打上标签",
+    "summary": "2026-12-10 20:24 Asia/Shanghai @gmgnai 首发（标题误写为「Toke Tax, For Good」），20:25 编辑为「Token Tax, For Good」：On BSC charity tokens, the token's own tax goes to the official Binance Charity address or to Giggle Academy for free children's education. GMGN labels these tokens so you can spot them. 链接指向 gmgn.ai/?chain=bsc。\n配图「GMGN // CHARITY TOKENS」「Token Tax, For Good — on BSC charity tokens, token tax goes to charity」，展示两类代币卡片，税项显示 Tax 3%：\n• Binance Charity Token：Tax revenue is donated to the official Binance Charity address to support global charitable causes.\n• Giggle Charity Token：Tax revenue goes to Giggle Academy for free children's education.\n评论区有用户提到漏了 giggle-mascot，官方未回复。\n【已有】\n• GMGN 会给 BSC 上的公益代币打标签：代币自身的交易税流向 Binance Charity 官方地址，或流向 Giggle Academy（免费儿童教育）\n• 标签配说明文案，区分 Binance Charity Token 与 Giggle Charity Token 两种去向\n【在推】\n• 用代币税去向标签帮用户识别「税用在哪」，延续 BSC Token Tax、同名/仿冒代币提示等风险与属性识别能力\n【要做】\n• 标签出现在哪些页面（战壕卡片、代币详情）、是否支持筛选公益代币、是否覆盖 BSC 以外的链，官方未说明",
+    "source_url": "https://x.com/gmgnai/status/2131002366841504004",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://x.com/gmgnai/status/2131002138285527191",
+      "https://gmgn.ai/?chain=bsc"
+    ],
+    "collected_at": "2026-12-11T09:09:32+08:00"
+  },
+  {
+    "id": "2026-12-10-gmgn-send",
+    "date": "2026-12-10",
+    "datetime": "2026-12-10T20:03:57+08:00",
+    "category": "功能",
+    "title": "官方宣布 GMGN Send 上线：在对方个人主页直接按用户名转账，每笔可附留言",
+    "summary": "2026-12-10 20:03 Asia/Shanghai（晚于当日 15:12 扫描），@gmgnapp001 发文：「GMGN Send is live. Send to any username, straight from their profile. Every send can carry a note. Say gm, say thanks, say anything.」并附约 29 秒演示视频。\n视频内容：开头「Introducing Send」；用户主页（示例 yukaz @0xyukaz）在 Follow 旁新增一个纸飞机按钮；点开后是转账面板，显示收款人 yukaz @0xyukaz，金额下方可选 USDC，来源钱包为 GO Wallet，可用 10% / 25% / 50% / Max 快捷比例；确认页可「Add a note for @0xyukaz (optional)」，示例留言「talk is cheap, send you 100U」（上限 200 字），列出 Amount 100 USDC、To、From GO Wallet；随后显示「Sending 100 USDC」进度；收款方锁屏收到通知「@0xSunNFT sent you 100 USDC · Note: talk is cheap, send you 100U」等；结尾「GMGN Send」和「Send your frens in …」配 App Store / Google Play 下载与二维码。字幕包括 Send right from their / Every send can carry a n… / They'll know it came from you。\n@gmgnai 20:42 转发该帖。Haze 20:16 引用：「留下你在GMGN APP里的@用户名，我随机转点猪脚饭的钱给你。😆测试测试新功能。」之后陆续回复转账截图，21:16 说「都转完啦。今天休息，别留言啦，大家。今天测试的够够的了。」说明按 App 内 @用户名转账已可实际使用。\n【已有】\n• GMGN Send 已上线：在 GMGN App 用户个人主页直接给该用户名转账，不用复制钱包地址\n• 每笔转账可附可选留言（演示中上限 200 字），收款方通知里能看到是谁发的和留言内容\n• 演示金额以 USDC 计，从 GO Wallet 发出，支持 10% / 25% / 50% / Max 快捷比例\n• 演示界面为 App，结尾引导下载 App Store / Google Play\n【在推】\n• 用「按用户名转账 + 留言」把打赏、请客、社区互动做进 App，强化社交属性（配合喊单、战队、主播频道方向）\n【要做】\n• 网页端是否同步、支持哪些链和币种、手续费与限额，官方未说明\n• 收款方在 App 内的到账记录与留言展示位置未说明",
+    "source_url": "https://x.com/gmgnapp001/status/2130996940624293989",
+    "source_label": "X @gmgnapp001",
+    "related_urls": [
+      "https://x.com/haze0x/status/2131000024310186234",
+      "https://x.com/gmgnai/status/2131006741366317304",
+      "https://x.com/haze0x/status/2131015125599752626"
+    ],
+    "collected_at": "2026-12-11T09:09:32+08:00"
+  },
+  {
+    "id": "2026-12-08-streamers-channel",
+    "date": "2026-12-08",
+    "datetime": "2026-12-08T16:53:08+08:00",
+    "category": "功能",
+    "title": "官方宣布推出 Streamers channel：征集 Twitch / Kick / X 上的 meme 交易主播，有机会在 GMGN 网页展示",
+    "summary": "2026-12-08 16:53 Asia/Shanghai（晚于当日 15:08 扫描），@gmgnai 发文：「GMGN is launching a Streamers channel. If you stream meme trading on Twitch, Kick or X, sign up below and get featured on GMGN.」登记入口是 Google 表单「GMGN Streamer Interest Form / GMGN 直播主播意願徵集表單」。官方提醒只信任带 X GMGN 徽章的官方账号。\n官方配图为 Open Call：「Meme Trading Streamers, Let's Connect」。右侧是模拟直播卡片：LIVE、1.2K watching，底部来源标签 Twitch / Kick / X；图底写 Fill in the form, or reach out to a GMGN BD you know。\nHaze 16:55 引用该帖：「如果你爱好直播，那就来登记吧。有机会登上GMGN的网页进行展示。」17:04 回复用户「是在gmgn直播，还是多一个渠道引流，只进行展示！」：「现在是在别的地方直播，给聚合到GMGN来。后续还有一些其他功能哦。」\n@gmgnapp001 本窗口欢迎 CryptoCharming 入驻（含转发其推荐帖），属合作/社区动态，不是新功能。\n【已有】\n• 本次没有证据表明 Streamers channel 已在 GMGN 网页上线可看；官方措辞是 is launching，配图是 Open Call 征集\n【在推】\n• 推出 Streamers channel：把在 Twitch / Kick / X 直播 meme 交易的主播，聚合到 GMGN 网页展示\n• 用公开表单征集主播和内容创作者，由带官方徽章的 BD 后续联系合作\n【要做】\n• Haze 说后续还有一些其他功能，具体是什么未说明\n• 是站内嵌播放还是只做外链展示、入口位置和上线时间，官方未公布",
+    "source_url": "https://x.com/gmgnai/status/2130224146508640657",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://x.com/haze0x/status/2130224685376053590",
+      "https://x.com/haze0x/status/2130226884885795115",
+      "https://forms.gle/s84UmuUaycog9WqE6"
+    ],
+    "collected_at": "2026-12-09T09:08:52+08:00"
+  },
+  {
+    "id": "2026-12-07-coinbase-usdc-deposit",
+    "date": "2026-12-07",
+    "datetime": "2026-12-07T22:14:58+08:00",
+    "category": "功能",
+    "title": "官方宣布 Coinbase 入金上线：可从 Coinbase 直接给 GMGN 钱包充 USDC，0 手续费",
+    "summary": "2026-12-07 22:14 Asia/Shanghai（晚于当日 15:10 扫描），@gmgnapp001 发文「GMGN × @coinbase」：「Coinbase deposits are now live. Fund your GMGN wallet straight from Coinbase, 0 fee.」入口写明 GMGN App → Deposit → Coinbase。\n官方配图标题为「GMGN × Coinbase」，主文案「Deposit USDC from Coinbase」，大字「0 Fee」，画面是 USDC 硬币沿银色轨道滚向绿色 0%。帖文与配图都指向同一能力：在 GMGN App 里从 Coinbase 直接给 GMGN 钱包充 USDC，手续费为 0。\n该帖下没有官方补充回复。用户评论多为称赞 0 手续费入金更顺；另有人问喊单奖励条件、有人抱怨 X 链接 bug，官方未回应。@gmgnai 本窗口只有一条客服回复（请用户提供交易钱包地址和代币 CA，针对「滑点 20%」抱怨），不是新功能。@haze0x 本窗口无帖。\n【已有】\n• GMGN App 已支持从 Coinbase 直接给 GMGN 钱包入金\n• 配图明确写的是 Deposit USDC from Coinbase\n• 官方写明 0 fee\n• 入口：GMGN App → Deposit → Coinbase\n【在推】\n• 把交易所余额直接接到 GMGN 钱包，降低自己再走链上转账的入金摩擦\n• 用 0 手续费强化 App 入金路径，和此前 Apple Pay 买币、App USDC 跨链交易一起，缩短「账户里有钱 → 能在 GMGN 交易」\n【要做】\n• 支持哪些链上的 USDC、到账是否只有 USDC，官方未说明\n• 网页端是否同步、额度、地区限制、到账时间未公布\n• 与 Apple Pay 法币买币、GMGN Card 入金是并列通道还是替代，未说明",
+    "source_url": "https://x.com/gmgnapp001/status/2129942751039127907",
+    "source_label": "X @gmgnapp001",
+    "related_urls": [],
+    "collected_at": "2026-12-08T09:14:40+08:00"
+  },
+  {
+    "id": "2026-12-05-trenches-x-card",
+    "date": "2026-12-05",
+    "datetime": "2026-12-05T13:22:14+08:00",
+    "category": "功能",
+    "title": "官方宣布战壕上线 X Card：带 X 链接的代币可在卡片上直接看到推文、主页或社区，不必再悬停",
+    "summary": "2026-12-05 13:22 Asia/Shanghai，官方 @gmgnai 发文「⚡️ GMGN Update / X Card - Skip the hover, see tweets」：在战壕里，带 X 链接的代币会把推文、主页或社区直接展示在卡片上，不用再悬停，叙事一眼就能看清。试用入口指向 https://gmgn.ai。\n官方配图标题为「X Card — Skip the hover, see tweets」，标注 GMGN // TRENCHES、2026.12。图中是战壕代币列表：代币行可见 @handle（示例 @ElonMusk），并以内嵌 X 卡片展开一条推文（示例为 Elon Musk 的推文，含配图与中文翻译），左侧有绿色 X CARD 标记；列表仍保留市值、成交、持仓和买卖按钮。\n官方在该帖下尚未回复。评论区目前主要是称赞，没有官方补充说明。@gmgnapp001 与 @haze0x 本窗口无新帖。\n【已有】\n• 官方宣布战壕已上线 X Card\n• 带 X 链接的代币可在卡片上直接展示对应推文、主页或社区，不必再悬停查看\n• 官方配图显示战壕列表内嵌 X 推文卡片，代币行可露出 @handle，并有绿色 X CARD 标记\n• 试用入口为 gmgn.ai（指向网站首页/战壕）\n【在推】\n• 把推文/主页/社区叙事直接做到战壕扫盘卡片上，降低「先悬停再看叙事」的操作成本\n• 用一眼可见的社交内容帮助判断新盘叙事\n【要做】\n• App / Telegram / CLI 是否同步未说明，目前只看到网页战壕配图\n• 官方写的是可展示「post, profile or community」，但未说明如何切换、默认展示哪一种、是否只取最新一条推文\n• 哪些代币会出 X Card（仅「带 X 链接」），链接从代币社交资料还是提及推文来，未细说\n• 展示延迟、选帖规则与误挂风险官方未说明\n• 官方尚未在帖下补充更多细节",
+    "source_url": "https://x.com/gmgnai/status/2129083908461588917",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://gmgn.ai"
+    ],
+    "collected_at": "2026-12-05T15:12:28+08:00"
+  },
+  {
+    "id": "2026-12-03-kol-pump-auto-label",
+    "date": "2026-12-03",
+    "datetime": "2026-12-03T10:41:40+08:00",
+    "category": "功能",
+    "title": "官方宣布全链 KOL 已接入 GMGN：自动标注 Pump 钱包与 KOL 侧钱包，可查看持仓/新买入并一键关注",
+    "summary": "2026-12-03 10:41 Asia/Shanghai，官方 @gmgnai 发文「All KOLs across every chain, now on GMGN」：可查看谁在持仓、谁在新买入、具体买了什么，并更方便地关注任意 KOL；官方同时引用了 @tuults 的更新评价与截图。@tuults 于 04:36（同日早于上午扫描）写道：所有 Pump 钱包、以及大量带侧钱包的 KOL，会被自动标注。\n官方引用的配图是钱包列表：可按用户名、钱包地址或 X 链接搜索，当前展示 2325 个钱包；每行有链标识、黄色 Pump / 蓝色 KOL 标签（可同时出现），以及 7 日盈亏、交易次数、代币数和胜率。用户评论区另有代币页 Activity/成交列表截图：买卖记录上同样会出现 KOL、Pump 标签。\n官方在该帖下尚未回复。评论区有人问能否看到 KOL 卖出时机、能否按历史喊单成绩过滤；有用户抱怨标签碍眼并要求去掉，另有用户说可以自定义关闭，但官方未确认开关位置。@gmgnapp001 同期只发了「memecoin with the strongest community?」，属于互动贴，不是功能公告。@haze0x 本窗口无新帖。\n【已有】\n• 官方宣布全链 KOL 已出现在 GMGN 上\n• 可查看 KOL 谁在持仓、谁在新买入、具体买了什么，并一键关注\n• 代币页 Activity/成交列表会给钱包打上蓝色 KOL、黄色 Pump 标签（可同时出现）\n• 钱包列表支持按用户名、钱包地址或 X 链接搜索，并展示 7 日盈亏、交易次数、代币数、胜率与链标识；配图可见 2325 个结果\n• Pump 钱包以及带侧钱包的 KOL 会被自动标注（社区描述，由官方引用转发）\n【在推】\n• 把全链 KOL 与 Pump 相关地址自动识别并标到成交流/钱包列表，降低战壕里对地址的成本\n• 用「看持仓 + 看新买入 + 一键关注」把 KOL 跟踪做成可跟盘能力\n【要做】\n• App / Telegram / CLI 是否同步未说明，目前只看到网页截图\n• 自动标注规则（如何认定 KOL、侧钱包如何关联、Pump 标签覆盖哪些地址）未公布\n• 评论区询问的 KOL 卖出时机、按历史喊单成绩过滤，官方尚未回应\n• 有用户觉得标签碍眼；有人说可自定义关闭，但官方未确认开关位置与默认开闭\n• 准确率与误标风险待观察",
+    "source_url": "https://x.com/gmgnai/status/2128318721651544086",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://x.com/tuults/status/2128226907422658783",
+      "https://x.com/gmgnapp001/status/2128314178427576670"
+    ],
+    "collected_at": "2026-12-03T15:08:51+08:00"
+  },
+  {
+    "id": "2026-12-02-perpetual-velio-live",
+    "date": "2026-12-02",
+    "datetime": "2026-12-02T22:28:50+08:00",
+    "category": "功能",
+    "title": "官方宣布网页永续合约上线：Futures（Powered by Velio），支持加密与美股/RWA，BTC 最高 40x",
+    "summary": "2026-12-02 22:28 Asia/Shanghai，官方 @gmgnai 发文「GMGN x @velio_xyz」，宣传领取 50 USDT 合约体验金（加密或 AI 股票均可），持续交易有机会抽 iPhone Duo，活动链接指向 https://gmgn.ai/campaign/vt-2611?channel=banner&chain=bsc。官方随后回复指向两个 Telegram 社群：英文 t.me/gmgndex（GMGN Perp Degens）、中文 t.me/gmgndexcn（GMGN Perp DEX 体验官），社群简介均写「GMGN PREP/Perp DEX」并给出 https://gmgn.ai/perpetual。这是官方号首次就永续合约发声（11-20 仅 @haze0x 宣布 Velio 为合作伙伴，当时尚未宣布接入终端）。\n实地核验：光打开 https://gmgn.ai/perpetual 会 404 并回退到 BSC 战壕；全局导航「Perpetual 40x」进入 https://gmgn.ai/perpetual/BTC.PERP_USDC ，这是 GMGN 网页内的原生合约交易界面（图表、订单簿、最近成交、开多/开空、市价/限价/高级、全仓、默认 5x 杠杆、数量/保证金、只减仓、止盈止损、持仓/委托/历史、资金费、体验金、Whale Insights），页面标注「Futures (Powered by Velio)」，交易留在 gmgn.ai，不是跳转到 Velio 站点。市场分 Crypto 与 RWA（商品/股票）：例如 BTC/USDC 40x、ETH/USDC 25x、SOL/USDC 20x、BNB/USDC 10x、AAVE/USDC 10x，以及 GOLD、QQQ、NVDA（约 20x）等。未登录状态可看盘，下单需连钱包。活动页标题「Go Long or Short / Get 50 USDC to Try Futures / Trade to Win iPhone DUO」，活动期 2026-11-24 00:00 至 2026-12-09 20:00（UTC+8）；体验金与 MEME 交易量门槛、每日抽奖规则写在活动页。评论区有用户反馈「活动火爆，领不到」。\n【已有】\n• GMGN 网页已上线永续合约：在站内原生开多/开空，标注 Futures (Powered by Velio)\n• 导航入口为「Perpetual 40x」，有效地址形如 gmgn.ai/perpetual/BTC.PERP_USDC（光打开 /perpetual 会 404）\n• 界面含图表、订单簿、开多开空、市价/限价、杠杆、止盈止损、持仓与资金费、体验金、Whale Insights\n• 市场覆盖加密（BTC 最高 40x 等）和 RWA/股票（如 NVDA、QQQ、GOLD）\n• 官方同步上线体验金与 iPhone Duo 抽奖活动（活动页 gmgn.ai/campaign/vt-2611）\n【在推】\n• 把永续/合约做成 GMGN 站内能力，并由官方号第一次公开发活动与社群\n• 用体验金和奖品引导用户开合约户、做合约交易量\n• 同时做加密和 AI 股票/RWA 合约\n【要做】\n• App / Telegram / CLI / Agent API 是否同步未说明，目前只确认网页\n• 光访问 /perpetual 会 404，需带具体交易对路径\n• 页面展示两档费率（Taker 0.045%/Maker 0.015% 与 Taker 0.09%/Maker 0.03%），分档规则未核清\n• 限制地区不可用，细则指向 Velio 用户条款\n• 活动部分用户领取失败；活动 12-09 20:00（UTC+8）结束\n• 清算/托管/风控均标注 Powered by Velio，与 GMGN 现货自建路由的边界还需观察",
+    "source_url": "https://x.com/gmgnai/status/2128134298398326892",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://x.com/gmgnai/status/2128134426194591855",
+      "https://gmgn.ai/campaign/vt-2611?channel=banner&chain=bsc",
+      "https://gmgn.ai/perpetual/BTC.PERP_USDC",
+      "https://t.me/gmgndex",
+      "https://t.me/gmgndexcn",
+      "https://x.com/haze0x/status/2123736319545454909"
+    ],
+    "collected_at": "2026-12-03T09:14:17+08:00"
+  },
+  {
+    "id": "2026-12-02-bsc-bundle-buy",
+    "date": "2026-12-02",
+    "datetime": "2026-12-02T12:10:19+08:00",
+    "category": "功能",
+    "title": "官方宣布 BSC Bundle Buy 上线：多钱包买入打成一包一起发出，中间插不进别人的单",
+    "summary": "2026-12-02 12:10 Asia/Shanghai，官方 @gmgnai 发文「BSC Bundle Buy is Live」：支持从多个钱包一次性捆绑买入（Buy from multiple wallets in one bundle），由 GMGN 打包一起发出，中间插不进别人的单（so no one can cut in between）。试用链接指向 https://gmgn.ai/?chain=bsc。官方配图标题同为「BSC Bundle Buy is Live」，界面是战壕（Trenches）里的 Quick Trade Settings 弹窗，当前在 Buy Settings：在 Multi wallet trading 区块中新增 Bundle Buy（带说明图标），右侧有 P1 / P2 / P3 预设和 On/Off 开关（截图为 On）；其下可见 Buys value spread（配图 100%）、Buys delay（配图 0.2s）、Slippage Mode（配图 100%）。官方线程内暂无官方补充回复。多钱包交易原已在能力清单中，本次是官方宣布 BSC 上线「捆绑打包提交」，避免多笔买入之间被插队。\n【已有】\n• BSC Bundle Buy 已上线：多钱包买入打成一包一起发出，中间插不进别人的单\n• 入口在战壕 Quick Trade Settings → Buy Settings → Multi wallet trading\n• Bundle Buy 可 On/Off，并提供 P1 / P2 / P3 预设\n• 同区块还可调 Buys value spread、Buys delay（配图 0.2s）、Slippage Mode（配图 100%）\n• 官方试用入口为 gmgn.ai/?chain=bsc\n【在推】\n• 用捆绑提交保护多钱包同时买入不被插队\n• 把该能力放进战壕快捷交易设置，可开关、可走预设\n【要做】\n• Sell Settings 页签在配图中未展开，是否同样支持捆绑卖出未说明\n• 是否覆盖 App / Telegram / CLI 未说明，官方只给了网页 BSC 入口\n• P1 / P2 / P3 预设的具体含义，以及 value spread / delay / slippage 的精确规则尚未公布\n• 未说明与 Anti-MEV，或与其它链（如 Solana bundle）是否打通\n• 官方未回应评论区关于「给 bundler 提供工具」的质疑，实盘用途与风控边界还需观察",
+    "source_url": "https://x.com/gmgnai/status/2127978645843267682",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://gmgn.ai/?chain=bsc"
+    ],
+    "collected_at": "2026-12-02T15:09:57+08:00"
+  },
+  {
+    "id": "2026-12-01-upcoming-leaders",
+    "date": "2026-12-01",
+    "datetime": "2026-12-01T11:53:54+08:00",
+    "category": "功能",
+    "title": "官方宣布 Upcoming Leaders 上线：实时显示即将出块的 Solana block leader 三明治攻击风险评分，可在设置中开关",
+    "summary": "2026-12-01 11:53 Asia/Shanghai，官方 @gmgnai 发文「Turn On Upcoming Leaders」：对即将出块的 Solana block leader 给出实时三明治攻击风险评分，红色代表高被夹概率；并注明仅供参考、不保证准确。试用链接指向 gmgn.ai。官方配图是市价买卖面板：在余额/已买金额旁弹出即将出块的 leader 截断地址（如 2m1A…oAAb）、倒计时（In about 2 s）以及风险文案「Medium sandwich risk」（橙黄色）。15:02 有用户反馈「新更新后市价买卖看起来难看，旧版更好买更好卖」，官方回复「You can choose to enable or disable it yourself」，并配出设置项截图：Upcoming Leaders 带说明图标，右侧 On/Off 开关（截图为 On）。这是已上线的事前被夹风险提示，与 11 月 27 日 Anti-MEV 升级的事后 100% 赔付互补。\n【已有】\n• Upcoming Leaders 已上线：对即将出块的 Solana block leader 给出实时三明治攻击风险评分\n• 在市价买卖面板展示即将出块的 leader 标识、大约倒计时（如 In about 2 s）和风险等级（配图为 Medium sandwich risk；官方称红色代表高被夹概率）\n• 设置里有 Upcoming Leaders 开关，可自行开启或关闭\n• 官方标明仅供参考，不保证准确；试用入口为 gmgn.ai\n【在推】\n• 用即将出块节点的被夹风险提示，帮助用户在下单前避开高风险出块时段\n• 把风险提示直接放在市价买卖面板上，交易时一眼可见；不想看也可关掉\n【要做】\n• 风险分档规则（低/中/高或颜色对应）和评分算法尚未公布\n• 是否覆盖 App / Telegram / CLI 未说明，官方只给了网页试用链接\n• 未说明是否与 Anti-MEV Reduced/Secure 档联动（例如高风险时自动改路由或切档）\n• 准确性官方明确不保证，实盘有效性还需观察",
+    "source_url": "https://x.com/gmgnai/status/2127612126240158005",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://x.com/gmgnai/status/2127659556864221281"
+    ],
+    "collected_at": "2026-12-01T15:28:00+08:00"
+  },
+  {
+    "id": "2026-11-27-anti-mev-upgrade",
+    "date": "2026-11-27",
+    "datetime": "2026-11-27T17:26:55+08:00",
+    "category": "功能",
+    "title": "官方宣布 Anti-MEV 升级：开启后三明治攻击损失 100% 赔付，并公布被夹率为行业平均的 0.88 倍",
+    "summary": "2026-11-27 17:26 Asia/Shanghai，官方 @gmgnai 发文「GMGN Anti-MEV just got an upgrade」：开启 Anti-MEV 后，若仍被三明治攻击，损失 100% 覆盖，联系客服即可理赔；并称按链上数据，GMGN 交易者被夹频率仅为行业平均的 0.88 倍。推文指引开启路径为：交易设置 → Anti-MEV → Reduced。配图标题为「Anti-MEV Upgraded / Sandwich Losses 100% Covered」，左侧战壕设置弹出 Sec. 项，标注「Losses 100% Covered」，说明为「Secure: slower landing. Sandwich attack losses 100% covered, contact support to claim。」右侧对比图写「GMGN traders get sandwiched less」，来源 sandwiched.me（Solana）：Terminal 4.9×、Axiom 2.4×、GMGN 0.88×（行业均值 1.0×）。17:45 官方回复用户关于 secure mode 上链是否变慢的提问：「The core principle is to skip malicious nodes, which will not affect the transaction speed too much。」Anti-MEV 原已在交易能力清单中，本次是官方正式宣布升级，并新增赔付承诺、公开被夹率对比，以及 Reduced / Secure 档位说明。\n【已有】\n• Anti-MEV 升级：开启后若被三明治攻击，损失 100% 覆盖，联系客服理赔\n• 官方给出开启路径：交易设置 → Anti-MEV → Reduced\n• 官方配图在战壕设置展示 Sec.（Secure: slower landing），并标注 Losses 100% Covered\n• 官方引用 sandwiched.me（Solana）对比：GMGN 被夹率 0.88× 行业均值，Terminal 4.9×、Axiom 2.4×\n【在推】\n• 用 100% 赔付和公开被夹率数据，提高用户打开 Anti-MEV（尤其是 Secure/Reduced 档）的意愿\n• 通过跳过恶意节点来降低被夹，同时官方称对成交速度影响不大\n【要做】\n• 赔付细则尚未公布：适用链/端、时效、审核标准、是否仅限 Reduced/Secure 档\n• 配图写 Secure 会较慢上链，官方回复称「影响不大」——需观察跟单等场景的实际延迟\n• 未说明 Web / App / 战壕是否同一套设置，以及 Off / Reduced / Secure 等档位如何对应",
+    "source_url": "https://x.com/gmgnai/status/2126246381883170867",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://x.com/gmgnai/status/2126251161640673583"
+    ],
+    "collected_at": "2026-11-28T09:08:35+08:00"
+  },
+  {
+    "id": "2026-11-26-usdc-crosschain-official",
+    "date": "2026-11-26",
+    "datetime": "2026-11-26T21:05:22+08:00",
+    "category": "功能",
+    "title": "官方宣布 App 跨链 USDC 交易正式上线：一笔余额买多链，官方给出 8 条支持链与 <1 秒成交",
+    "summary": "2026-11-26 20:00 Asia/Shanghai，@gmgnapp001 发演示视频并写「One USDC balance. <1 second fills. Trade tokens across multiple chains。」21:05 官方 @gmgnai 引用该帖正式宣布：「Your USDC goes where the trade is. / Cross-chain trading with USDC, now on the GMGN app。」21:22 官方回复用户「支持的链是哪些」：Solana、BSC、Base、Ethereum、HyperEVM、Avalanche、Robinhood、Elysium。演示是 iOS App：Wallet 1 显示统一 USDC 余额，先用 10 USDC 买 Base 上的 $Bough，余额从 53.68 减到 43.68，再连续用同一余额在 Solana 上买 $CHILLGUY、$Fartcoin，画面打出「<1s fills」，结尾是「Deposit USDC Start Trading Today」。没有展示手续费、Gas 或手动桥接步骤。相对 10-31 @gmgnapp001 回复确认「一笔 USDC 买多链已 live」、当时【要做】里仍缺正式产品公告与适用链清单，本次是官方号正式发文，并首次给出支持链与 <1 秒成交口径。\n【已有】\n• App 内用单一 USDC 余额跨链买代币（官方号正式宣布上线）\n• 官方演示统一余额可在 Base / Solana 连续下单，宣传成交 <1 秒\n• 官方公布支持链：Solana、BSC、Base、Ethereum、HyperEVM、Avalanche、Robinhood、Elysium\n【在推】\n• 用 USDC 作为统一入金/交易余额，省去各链分别备本币和 Gas、交易中途再桥接\n• 把 HyperEVM / Avalanche / Robinhood / Elysium 一并纳入这条 App 买入路径（Elysium 在 CLI/Agent API 仍是只读，尚未宣布交易接口）\n【要做】\n• 网页端是否同步：有用户追问「网页端不行是吗」，官方只说「GMGN app可以直接使用」，未确认 Web\n• 费率、失败退款、额度与风控细则仍未公布；名单未包含 Monad / Tron / Arc（llms.txt 仍写 6 条主链）",
+    "source_url": "https://x.com/gmgnai/status/2125938966239346837",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://x.com/gmgnapp001/status/2125922528573231542",
+      "https://x.com/gmgnai/status/2125943158785855807",
+      "https://x.com/gmgnapp001/status/2125932966912405778"
+    ],
+    "collected_at": "2026-11-27T09:13:11+08:00"
+  },
+  {
+    "id": "2026-11-25-clans-web-live",
+    "date": "2026-11-25",
+    "datetime": "2026-11-25T21:52:56+08:00",
+    "category": "功能",
+    "title": "Clans / 战队上线 GMGN Web：网页端战队榜 + 实时战队 PnL，免费开放战队申请",
+    "summary": "2026-11-25 15:13 Asia/Shanghai，@gmgnapp001 宣布「Clans are now live on GMGN Web」：在浏览器里即可看 Clan Leaderboard（战队榜），点进任一战队查看 PnL、Top 代币与成员；当前榜首 WASTED WHALES +$25.81K PnL。21:52 官方 @gmgnai 正式发文「GMGN Clans Are Live」：战队实时 PnL、持仓、交易动态与喊单（token calls），一起冲榜；并宣布战队申请免费开放（Google Form）。此前 11-10 Clans 以 App/战队主页口径上线，本次是 Web 端全面开放 + 官方号正式公告。\n【已有】\n• Web 端战队榜（Clan Leaderboard），支持 1d/7d 等周期、按链（如 SOL）查看\n• 战队详情页：实时战队 PnL、持仓、交易动态、成员、Top 代币、喊单\n• 免费战队申请入口（表单审核后开通）\n【在推】\n• 战队冲榜/排行运营（官方点名榜首战队），把 KOL/社群交易群搬进终端\n【要做】\n• 观察战队内跟单/一键跟战队、战队专属奖励或积分是否跟进；「加入战队」自助能力是否补齐",
+    "source_url": "https://x.com/gmgnai/status/2125588551731683695",
+    "source_label": "X @gmgnai",
+    "related_urls": [
+      "https://x.com/gmgnapp001/status/2125487991682646221",
+      "https://gmgn.ai/clan/01M6ZVA93Q9KAE0K9RX6CAG9PK?period=7d&chain=sol",
+      "https://forms.gle/MpwhhdZ6y2buqMY87"
+    ],
+    "collected_at": "2026-11-26T09:05:17+08:00"
+  },
+  {
+    "id": "2026-11-25-web-perf-upgrade",
+    "date": "2026-11-25",
+    "datetime": "2026-11-25T11:48:21+08:00",
+    "category": "功能",
+    "title": "Haze：网页版进行为期一个月的性能升级，成交推送实测快 5.4 倍",
+    "summary": "2026-11-25 11:48 Asia/Shanghai（晚于当日 09:07 扫描），@haze0x 宣布：最近正在升级 GMGN 网页版，持续 1 个月时间；建议少开浏览器插件，以免适配问题导致卡顿。这次升级只解决一个问题——快、更快、超快。目前部分测试数据：成交推送快 5.4 倍、曲线进度加载快 3.4 倍、新池加载快 2.9 倍、新币加载快 1.8 倍。11:49 补充：以上只是其中一部分数据，升级是整体的、全面改善与提升。12:10 用「高速奔跑中给 AE86 换 V12 发动机」比喻这次底层性能更换。12:15 明确：安全系统前两周已优先升级完毕，本次只升级性能。12:23 回应战壕延迟：数据多、流量大，会继续努力，这次整体升级后再看有没有改善。@gmgnapp001 于 12:16 回应「快！更快！超快！」。官方 @gmgnai 尚未发正式产品公告。第三方快讯（Odaily / TokenPost 等）已转述同一组测试数据，并提示「成交推送」指通知传递速度、不代表下单成交速度。\n【已有】\n• 无新的交易/发现功能入口：尚未宣布网页性能升级已经全量完成\n【在推】\n• 网页版整体性能升级，已进行并计划持续约 1 个月，目标是「快、更快、超快」\n• 联创公布部分测试数据：成交推送快 5.4 倍、曲线进度加载快 3.4 倍、新池加载快 2.9 倍、新币加载快 1.8 倍（仅为部分结果，升级是整体的）\n• 安全系统约两周前已优先升级完毕；本次明确只升性能\n• 战壕因数据量/流量偏大导致的延迟，也在这次整体升级的观察范围内\n• 建议用户少开浏览器插件，以免适配问题导致卡顿\n【要做】\n• 观察是否分地区滚动上线、完成后官方是否公布全量结果与覆盖范围（Web 全站 / 战壕等）\n• 观察战壕出币延迟是否随这次升级明显改善（长期关注点）\n• 官方 @gmgnai 尚未发正式产品公告",
+    "source_url": "https://x.com/haze0x/status/2125436401168830747",
+    "source_label": "X @haze0x",
+    "related_urls": [
+      "https://x.com/haze0x/status/2125436573546377275",
+      "https://x.com/haze0x/status/2125442062153834962",
+      "https://x.com/haze0x/status/2125443142371737903",
+      "https://x.com/haze0x/status/2125445314006126861",
+      "https://x.com/gmgnapp001/status/2125443452381110382"
+    ],
+    "collected_at": "2026-11-25T15:17:17+08:00"
+  },
+  {
+    "id": "2026-11-23-pump-fomo-themes",
+    "date": "2026-11-23",
+    "datetime": "2026-11-23T22:12:00+08:00",
+    "category": "功能",
+    "title": "PUMP/FOMO 风格主题上线：一键换肤，按自己习惯的界面交易",
+    "summary": "2026-11-23 22:12 Asia/Shanghai（晚于当日 15:12 扫描），@gmgnai 发布「🎨 New Themes Are Live!」：PUMP/FOMO 风格主题已上线，可一键切换皮肤，用更适合自己的界面在 GMGN 交易；附 Try now 指向 gmgn.ai，并配界面截图。本次扫描窗口内 @gmgnapp001 / @haze0x 未转发该公告。官方未说明是 Web、App 还是全端同步，也未列出全部主题套数。\n【已有】\n• PUMP/FOMO 风格主题已上线，可一键换肤\n• 可按个人偏好切换交易界面皮肤\n【在推】\n• 用更贴近 Pump/FOMO 的视觉风格降低换平台不适\n【要做】\n• 观察是否覆盖 Web / App / Telegram 全端，以及后续是否继续加主题套数或自定义（官方未说明）",
+    "source_url": "https://x.com/gmgnai/status/2124868574057738371",
+    "source_label": "X @gmgnai",
+    "collected_at": "2026-11-24T09:11:36+08:00"
+  },
+  {
+    "id": "2026-11-20-team-tag-live",
+    "date": "2026-11-20",
+    "datetime": "2026-11-20T21:46:44+08:00",
+    "category": "功能",
+    "title": "Team Tag 上线：团队官方声音置顶，一份申请同时审代币 + DEV Team 认证",
+    "summary": "2026-11-20 21:46 Asia/Shanghai（晚于当日 15:05 扫描），@gmgnapp001 宣布「Team Tag is live on GMGN」：团队的官方声音会置顶在 Holders 顶部；把社区做起来、拿到 Team Tag，更有机会获得 Token Verified。面向发币方 / CTO / 紧密社区，并附 26 秒演示视频。22:17 官方回复给出申请表「GMGN Verification (Token & DEV Team) / GMGN 认证申请（代币 + DEV Team）」：一份申请同时审两项——①代币认证：核实官方合约，通过后在 App 各处带 GMGN 认证标识（✓），搜索同名代币时排第一（延续 11-14 已上线的 GMGN Verified）；②DEV Team 认证：最新动态置顶在该代币「持有者 → GMGN」列表顶部，喊单里用户名后带 DEV Team 标签。官方强调认证只表示已核实官方合约和 Dev 身份，不代表安全、不构成推荐；结果通过 Telegram 联系。@gmgnai 于 22:56 引用转发：「Real teams. Real communities. Now on the token page. Building one? Claim your Team Tag。」\n演示视频可见：代币详情页（图表下方 tab 含 Callouts / Holders / Activity / Trader / Order）的 Holders 列表上方出现「Claim your team tag — Apply for team and token verification」横幅与 Apply 按钮（蓝色喇叭图标、蓝紫渐变边框）；通过后在 Callouts 顶部置顶「Team holdings / Team Callouts」，带蓝色图钉、蓝色认证勾，以及团队持仓与均价成本。官方推文写 pinned to the top of Holders，申请表写「持有者 → GMGN」置顶 + 喊单 DEV Team 标签，演示侧重 Callouts 置顶，两处表述一并记录、以线上实际为准。\n【已有】\n• Team Tag 已上线：团队可作为官方声音出现在代币页\n• 申请入口：代币详情 Holders 列表上方「Claim your team tag」横幅（Apply），以及官方 Google 表单（一份申请同时审代币认证 + DEV Team 认证）\n• DEV Team 认证：官方动态置顶（文案：持有者 → GMGN 列表顶部；演示：Callouts 顶部「Team holdings」置顶卡片），喊单带 DEV Team 标签\n• 与 11-14 已上线的 GMGN Verified 打通：拿到 Team Tag「更有机会」获得官方合约认证勾选（App 各处 ✓、搜索优先）\n• 官方免责：认证只表示已核实官方合约和 Dev 身份，不是安全保证或投资建议\n【在推】\n• 以社区建设换 Team Tag，并作为冲击 Token Verified 的路径\n• 演示与文案对置顶位置（Holders vs Callouts）表述不完全一致，以线上实际为准\n【要做】\n• 观察 Web 是否同步（11-14 Verified 官方口径曾是 App；本次演示为 App 界面，未单独说明 Web）\n• 观察申请通过节奏、DEV Team 展示是否扩展到筛选器 / 安全分 / CLI",
+    "source_url": "https://x.com/gmgnapp001/status/2123775050667184522",
+    "source_label": "X @gmgnapp001 + @gmgnai",
+    "related_urls": [
+      "https://x.com/gmgnai/status/2123792604840227015",
+      "https://x.com/gmgnapp001/status/2123782916081914153",
+      "https://docs.google.com/forms/d/e/1FAIpQLScVzOzDiFK_p2rYHtGvX1KNxdi87Bj7OItIgvp6A1heEm1nYQ/viewform"
+    ],
+    "collected_at": "2026-11-21T09:15:06+08:00"
+  },
+  {
+    "id": "feat-2026-11-20-haze-velio-perps-partner",
+    "date": "2026-11-20",
+    "datetime": "2026-11-20T19:12:50+08:00",
+    "category": "功能",
+    "title": "Haze：公布 GMGN 永续合约合作伙伴 Velio，对方产品开始面向用户",
+    "summary": "2026-11-20 19:12 Asia/Shanghai（晚于当日 15:05 扫描），@haze0x 引用 @Velio_xyz 活动帖并写道：「支持，GMGN的永续合约合作伙伴 @Velio_xyz 的首场活动。他们的团队成员在之前很长一段时间与我共事。我相信他们会给链上合约市场带来不一样的产品。……恭喜团队的产品开始面向用户。」这是基线中首次由联创明确「永续合约合作伙伴」口径。被引用的是 Velio 宣布的「Velio x GMGN Genesis Night」（曼谷，11 月 27 日 19:00–23:00 GMT+7，Onchain trading insights from GMGN & Velio），Velio 称「Back for round two with @gmgnai」。@gmgnapp001 随后转发了 Haze 这条。官方未说明永续/合约交易是否已接入 GMGN 终端，也未给出上线形态与时间。\n【已有】\n• 无：GMGN 终端内永续/合约交易能力尚未被官方宣布上线（基线既有能力仍是现货 Meme 交易终端）\n【在推】\n• 与 Velio 的永续合约（链上合约）合作伙伴关系，对方产品开始面向用户\n• 双方联合线下活动（曼谷 Genesis Night，11-27）继续绑定社区\n【要做】\n• 观察 Velio 永续是否接入 GMGN Web/App/API，或仅保持品牌/流量合作\n• 官方 @gmgnai 尚未就该合作发正式产品公告",
+    "source_url": "https://x.com/haze0x/status/2123736319545454909",
+    "source_label": "X @haze0x",
+    "related_urls": [
+      "https://x.com/Velio_xyz/status/2123724925844566029",
+      "https://x.com/gmgnapp001/status/2123739158246244632"
+    ],
+    "collected_at": "2026-11-21T09:15:06+08:00"
+  },
+  {
+    "id": "2026-11-19-proxima-bundle-detection",
+    "date": "2026-11-19",
+    "datetime": "2026-11-19T01:31:48+08:00",
+    "category": "功能",
+    "title": "GMGN Update：Proxima 捆绑检测（Proxima Bundle Detection）上线",
+    "summary": "2026-11-19 01:31 Asia/Shanghai，@gmgnai 发布「⚡️ GMGN Update - Proxima Bundle Detection」：独家链上检测（only on GMGN），可在毫秒级识别用 Proxima 工具捆绑（bundle）的钱包与交易，并实时打标；附「Try now」指向 gmgn.ai。配图显示：代币详情页右侧 Trades 列表中，被识别的交易者地址旁出现红色骰子图标，悬浮提示「Proxima bundle」。\n【已有】\n• Proxima Bundle Detection：毫秒级识别通过 Proxima 工具捆绑的钱包与交易，并实时标记\n• 标记直接展示在代币页 Trades 列表的交易者地址旁（红色骰子图标 + 「Proxima bundle」提示）\n• 原有 Bundle % / 关联钱包分析（基线已有），本次细化到具体捆绑工具来源\n【在推】\n• 官方以「Exclusive / only on GMGN」强调独家链上检测能力\n【要做】\n• 观察是否扩展到其它捆绑工具，及是否进入筛选器 / 安全评分 / CLI 与 AI 接口（官方未说明）",
+    "source_url": "https://x.com/gmgnai/status/2123106912762052636",
+    "source_label": "X @gmgnai",
+    "collected_at": "2026-11-19T09:09:51+08:00"
+  },
+  {
+    "id": "feat-2026-11-16-haze-tenon-rill-partners",
+    "date": "2026-11-16",
+    "datetime": "2026-11-16T14:23:54+08:00",
+    "category": "功能",
+    "title": "Haze：伦敦公布跨链交易合作伙伴 Tenon（无链交易）与基础设施合作伙伴 Rill Wallet（安全合规）",
+    "summary": "2026-11-16 14:14–14:23 Asia/Shanghai（晚于当日 09:08 扫描），@haze0x 连发两条：①「在伦敦我们也公布了我们的跨链交易合作伙伴 TENON。Tenon 会帮助 GMGN 一起打造更好的多链多端平台以及无链交易体验」；②「很高兴在伦敦公布我们新的基础设施合作伙伴 Rill Wallet……Rill 总部位于美国纽约，获得美国多州牌照和欧盟 MiCA 授权，在安全、合规上可以给 GMGN 提供额外的助力」。两家此前（11-07）仅以 GGC London 总决赛 Silver Sponsor 身份出现（@gmgnai：Tenon 做法币出入金、跨链桥、发卡基础设施；Rill 为嵌入式钱包、强化自托管）；本次由联创升级为产品合作伙伴口径。官方未公布具体上线功能与时间。\n【已有】\n• 多链交易 + App 一笔 USDC 买多链（基线已有）；自研跨链桥此前在小范围测试\n【在推】\n• 与 Tenon 合作打造多链多端平台与「无链交易体验」（用户无需关心链）\n• 引入 Rill Wallet 作为基础设施合作伙伴，强化资产安全与合规（美国多州牌照 + 欧盟 MiCA）\n【要做】\n• 观察 Tenon 跨链/法币出入金/发卡能力是否接入 GMGN（官方未说明具体形态）\n• 观察 Rill 嵌入式钱包 / 托管安全方案是否落地到 GMGN 钱包体系\n• 官方 @gmgnai / @gmgnapp001 尚未就合作伙伴发正式产品公告",
+    "source_url": "https://x.com/haze0x/status/2122214055893151985",
+    "source_label": "X @haze0x",
+    "related_urls": [
+      "https://x.com/haze0x/status/2122211737827205608",
+      "https://x.com/gmgnai/status/2118916092324384873",
+      "https://x.com/gmgnai/status/2118916096124440816"
+    ],
+    "collected_at": "2026-11-16T15:07:00+08:00"
+  },
+  {
+    "id": "feat-2026-11-14-gmgn-verified-app",
+    "date": "2026-11-14",
+    "datetime": "2026-11-14T16:38:39+08:00",
+    "category": "功能",
+    "title": "App 上线 GMGN Verified：官方合约打勾，搜索优先展示真合约",
+    "summary": "相对既有「同名 / 头像复用代币预警」（尤其 Robinhood）：2026-11-14 16:38 Asia/Shanghai（晚于当日 15:46 扫描），@gmgnapp001 宣布「GMGN Verified is live on the app」。同一个 ticker 可能对应几十个合约，官方合约会打勾；该标记会在代币出现的各处展示，搜索会优先排出官方合约。首批覆盖 PEPE、FARTCOIN、BONK、WIF 及另外 53 个（共 57 个）。官方强调「勾选表示官方合约，不是推荐」。@haze0x 随后确认「App已经有代币验证功能」，并追问覆盖范围；@gmgnapp001 回复可在 App 查看 Verified Token 名单。@gmgnai 转发示例：PEPE 有很多链上「表亲」，现在能分清哪条是 PEPE。\n【已有】\n• App 已上线 GMGN Verified（官方合约认证勾选）\n• 代币出现的各处展示官方勾选标记\n• 搜索优先展示官方合约\n• 首批：PEPE、FARTCOIN、BONK、WIF 及另外 53 个（共 57 个）\n• 官方口径：勾选表示官方合约，不是推荐\n【在推】\n• 覆盖名单仍为首批，后续扩量节奏未说明\n• Web 是否同步上线未说明（官方口径为 App）\n【要做】\n• 观察 Web 端是否跟上、认证规则 / 申请入口，以及名单更新频率",
+    "source_url": "https://x.com/gmgnapp001/status/2121523191965487547",
+    "source_label": "X @gmgnapp001 + @gmgnai + @haze0x",
+    "related_urls": [
+      "https://x.com/haze0x/status/2121527226265116967",
+      "https://x.com/gmgnai/status/2121535475492225102",
+      "https://x.com/gmgnapp001/status/2121535620782895429"
+    ],
+    "collected_at": "2026-11-15T09:08:57+08:00"
+  },
+  {
+    "id": "feat-2026-11-13-cli-1.7.2-elysium-readonly",
+    "date": "2026-11-13",
+    "datetime": "2026-11-13T17:42:14+08:00",
+    "category": "功能",
+    "title": "gmgn-cli / Skills 1.7.2：Agent 只读接口支持 Elysium 链",
+    "summary": "相对 2026-10-29 Agent API / gmgn-cli 1.7.1（10 条链，Avalanche 已含交易）以及 2026-11-09 Web/App 上 Elysium 交易已 live：2026-11-13 17:42 Asia/Shanghai，官方仓库发布 gmgn-cli / Skills 1.7.2（npm 于 17:45 更新），合并 PR #265。服务端只读接口已提供 elysium（Kinetiq 的 HyperEVM L2，chainId 99901，原生代币 HYPE）。CLI/Skills 的只读命令现可查询 Elysium 代币、行情、持仓、追踪、Gas 与市场信号；swap / 限价单 / cooking 仍会拒绝并提示该链只读。同版本把 avalanche / elysium 补进部分自带链名单的 Skills（holder-analysis / wallet-analysis / wallet-review）。社区讨论 #266 当天反馈「elysium chain not supported」，随后发版覆盖只读侧。\n【已有】\n• Agent API / gmgn-cli 1.7.2 只读支持 Elysium：token / market / portfolio / track / gas-price / market signal / callout\n• 只读支持链现为 11 条：sol / bsc / base / eth / arbitrum / hyperevm / robinhood / arc / stable / avalanche / elysium\n• market trenches 默认平台表新增 elysium 行（服务端 76 个默认，含 montra / eleos 等发射台）\n• gmgn-holder-analysis / gmgn-wallet-analysis / gmgn-wallet-review 的链名单同时补上 avalanche 与 elysium\n【在推】\n• Elysium 的 swap / 限价单 / cooking / token-buy 仍未开放（服务端交易侧也不支持）；CLI 会明确提示该链只读\n【要做】\n• 观察是否补交易侧支持与官方 Announcements；gmgn-heat-rank 尚未纳入 elysium（需重新校准）",
+    "source_url": "https://github.com/GMGNAI/gmgn-skills/commit/9daa9d64ad560bac8ea52c1112831a786cbfe8a0",
+    "source_label": "GitHub GMGNAI/gmgn-skills + npm gmgn-cli 1.7.2",
+    "related_urls": [
+      "https://github.com/GMGNAI/gmgn-skills/pull/265",
+      "https://www.npmjs.com/package/gmgn-cli",
+      "https://github.com/GMGNAI/gmgn-skills/discussions/266"
+    ],
+    "collected_at": "2026-11-14T15:46:56+08:00"
+  },
+  {
+    "id": "feat-2026-11-10-clans-live",
+    "date": "2026-11-10",
+    "datetime": "2026-11-10T20:03:32+08:00",
+    "category": "功能",
+    "title": "Clans / 战队正式上线：战队主页 + 战队榜，申请入口已开放",
+    "summary": "相对 2026-11-09「封闭内测 / 头像冷启动 / 【在推】尚未 GA」：2026-11-10 20:03 Asia/Shanghai，@gmgnapp001 宣布「GMGN Clans are live」——每个战队有独立 Clan Page，并在 Clan Board 占位，一起冲排名、组队打猎；@gmgnai 同步转发「GMGN Clans are live.」。同线程开放申请表：入驻战队会做独立主页，成员挂战队标签，提交后通过 Telegram 联系。@haze0x：「战队功能已经登场。每一名成员，我们将为你制作 1/1 的卡牌。」当晚再发「战队内测功能申请已经开放。欢迎 P 小将们跟好友组队报名。」已有战队主页对外展示（如 Providence、磁铁帮）。官方回复称「加入战队」能力稍后补上，目前可协助加人。\n【已有】\n• Clans / 战队：官方宣布 live（Web/App 口径）\n• 战队主页（Clan Page）\n• 战队榜（Clan Board）\n• 成员战队标签 / 徽章\n• 战队入驻申请入口（Google Form，审核后开通）\n【在推】\n• 自助加入战队（官方回复 later；目前人工加人）\n• 全员自助开放（Haze 仍称内测，欢迎 P 小将组队报名）\n• 每位成员 1/1 卡牌（Haze 承诺制作）\n【要做】\n• 观察群聊 / 跟单 / 权限等社交交易能力是否随战队一起落地\n• 核对普通用户是否已能在产品内看到入口，还是仍需申请",
+    "source_url": "https://x.com/gmgnapp001/status/2120125202327810182",
+    "source_label": "X @gmgnapp001 + @gmgnai + @haze0x",
+    "related_urls": [
+      "https://x.com/gmgnai/status/2120127637687534037",
+      "https://x.com/haze0x/status/2120126242389438974",
+      "https://x.com/gmgnapp001/status/2120126699946074380",
+      "https://x.com/haze0x/status/2120289891158475225",
+      "https://docs.google.com/forms/d/e/1FAIpQLSf24X5BSe9z4Bj_Xptq5G6zoPGYwe9LmExQwLuw_6kPv_fYiQ/viewform"
+    ],
+    "collected_at": "2026-11-11T09:08:23+08:00"
+  },
+  {
+    "id": "feat-2026-11-09-elysium-live",
+    "date": "2026-11-09",
+    "datetime": "2026-11-09T21:08:07+08:00",
+    "category": "功能",
+    "title": "Elysium 链已上线：GMGN Web/App 可交易新币（Hyperliquid L2）",
+    "summary": "相对 2026-11-04「Day-1 预告 / 【在推】」：主网窗口日当晚官方确认 LIVE。@gmgnai（2026-11-09 21:08 Asia/Shanghai）：「GMGN is now live on @Enter_Elysium」并引导交易；@gmgnapp001（21:23）：「Elysium is live on the GMGN app. The Hyperliquid L2, tradable from day one.」深链落地页 https://gmgn.ai/?chain=elysium。\n【已有】\n• Elysium 链交易/发现已 live（Web + App），可交易链上新币\n• 口径对标此前 Arc / Robinhood 的首日接入，现已从预告兑现\n【在推】\n• gmgn.ai/llms.txt 仍列 6 链（Solana/ETH/Base/BSC/Monad/Tron），尚未写入 Elysium；文档更新页仍只指向 X Highlights + 站内 Feature Updates\n【要做】\n• 核对战壕/买卖/跟单/安全检查在 Elysium 的覆盖范围与 Gas（HYPE）体验；观察是否补进 llms.txt / 正式文档",
+    "source_url": "https://x.com/gmgnai/status/2119779066341655035",
+    "source_label": "X @gmgnai + @gmgnapp001",
+    "related_urls": [
+      "https://x.com/gmgnapp001/status/2119782960107024839",
+      "https://gmgn.ai/?chain=elysium",
+      "https://x.com/gmgnai/status/2117995870704869879"
+    ],
+    "collected_at": "2026-11-10T09:10:22+08:00"
+  },
+  {
+    "id": "feat-2026-11-09-clans-closed-beta",
+    "date": "2026-11-09",
+    "datetime": "2026-11-09T20:11:17+08:00",
+    "category": "功能",
+    "title": "Clans / 战队进入内测：Haze 向内测用户发放统一风格头像",
+    "summary": "相对 2026-11-04「Clans coming soon」官方预告：@haze0x（2026-11-09 20:11 Asia/Shanghai）公开感谢「参加家族、战队内测功能」的用户，并亲自为每人制作与战队风格统一的头像；随后继续批量发放定制头像并称「之后还有专属定制」。@gmgnapp001 转发该帖，侧面确认 Clans/战队产品已进入封闭内测，而非纯征集营销。\n【在推】\n• Clans / 家族·战队：已进入内测（closed beta），尚无面向全量用户的正式发版公告\n• 内测运营：统一战队风格头像 / 后续专属周边，用于冷启动与身份认同\n【已有】\n• 仍无公开入口与正式文档；产品能力细则（成员/权限/群内跟单）未公布\n【要做】\n• 等待正式上线公告与 Web/App 入口；核对与社交社区招聘方向（喊单/关注/Feed/信誉）的落地范围",
+    "source_url": "https://x.com/haze0x/status/2119764763555278906",
+    "source_label": "X @haze0x + @gmgnapp001",
+    "related_urls": [
+      "https://x.com/haze0x/status/2119812482764263615",
+      "https://x.com/gmgnai/status/2117945678508994625"
+    ],
+    "collected_at": "2026-11-10T09:10:22+08:00"
   },
   {
     "id": "feat-2026-11-04-elysium-day1",
@@ -79,7 +796,7 @@
     "summary": "从招聘 JD 推断的产品能力方向（岗位名不重要，看要建什么）。 证据岗：产品经理（热点交易方向）· GMGN。 投递 hr@gmgn.ai。\n【已有】\n• 多链 meme 交易终端与 App 交易模块已在服务用户\n【在推】\n• 把链上新玩法/热点机制快速产品化到 Web 高频交易体验\n• 用运营数据与社群互动驱动功能公告与转化\n【要做/从招聘推断】\n• 监控链上新玩法并拆解机制 → 产品方案\n• 交易功能迭代与跨职能打磨（UI/前后端/测试）\n• 客诉根因分析与快速修复上线通道\n• 产品功能运营 + 用户运营（公告配置、社群转化）\n• 创新交易功能探索",
     "source_url": "https://gmgn.ai/blog/zh-cn/pm-meme-trading/",
     "source_label": "Careers JD",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "feat-2026-10-31-usdc-multichain-live",
@@ -286,7 +1003,7 @@
     "summary": "GMGN Global Championship（GGC）Season 1 公布，赛期约 10/17–10/27 UTC。属赛事活动，非功能发布。",
     "source_url": "https://x.com/gmgnai/status/2108564198225859055",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "overlay-2026-10-08-giga",
@@ -308,7 +1025,7 @@
     "summary": "从 X 招聘帖推断的产品能力方向（岗位名不重要）。 证据：热门榜单运营专员×2。 haze@gmgn.ai。（haze0x_only_not_on_careers_hub）\n【已有】\n• 跨链热门榜 / 热门 MEME 能力已有\n【在推】\n• 人工运营加持的热门榜曝光与正口碑\n【要做/从招聘推断】\n• 全链热门第一时间发现与榜单 curation",
     "source_url": "https://x.com/haze0x/status/2105847342427676989",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "haze-2026-09-30-callout-35-partners",
@@ -330,7 +1047,7 @@
     "summary": "合约尽职调查 Skill：安全扣分过程更透明；未读字段一律不通过，避免漏检。",
     "source_url": "https://x.com/gmgnai/status/2104600455657738648",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "d56b74eca0dc2804",
@@ -341,7 +1058,7 @@
     "summary": "从 X 招聘帖推断的产品能力方向（岗位名不重要）。 证据：中英文客户运营×3。 haze@gmgn.ai。（haze0x_only_not_on_careers_hub）\n【已有】\n• 1V1 客服 / 投诉处理通道\n【在推】\n• 更长在线、更高服务口碑、中英全球化\n【要做/从招聘推断】\n• 高频交易/性能问题一线响应",
     "source_url": "https://x.com/haze0x/status/2102976871571009965",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "haze-2026-09-23-pinned-hiring",
@@ -374,7 +1091,7 @@
     "summary": "从招聘 JD 推断的产品能力方向（岗位名不重要，看要建什么）。 证据岗：产品经理（社交社区方向）· GMGN App。 投递 hr@gmgn.ai。\n【已有】\n• 交易、行情、跟单已跑通\n• 喊单 / 关注追踪 / 信息流 / 个人主页 / 榜单模块已在迭代\n【在推】\n• 从单人盯盘工具转向互相影响、互相跟随的交易社区\n【要做/从招聘推断】\n• 关系链冷启动（打开即有可看可关注）\n• 信息流排序与创作者激励\n• 信誉体系 + 反刷量 / 反女巫\n• 社区指标闭环：关注渗透、跟单转化、创作者留存",
     "source_url": "https://gmgn.ai/blog/zh-cn/pm-social-community/",
     "source_label": "Careers JD",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "d2ac372eaa0b2a30",
@@ -385,7 +1102,7 @@
     "summary": "从招聘 JD 推断的产品能力方向（岗位名不重要，看要建什么）。 证据岗：产品经理（用户转化方向）· GMGN App。 投递 hr@gmgn.ai。\n【已有】\n• Web + App 双端产品能力已跑通\n【在推】\n• 把每个新用户送到第一笔交易，再留下、再带人\n【要做/从招聘推断】\n• 下载→注册→入金→首笔交易全漏斗\n• Onboarding / 空状态 / 首单路径\n• Push / 邮件 / 站内消息生命周期触达\n• 邀请裂变、返佣激励（含防刷与 ROI）\n• A/B 实验与转化归因",
     "source_url": "https://gmgn.ai/blog/zh-cn/pm-user-conversion/",
     "source_label": "Careers JD",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "fb4672cfc266317d",
@@ -396,7 +1113,7 @@
     "summary": "从招聘 JD 推断的产品能力方向（岗位名不重要，看要建什么）。 证据岗：EVM 交易路由工程师（EVM Routing Engineer）· GMGN。 投递 hr@gmgn.ai。\n【已有】\n• EVM 路由核心链路已在生产\n【在推】\n• 路径质量与端到端延迟持续优化\n• 路由质量验证与线上归因\n【要做/从招聘推断】\n• 流动性池发现、交易构建、多跳/拆单\n• 新增 DEX / Launchpad：合约侧报价执行 + 服务端池模型适配\n• Uniswap V2/V3/V4 与 bonding curve 发射台深度支持\n• MEV/抢跑/夹子防护相关执行优化",
     "source_url": "https://gmgn.ai/blog/zh-cn/evm-routing-engineer/",
     "source_label": "Careers JD",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "f9a2b4670fb9a4fd",
@@ -407,7 +1124,7 @@
     "summary": "从招聘 JD 推断的产品能力方向（岗位名不重要，看要建什么）。 证据岗：链上数据开发工程师（Onchain Data Engineer）· GMGN。 投递 hr@gmgn.ai。\n【已有】\n• 多链采集与业务数据集已在服务产品\n【在推】\n• 更快纳入新链、新协议形态\n【要做/从招聘推断】\n• 新增 EVM 链与 Solana 生态采集全链路\n• DEX / Launchpad 协议解析（AMM V2/V3/V4 hook、bonding curve）\n• 池发现、费率、发行阶段、成交归属准确建模\n• 数据质量、重组与节点异常治理",
     "source_url": "https://gmgn.ai/blog/zh-cn/onchain-data-engineer/",
     "source_label": "Careers JD",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "8f0ec66e2b76ea41",
@@ -418,7 +1135,7 @@
     "summary": "从招聘 JD 推断的产品能力方向（岗位名不重要，看要建什么）。 证据岗：高级服务端开发工程师 · GMGN。 投递 hr@gmgn.ai。\n【已有】\n• 链上交易服务端已上线有真实用户\n【在推】\n• 高峰吞吐、降延迟、局部故障隔离\n【要做/从招聘推断】\n• 核心服务性能优化（慢查询/锁/内存）\n• 并发控制与流量保护\n• 幂等/重试/状态恢复（防重复下单）\n• RPC 与第三方故障切换、监控压测灰度",
     "source_url": "https://gmgn.ai/blog/zh-cn/senior-backend-engineer/",
     "source_label": "Careers JD",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "93fc2ef82c9cd322",
@@ -429,7 +1146,7 @@
     "summary": "从招聘 JD 推断的产品能力方向（岗位名不重要，看要建什么）。 证据岗：高级区块链开发工程师（跨链方向）· GMGN。 投递 hr@gmgn.ai。\n【已有】\n• 面向多链生态的资产跨链兑换产品已在建设/有真实用户（JD 表述）\n• 跨链或 Gas Sponsor 生产经验被列为硬性考察方向之一\n【在推】\n• 更低成本、更少操作完成跨链交易\n• 复杂链上交互收成简单可靠体验\n【要做/从招聘推断】\n• 跨链执行流：源链入金识别 → 目标链交易执行 → 结算状态跟踪\n• 多阶段状态同步、失败重试、异常恢复\n• 协议接入与费用：模拟、滑点、Gas 估算、动态费用\n• 高并发 Gas 代付（Gas Sponsor）：调度、代付额度、预算控制、费用核算、防滥用\n• 结算对账、退款/补偿、防重复执行与重复支付\n• 可观测性与生产故障处理（兑换失败、流动性不足、Gas 波动、RPC 异常）\n【加分信号/相邻能力】\n• Intent / Solver\n• 账户抽象 / Paymaster\n• 交易中继\n• 多链流动性管理",
     "source_url": "https://gmgn.ai/blog/zh-cn/senior-blockchain-engineer-crosschain/",
     "source_label": "Careers JD",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "f506bfc459863990",
@@ -440,7 +1157,7 @@
     "summary": "从招聘 JD 推断的产品能力方向（岗位名不重要，看要建什么）。 证据岗：智能合约工程师（Launchpad 方向）· GMGN。 投递 hr@gmgn.ai。\n【已有】\n• 站内已支持第三方发射台/新盘发现与交易\n【在推】\n• 端到端自有 Launchpad 协议（对标 Pump.fun 类机制）\n【要做/从招聘推断】\n• Bonding Curve 定价\n• 虚拟流动性池 ↔ 真实流动性池切换\n• 代币发行、手续费与分润\n• 流动性自动迁移\n• 合约与 Go 后端数据流对接\n• 资金流安全与对抗 MEV/夹子设计",
     "source_url": "https://gmgn.ai/blog/zh-cn/smart-contract-engineer-launchpad/",
     "source_label": "Careers JD",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "haze-2026-09-22-crosschain-share-portfolio",
@@ -462,7 +1179,7 @@
     "summary": "从 X 招聘帖推断的产品能力方向（岗位名不重要）。 证据：Golang 基础设施/后端工程师。 hr@gmgn.ai。（haze0x_only_not_on_careers_hub）\n【已有】\n• 战壕多链新盘信息流已上线\n【在推】\n• 出币再快 1ms/1μs；行情爆炸仍稳\n【要做/从招聘推断】\n• 可承载百倍流量的交易/行情基础设施",
     "source_url": "https://x.com/haze0x/status/2101919245756223672",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "b1f640e2c542b232",
@@ -473,7 +1190,7 @@
     "summary": "讲解 GMGN 图表上的 FOMO 喊单标记，以及出现后该检查哪些安全/持仓信号。",
     "source_url": "https://gmgn.ai/blog/how-to-read-fomo-calls-on-gmgn-chart/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "7d4deed82c4b23c6",
@@ -484,7 +1201,7 @@
     "summary": "中文教程：怎么在 GMGN K 线上看 Fomo 喊单？。",
     "source_url": "https://gmgn.ai/blog/zh-cn/how-to-read-fomo-calls-on-gmgn-chart/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "e7004bca605e0ba1",
@@ -495,7 +1212,7 @@
     "summary": "介绍如何在 Arc 链购买 Memecoin，并对比 Arc 与 Robinhood Chain 的差异。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/how-to-buy-memecoins-on-arc/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "76fc7a24ae13af5e",
@@ -506,7 +1223,7 @@
     "summary": "对比 Robinhood、Solana、BSC 上常见 Meme 发射台差异，帮你选入口。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "76fc7a24ae13af5e",
@@ -517,7 +1234,7 @@
     "summary": "澄清 $MEME（Meme 币）与 AMC 股票代币是否为同一资产，避免买错。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "haze-2026-09-18-go-roadmap-30d",
@@ -539,7 +1256,7 @@
     "summary": "token-buy Skill：解析 ticker、做安全检查并给出下单规模建议，需用户确认后执行。",
     "source_url": "https://x.com/gmgnai/status/2100785131254632646",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "overlay-2026-09-17-gmgn-go",
@@ -561,7 +1278,7 @@
     "summary": "Arc 公链从上线首日即可在 GMGN 交易与发现。",
     "source_url": "https://x.com/gmgnai/status/2100197212399845701",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "34c78a7ca7ebf1dc",
@@ -572,7 +1289,7 @@
     "summary": "图表新增 Fomo Thesis / Fomo Top 标记，可直接在 K 线上看到 FOMO 喊单点。",
     "source_url": "https://x.com/gmgnai/status/2100174341401170271",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "2e9ce072bf94c026",
@@ -583,7 +1300,7 @@
     "summary": "从 X 招聘帖推断的产品能力方向（岗位名不重要）。 证据：Brand & Events Marketing Manager。 X post Apply CTA; not on careers hubs。（announced_on_x_not_on_careers_hub）\n【在推】\n• 全球 in-person events / activations（联合创始人直管）\n【要做/从招聘推断】\n• 线下品牌与活动端到端",
     "source_url": "https://x.com/gmgnai/status/2099719321677410494",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "7fa4820d9d8e9571",
@@ -594,7 +1311,7 @@
     "summary": "全链支持按 RWA 与 Meme 报价类型过滤，方便筛掉不想要的报价资产。",
     "source_url": "https://x.com/gmgnai/status/2099396799186473200",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "fefd6f6e891e2e8b",
@@ -605,7 +1322,7 @@
     "summary": "Heat Rank Skill：跨链精选热门列表，用 Skills 聚合多链热度。",
     "source_url": "https://x.com/gmgnai/status/2098234606306861246",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "d75cc0e9a0c27c8d",
@@ -616,7 +1333,7 @@
     "summary": "新增对 Quote 代币的安全与流动性检查，降低配对侧风险。",
     "source_url": "https://x.com/gmgnai/status/2097933008154275844",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "d6202fe9c8e580be",
@@ -627,7 +1344,7 @@
     "summary": "从招聘 JD 推断的产品能力方向（岗位名不重要，看要建什么）。 证据岗：产品经理（链上交易方向）· GMGN App。 投递 hr@gmgn.ai。\n【已有】\n• App 买卖、跟单、行情 K 线、限价单已存在\n【在推】\n• 对标 pump.fun / fomo / Axiom，按机制层拆竞品后迭代\n【要做/从招聘推断】\n• 交易模块体验加深（买卖/跟单/图表/限价）\n• 路由成交质量作为核心监控指标\n• 用户问题可上链定位路由/计价/索引并反哺产品",
     "source_url": "https://gmgn.ai/blog/zh-cn/pm-onchain-trading/",
     "source_label": "Careers JD",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "haze-2026-09-09-foldable",
@@ -660,7 +1377,7 @@
     "summary": "Trenches 支持 SOL/BSC/Robinhood/Base/Arc 等多链合并信息流，一屏看新盘。",
     "source_url": "https://x.com/gmgnai/status/2096991802230464860",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "c230424ebaeab389",
@@ -671,7 +1388,7 @@
     "summary": "开发者评分拆成钱包声誉与代币实力两维，便于区分人设与项目质量。",
     "source_url": "https://x.com/gmgnai/status/2096986626006389047",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "f5a7e02a6c24a212",
@@ -682,7 +1399,7 @@
     "summary": "手把手：如何在 GMGN 上发现并买入 Robinhood Chain 新发射代币。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "f5a7e02a6c24a212",
@@ -693,7 +1410,7 @@
     "summary": "以 Robinhood 上热门同名盘为例，教你核对合约与标识，避免买错。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "f5a7e02a6c24a212",
@@ -704,7 +1421,7 @@
     "summary": "介绍 Robinhood 上与 NVDA 配对的 Memecoin Artificial Inu（AI）背景与注意点。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "f5a7e02a6c24a212",
@@ -715,7 +1432,7 @@
     "summary": "热盘出现后，应在 GMGN 上依次检查安全、持仓、聪明钱与流动性等要点。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "haze-2026-09-04-sidebar-plugin",
@@ -748,7 +1465,7 @@
     "summary": "Skills 市场新增图表形态识别 Skill，可辅助看盘。",
     "source_url": "https://x.com/gmgnai/status/2094799783013863557",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "023683469016e71a",
@@ -759,7 +1476,7 @@
     "summary": "OpenAPI 推出 Free / Plus / Pro 限速套餐，方便按用量接入 Agent/数据。",
     "source_url": "https://x.com/gmgnai/status/2093130053328764943",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "24e167816312e3f2",
@@ -770,7 +1487,7 @@
     "summary": "GMGN Card 上线：闲置余额可享约 5% APY，并支持 Apple/Google Pay 相关场景。",
     "source_url": "https://x.com/gmgnai/status/2090799546989494481",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "b6ab105cc54150c4",
@@ -781,7 +1498,7 @@
     "summary": "Trenches 列表内嵌迷你 K 线，扫盘时可直接看走势。",
     "source_url": "https://x.com/gmgnai/status/2089944717161275506",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "f38349aec5b0dbeb",
@@ -792,7 +1509,7 @@
     "summary": "Arbitrum 链已可在 GMGN 使用。",
     "source_url": "https://x.com/gmgnai/status/2089769132619391390",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "661f9f3c185c2d1d",
@@ -803,7 +1520,7 @@
     "summary": "可关注可信开发者，并在 Trenches 用自定义颜色/名称高亮其新盘。",
     "source_url": "https://x.com/gmgnai/status/2089698059928400118",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "1c6176e9acc0b259",
@@ -814,7 +1531,7 @@
     "summary": "组合 Trenches、Callout 与钱包追踪，提高发现早期 Meme 的效率。",
     "source_url": "https://gmgn.ai/blog/how-to-find-meme-coins-earlier/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "bbf5e3771f88c2f1",
@@ -825,7 +1542,7 @@
     "summary": "解释 Bundle（捆绑仓）概念，并演示在 GMGN 查看 Bundle % 与关联钱包。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "8bfae313d1076d53",
@@ -836,7 +1553,7 @@
     "summary": "教你如何在 GMGN 检查 BSC Meme 的买卖税/税率风险。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "8bfae313d1076d53",
@@ -847,7 +1564,7 @@
     "summary": "对比 BSC 与 Solana 在 Meme 交易体验、费用与风险上的差异。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "6b102e348b313f1e",
@@ -858,7 +1575,7 @@
     "summary": "Wallet Tracker 支持 FOMO 钱包转入/转出跟踪，便于盯资金动向。",
     "source_url": "https://x.com/gmgnai/status/2085733804489220402",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "267b87c799de4a0e",
@@ -869,7 +1586,7 @@
     "summary": "面向新手的安全交易指南：钱包、滑点、蜜罐与仓位管理基础。",
     "source_url": "https://gmgn.ai/blog/how-beginners-trade-meme-coins-safely/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "f3538519e7159943",
@@ -880,7 +1597,7 @@
     "summary": "Manifesto：付费高信念喊单产品形态上线。",
     "source_url": "https://x.com/gmgnai/status/2085351308715008186",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "84ea32aad6fd497e",
@@ -891,7 +1608,7 @@
     "summary": "Trenches 新增 Clean Layout，减少噪音、更易扫盘。",
     "source_url": "https://x.com/gmgnai/status/2085019822023397729",
     "source_label": "X",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "793881de682211a2",
@@ -902,7 +1619,7 @@
     "summary": "详解 TP/SL、追踪止盈、追踪止损在 GMGN 上的设置方法。",
     "source_url": "https://gmgn.ai/blog/how-to-set-take-profit-stop-loss-on-gmgn/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "4d52cc1e810260fd",
@@ -913,7 +1630,7 @@
     "summary": "从流动性、费用、工具与风险角度，帮你选择适合的 Meme 交易链。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "4d52cc1e810260fd",
@@ -924,7 +1641,7 @@
     "summary": "讲解如何在 Robinhood 链上用 GMGN 观察叙事/资金轮动的早期迹象。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "059d7cf2bb9010b8",
@@ -935,7 +1652,7 @@
     "summary": "gmgn-cli v1.5.3：Cooking / KOL / Smart Money / Market Signal 等能力覆盖 Robinhood。",
     "source_url": "https://github.com/GMGNAI/gmgn-skills/discussions",
     "source_label": "GitHub",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "e71b30c272d2f639",
@@ -946,7 +1663,7 @@
     "summary": "完整指南：通过 GMGN 在 Robinhood Chain 购买 CASHCAT。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "e71b30c272d2f639",
@@ -957,7 +1674,7 @@
     "summary": "Skills 教程：把 Claude 等 AI Agent 接到 GMGN，跟踪聪明钱钱包。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "e71b30c272d2f639",
@@ -968,7 +1685,7 @@
     "summary": "从发现、分析到交易，系统介绍用 GMGN 玩 Robinhood Chain Meme。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "b4ebd71af8005148",
@@ -979,7 +1696,7 @@
     "summary": "解释跨链叙事轮动，并说明如何用 GMGN 跟踪多链信号。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "b4ebd71af8005148",
@@ -990,7 +1707,7 @@
     "summary": "Skills 教程：结合 Claude 与 GMGN Skills 做 Solana 代币安全检查。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "372200be123e74e8",
@@ -1001,7 +1718,7 @@
     "summary": "里程碑：Robinhood Chain 完整集成（发射台、智能买入保护、API）。第三方 wiki，通知时请再核 X/Blog。",
     "source_url": "https://iq.wiki/wiki/gmgn/milestones",
     "source_label": "Wiki",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "cc1406d73faab58f",
@@ -1012,7 +1729,7 @@
     "summary": "Blog 产品向文章：解释 GMGN Cooking 如何把想法接到代币发射流程。",
     "source_url": "https://gmgn.ai/blog/gmgn-cooking/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "227f75c006f857b5",
@@ -1023,7 +1740,7 @@
     "summary": "Blog 产品向文章：如何把 Claude 等 AI Agent 接到链上数据、钱包分析与交易。",
     "source_url": "https://gmgn.ai/blog/gmgn-skills-for-ai-agents/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "66235866fcc3c54c",
@@ -1034,7 +1751,7 @@
     "summary": "蜜罐与 Rug 识别指南，配合 GMGN 安全检查字段一起用。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "f7eda03ca59f4e50",
@@ -1045,7 +1762,7 @@
     "summary": "2026 指南：在 Solana 上跟踪聪明钱钱包并做跟单。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "f7eda03ca59f4e50",
@@ -1056,7 +1773,7 @@
     "summary": "从新手视角对比 GMGN 与 Axiom 的功能与上手难度。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   },
   {
     "id": "f7eda03ca59f4e50",
@@ -1067,6 +1784,6 @@
     "summary": "横向对比 GMGN、Photon、BonkBot、Axiom、Trojan 等平台。（链接以 Blog 首页为准，具体 slug 可能变动）",
     "source_url": "https://gmgn.ai/blog/",
     "source_label": "Blog",
-    "collected_at": "2026-11-09T15:07:07+08:00"
+    "collected_at": "2026-12-25T15:05:40+08:00"
   }
 ]

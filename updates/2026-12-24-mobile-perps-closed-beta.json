@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-24-mobile-perps-closed-beta",
+  "date": "2026-12-24",
+  "datetime": "2026-12-24T21:01:43+08:00",
+  "category": "功能",
+  "title": "官方 @gmgnapp001 宣布 GMGN App 永续合约进入手机端封闭测试：Discover → Perps，可在 App 内看合约列表并开多/开空；Haze 称需在苹果商店更新 iOS App，目前为测试阶段",
+  "summary": "2026-12-24 21:01:43 Asia/Shanghai，官方 @gmgnapp001 发文：「GMGN Perps is now in closed beta on mobile! / Hunt memes. Trade perps. All in one app. / Go long or short, wherever you are. / 📱 GMGN App → Discover → Perps」（https://x.com/gmgnapp001/status/2136084908447805905）。配图/动图标注「GMGN APP」「PERPS CLOSED BETA」。画面中 Discover 页有 Watchlist / Tokens / Perps 三个标签，Perps 列表展示 BTC 40x、ETH 25x、BNB 10x、UNI 10x、AAVE 10x 及价格与 24h 涨跌；进入 BTC/USDC 40x 后有价格、涨跌幅、24h Turnover、K 线周期 15m / 1H / 4H / 1D / 1W / More、成交量，底部按钮 Buy/Long 与 Sell/Short。\n2026-12-24 21:03:54 @haze0x 引用该帖：「在苹果商店更新你的IOS APP。你就可以在手机端交易合约了。目前是一个测试阶段，还有一些体验做的不够好，我们正在快速改进。没有圣诞节。冲！」（https://x.com/haze0x/status/2136085458161738133）。21:14:39 @gmgnapp001 回复 Haze「Trade perps, hunt memes, all in gmgn app」；21:36:32 回复 @Velio_xyz「perp is in」。用户问「No android yet?」，Haze 21:30:59 回复「sooon」，安卓尚未确认上线。\n网页永续合约 2026-12-02 已收录上线（Futures, Powered by Velio）。本次是官方首次宣布手机 App 内的合约封闭测试，不是网页合约本身的新上线。\n【已有】\n• GMGN App 永续合约进入封闭测试，入口 Discover → Perps\n• 手机端可浏览合约列表（画面含 BTC 40x、ETH 25x、BNB / UNI / AAVE 10x）并进入交易页，提供 Buy/Long 与 Sell/Short\n• Haze 说明需在苹果商店更新 iOS App 后才能在手机端交易合约，并称目前是测试阶段\n• 网页端永续合约此前已上线\n【在推】\n• 把刷 Meme 和交易合约放进同一个 App，手机上随时开多或开空\n• 先以封闭测试放出 iOS，再改进体验\n【要做】\n• 封闭测试的开放范围、何时公测，官方未说明\n• 安卓：用户询问后 Haze 只回复「sooon」，未宣布上线\n• 杠杆上限、费率、强平规则在手机端是否与网页一致，官方未说明\n• iOS 商店页本次仍为 3.3.7（2026-12-21），更新说明仍是 Bug fixes and stability improvements，商店文案未体现合约封闭测试",
+  "source_url": "https://x.com/gmgnapp001/status/2136084908447805905",
+  "source_label": "X @gmgnapp001",
+  "related_urls": [
+    "https://x.com/haze0x/status/2136085458161738133",
+    "https://x.com/gmgnapp001/status/2136088162355331582",
+    "https://x.com/gmgnapp001/status/2136093672412463377"
+  ],
+  "collected_at": "2026-12-25T09:12:28+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-11-foresight-interview-tw-stocks",
+ "date": "2026-12-11",
+ "datetime": "2026-12-11T13:59:50+08:00",
+ "category": "功能",
+ "title": "官方转发 Haze 专访：Velio 称 AI 相关台股资产已与 GMGN 完成一轮内测，预计很快可在 GMGN 直接交易",
+ "summary": "2026-12-11 13:59 Asia/Shanghai（晚于当日 09:09 扫描），@gmgnapp001 引用 Foresight News 12-10 14:22 发布的 Haze 深度专访长文：「Some build for the bull. We build through the bear. Our co-founder Haze sat down with Foresight News: security, new assets, and what's next for GMGN.」随后回复 Foresight 两条「感谢专访」。此前几次扫描未收录这篇专访，本次随官方转发补记。\n专访里的产品动向：\n• Velio 负责人 Dave：短期紧扣 AI 产业链，「我们和 GMGN 刚完成一轮内测，预计很快用户就能在 GMGN 上直接交易到这些 AI 相关的台股资产」，后续按赛道拓展（如太空赛道）。\n• Velio 中期尝试把「聪明钱」原生整合进 Perp DEX：看擅长某类股票或高控盘币的巨鲸如何进出场、清算价在哪、有没有大户集中开仓。\n• Haze：选 Velio 不选 Hyperliquid，是因为 Velio 能让用户交易到 Hyperliquid 上没有的新资产，不做「又一个 Hyperliquid 前端」。\n• Haze：网站前后端整体性能升级正在内测，数据表现很好，很快上线更快的专业交易终端。\n• Haze：App 改版以降门槛为主——算法热门榜（筛 24 小时最热代币）、Apple Pay 法币买币（只筛有一定市值、社区基础、波动不极端的代币）、展示交易员和战队；Web 端服务专业交易员，App 面向圈外新手。\n• Haze：支付上目前没有更宏大的新计划，只借合作伙伴轻量解决合规地区消费便利；跨链、Apple Pay 买币、GMGN Card 底层由 Tenon 支撑；Rill Wallet 用物理隔离存储 + 用户本地授权与服务端联合签名，签名延迟压到 10 毫秒以内。\n【已有】\n• 网页永续合约（Powered by Velio，加密 + 美股/RWA，BTC 最高 40x，12-02 上线）\n• App 热门榜、Apple Pay 买币、USDC 跨链交易、GMGN Card\n【在推】\n• 借专访强调「新资产」路线：永续合约走 Velio 的差异化资产，而不是接 Hyperliquid\n• 网页前后端性能升级内测中\n【要做】\n• 在 GMGN 永续合约里上线 AI 相关台股资产（Velio 称已完成一轮内测、预计很快；官方尚未公布上线时间）\n• 后续按赛道扩展更多差异化资产（Velio 提到太空赛道等）\n• Velio 中期计划把聪明钱/巨鲸进出场、清算价、集中开仓等信息原生做进永续合约（合作方规划，GMGN 侧未确认）",
+ "source_url": "https://x.com/gmgnapp001/status/2131267697648476606",
+ "source_label": "X @gmgnapp001 转发 Foresight News 专访",
+ "related_urls": [
+  "https://x.com/Foresight_News/status/2130911000815895005",
+  "https://x.com/Foresight_News/status/2130912080299741619"
+ ],
+ "collected_at": "2026-12-11T15:05:57+08:00"
+}

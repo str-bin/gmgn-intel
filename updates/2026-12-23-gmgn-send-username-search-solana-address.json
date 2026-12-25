@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-23-gmgn-send-username-search-solana-address",
+  "date": "2026-12-23",
+  "datetime": "2026-12-23T17:45:06+08:00",
+  "category": "功能",
+  "title": "官方宣布 GMGN Send 更新：可直接搜索好友，用 GMGN 用户名或已关联的 Solana 地址转账（新增「Send to」收款人搜索入口）",
+  "summary": "2026-12-23 17:45:06 Asia/Shanghai（晚于当日 15:09:31 扫描），@gmgnapp001 发文（附约 27 秒演示视频）：「GMGN Send just got an update! / You can now search for friends directly and send funds using a GMGN username or a linked Solana address. / Drop your GMGN username or linked Solana address below.」（https://x.com/gmgnapp001/status/2135673042122707029）。\n视频内容：开头「GMGN Send — Send USDC to frens · New or Address」；在个人主页点「…」菜单进入 Send；打开「Send to」页面，搜索框提示「Username or wallet address」，右侧有扫码图标和联系人图标；字幕「Search by username」「Or paste a linked Solana address」；输入用户名 @0xSunNFT 后出现搜索结果（头像 + 0xSunNFT @0xSunNFT）；选中后进入金额页，收款人显示在顶部「To 0xSunNFT @0xSunNFT」，金额 $20.27、币种 USDC，来源 GO Wallet，可用余额 100.00 USDC，快捷比例 10% / 25% / 50% / Max；确认页可填写个人留言（示例「Happy New Year 🎉」，计数 18/200），列出 Amount 20.27 USDC、To、From GO Wallet、Fee $0.001，点 Send；结尾「Try Send on GMGN」配 App Store / Google Play 和二维码。\n背景：12-10 收录的 GMGN Send 上线版是「在对方个人主页直接按用户名转账」（从对方主页 Follow 旁的纸飞机按钮发起）；本次新增独立的收款人搜索入口，并且除用户名外也支持粘贴对方已关联的 Solana 地址。\n【已有】\n• GMGN Send 新增「Send to」收款人搜索：可直接搜索好友用户名，或粘贴对方已关联的 Solana 地址来转账，不必先进入对方主页\n• 搜索框支持「Username or wallet address」，带扫码和联系人入口；输入后展示匹配用户（头像、昵称、@用户名）\n• 入口演示为个人主页「…」菜单；金额以 USDC 计，从 GO Wallet 发出，支持 10% / 25% / 50% / Max\n• 确认页可附留言（上限 200 字），显示 Amount / To / From / Fee（演示 Fee $0.001）\n【在推】\n• 把按用户名转账从「去对方主页」扩展为「主动搜索/粘贴地址」，降低转账门槛，配合年末互发 gm 的社交玩法\n【要做】\n• 演示为 App 界面，网页端是否同步未说明\n• 「linked Solana address」具体指哪类关联地址、是否支持其他链地址，官方未说明",
+  "source_url": "https://x.com/gmgnapp001/status/2135673042122707029",
+  "source_label": "X @gmgnapp001",
+  "related_urls": [
+    "https://x.com/gmgnapp001/status/2130996940624293989"
+  ],
+  "collected_at": "2026-12-24T09:10:00+08:00"
+}

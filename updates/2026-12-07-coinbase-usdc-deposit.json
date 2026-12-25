@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-07-coinbase-usdc-deposit",
+  "date": "2026-12-07",
+  "datetime": "2026-12-07T22:14:58+08:00",
+  "category": "功能",
+  "title": "官方宣布 Coinbase 入金上线：可从 Coinbase 直接给 GMGN 钱包充 USDC，0 手续费",
+  "summary": "2026-12-07 22:14 Asia/Shanghai（晚于当日 15:10 扫描），@gmgnapp001 发文「GMGN × @coinbase」：「Coinbase deposits are now live. Fund your GMGN wallet straight from Coinbase, 0 fee.」入口写明 GMGN App → Deposit → Coinbase。\n官方配图标题为「GMGN × Coinbase」，主文案「Deposit USDC from Coinbase」，大字「0 Fee」，画面是 USDC 硬币沿银色轨道滚向绿色 0%。帖文与配图都指向同一能力：在 GMGN App 里从 Coinbase 直接给 GMGN 钱包充 USDC，手续费为 0。\n该帖下没有官方补充回复。用户评论多为称赞 0 手续费入金更顺；另有人问喊单奖励条件、有人抱怨 X 链接 bug，官方未回应。@gmgnai 本窗口只有一条客服回复（请用户提供交易钱包地址和代币 CA，针对「滑点 20%」抱怨），不是新功能。@haze0x 本窗口无帖。\n【已有】\n• GMGN App 已支持从 Coinbase 直接给 GMGN 钱包入金\n• 配图明确写的是 Deposit USDC from Coinbase\n• 官方写明 0 fee\n• 入口：GMGN App → Deposit → Coinbase\n【在推】\n• 把交易所余额直接接到 GMGN 钱包，降低自己再走链上转账的入金摩擦\n• 用 0 手续费强化 App 入金路径，和此前 Apple Pay 买币、App USDC 跨链交易一起，缩短「账户里有钱 → 能在 GMGN 交易」\n【要做】\n• 支持哪些链上的 USDC、到账是否只有 USDC，官方未说明\n• 网页端是否同步、额度、地区限制、到账时间未公布\n• 与 Apple Pay 法币买币、GMGN Card 入金是并列通道还是替代，未说明",
+  "source_url": "https://x.com/gmgnapp001/status/2129942751039127907",
+  "source_label": "X @gmgnapp001",
+  "related_urls": [],
+  "collected_at": "2026-12-08T09:14:40+08:00"
+}

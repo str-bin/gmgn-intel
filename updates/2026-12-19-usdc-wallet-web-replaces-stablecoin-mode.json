@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-19-usdc-wallet-web-replaces-stablecoin-mode",
+  "date": "2026-12-19",
+  "datetime": "2026-12-19T09:10:04+08:00",
+  "category": "功能",
+  "title": "网页前端出现「USDC 钱包」交易模式：用一份 Solana USDC 余额在 SOL、BSC、ETH、Base、Robinhood 交易，提示「稳定币交易模式将逐步由 USDC 钱包取代」（前端发现，官方未公告）",
+  "summary": "2026-12-19 上午扫描对比 gmgn.ai 网页前端构建（build id BZJ-GSvoE0UnXZAJ5jZei → T3ccjKfg7R31fvEKmQvXL，客户端版本 20261217-2143 → 20261218-2255） 的多语言文案和代码，发现新的「USDC 钱包」交易模式（代码内沿用 go 命名，界面上原「GO 钱包」的提示已改为「USDC 钱包」，如「GO 钱包不支持此操作」→「USDC 钱包不支持此操作」）。官方 @gmgnai / @gmgnapp001 / @haze0x 没有发公告，docs / llms / 博客也没有说明。发现时间为本扫描时间；构建版本号 20261218-2255 推测对应 12-18 22:55 左右的构建。\n前端文案要点：\n• 模式切换：「原生钱包：使用各链原生代币交易，如 SOL、BNB、ETH」/「USDC 钱包：用 USDC 交易 SOL、BSC、ETH、Base、RH 上的资产，默认防夹保护，Gas 与贿赂费自动调节，不支持捆绑。」\n• 引导：「稳定币交易模式将逐步由 USDC 钱包取代。建议把资金归集到 USDC 钱包并转为 Solana USDC，一份美元余额即可在多条链交易。」没有 USDC 钱包时提示「请前往 GMGN App 开通」。\n• 资金：「一个 USDC 余额，跨链交易。Gas 费用以 USDC 支付。支持链：SOL, BSC, ETH, Base, Robinhood」；只能往 Solana 地址充值 USDC，其他 GMGN 钱包的资产可直接转入 USDC 或跨链转入其他代币；交易扣的是 Solana 链 USDC 钱包的余额。\n• 限制：不支持归集 / 分发 / 隐私归集 / 隐私分发 / 隐私转账，只能作为接收方；暂不支持按金额卖出（按比例或数量）；暂不支持高级策略；交易不能低于 $2，余额需至少预留 $1；「USDC 钱包未激活或当前地区暂未开放」。\n关联：12-17 14:03 用户问 @gmgnai「all trades in USDC now ?」，官方只回复「soon」；截至本次扫描该对话没有新回复，也没有官方上线公告。11-26 已收录「App 跨链 USDC 交易正式上线：一笔余额买多链」。\n【已有】\n• App 端跨链 USDC 交易（11-26 官方宣布）；App 的 Deposit Rewards 规则里已使用「USDC 钱包」\n• 网页端稳定币交易模式\n【在推】\n• 网页前端加入「原生钱包 / USDC 钱包」模式切换，USDC 钱包用一份 Solana USDC 余额跨 SOL、BSC、ETH、Base、Robinhood 交易，Gas 用 USDC 支付，默认防夹\n• 官方引导把稳定币模式的资金归集到 USDC 钱包，并写明稳定币交易模式将逐步被 USDC 钱包取代，可视为对 12-17「all trades in USDC now?」的产品层回应\n【要做】\n• 是否已对所有用户开放、网页端能否直接开通 USDC 钱包（文案指向 App 开通）、地区限制范围，官方未说明\n• 稳定币模式何时下线、与 11-26 App 跨链 USDC 交易的关系，官方未说明\n• 官方尚未在 X / docs 公告",
+  "source_url": "https://gmgn.ai",
+  "source_label": "gmgn.ai 网页前端构建（i18n 文案对比）",
+  "related_urls": [
+    "https://x.com/gmgnai/status/2133442949103202349",
+    "https://x.com/gmgnai/status/2133440412341977598"
+  ],
+  "collected_at": "2026-12-19T09:10:04+08:00"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-11-20-team-tag-live",
+  "date": "2026-11-20",
+  "datetime": "2026-11-20T21:46:44+08:00",
+  "category": "功能",
+  "title": "Team Tag 上线：团队官方声音置顶，一份申请同时审代币 + DEV Team 认证",
+  "summary": "2026-11-20 21:46 Asia/Shanghai（晚于当日 15:05 扫描），@gmgnapp001 宣布「Team Tag is live on GMGN」：团队的官方声音会置顶在 Holders 顶部；把社区做起来、拿到 Team Tag，更有机会获得 Token Verified。面向发币方 / CTO / 紧密社区，并附 26 秒演示视频。22:17 官方回复给出申请表「GMGN Verification (Token & DEV Team) / GMGN 认证申请（代币 + DEV Team）」：一份申请同时审两项——①代币认证：核实官方合约，通过后在 App 各处带 GMGN 认证标识（✓），搜索同名代币时排第一（延续 11-14 已上线的 GMGN Verified）；②DEV Team 认证：最新动态置顶在该代币「持有者 → GMGN」列表顶部，喊单里用户名后带 DEV Team 标签。官方强调认证只表示已核实官方合约和 Dev 身份，不代表安全、不构成推荐；结果通过 Telegram 联系。@gmgnai 于 22:56 引用转发：「Real teams. Real communities. Now on the token page. Building one? Claim your Team Tag。」\n演示视频可见：代币详情页（图表下方 tab 含 Callouts / Holders / Activity / Trader / Order）的 Holders 列表上方出现「Claim your team tag — Apply for team and token verification」横幅与 Apply 按钮（蓝色喇叭图标、蓝紫渐变边框）；通过后在 Callouts 顶部置顶「Team holdings / Team Callouts」，带蓝色图钉、蓝色认证勾，以及团队持仓与均价成本。官方推文写 pinned to the top of Holders，申请表写「持有者 → GMGN」置顶 + 喊单 DEV Team 标签，演示侧重 Callouts 置顶，两处表述一并记录、以线上实际为准。\n【已有】\n• Team Tag 已上线：团队可作为官方声音出现在代币页\n• 申请入口：代币详情 Holders 列表上方「Claim your team tag」横幅（Apply），以及官方 Google 表单（一份申请同时审代币认证 + DEV Team 认证）\n• DEV Team 认证：官方动态置顶（文案：持有者 → GMGN 列表顶部；演示：Callouts 顶部「Team holdings」置顶卡片），喊单带 DEV Team 标签\n• 与 11-14 已上线的 GMGN Verified 打通：拿到 Team Tag「更有机会」获得官方合约认证勾选（App 各处 ✓、搜索优先）\n• 官方免责：认证只表示已核实官方合约和 Dev 身份，不是安全保证或投资建议\n【在推】\n• 以社区建设换 Team Tag，并作为冲击 Token Verified 的路径\n• 演示与文案对置顶位置（Holders vs Callouts）表述不完全一致，以线上实际为准\n【要做】\n• 观察 Web 是否同步（11-14 Verified 官方口径曾是 App；本次演示为 App 界面，未单独说明 Web）\n• 观察申请通过节奏、DEV Team 展示是否扩展到筛选器 / 安全分 / CLI",
+  "source_url": "https://x.com/gmgnapp001/status/2123775050667184522",
+  "source_label": "X @gmgnapp001 + @gmgnai",
+  "related_urls": [
+    "https://x.com/gmgnai/status/2123792604840227015",
+    "https://x.com/gmgnapp001/status/2123782916081914153",
+    "https://docs.google.com/forms/d/e/1FAIpQLScVzOzDiFK_p2rYHtGvX1KNxdi87Bj7OItIgvp6A1heEm1nYQ/viewform"
+  ],
+  "collected_at": "2026-11-21T09:15:06+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-16-wallet-profile-clan-popup",
+  "date": "2026-12-16",
+  "datetime": "2026-12-16T10:43:40+08:00",
+  "category": "功能",
+  "title": "官方宣布钱包/主页/战队详情弹窗：点击任意钱包、个人主页或战队即在弹窗中查看详情，不离开当前页面，可一键展开为完整页",
+  "summary": "2026-12-16 10:43:40 Asia/Shanghai（晚于当日 09:10:38 扫描），官方 @gmgnai 发文「Stop opening 10+ tabs just to DD wallets.」：Click any wallet, profile, or clan on GMGN to view details in a popup—never leave your page. Hit the top-right expand icon for full view. Switch anytime: Settings → Wallet/Profile/Clan Settings → Click Address.\n配图：背景是代币详情页（左侧 K 线、持有人列表），前景浮出一个钱包详情弹窗。弹窗头部是钱包「阿峰_Afeng」（X 56.86K 粉丝）、地址与钱包年龄 634d，右上有 Track、Wallet Copy、分享、（疑似）特别关注/标记图标，以及展开为完整页的图标；右上角可选 1D / 7D / 30D。弹窗内容包括 7D Realized PnL -26.01% / +$37K、Win Rate 66.82%、12 月盈亏日历、Analysis（余额、7D 平均持仓时长、7D 成本、7D 平均成本/平均卖出、7D 平均已实现利润、7D 手续费、7D 成交量、被追踪/备注数）、收益分布（Token 506）、Phishing check（Blacklist / Didn’t buy / Sold > Bought / Buy/Sell in 5s）、Avg Buy MC Distribution，下方有 Recent PnL / Holdings / Activity / Callout / Deployed Tokens 标签和代币搜索框。\n评论区有用户称「popup view saves the scroll fatigue」；官方在帖下没有补充回复。\n【已有】\n• 在 GMGN 上点击任意钱包、个人主页（profile）或战队（clan），以弹窗形式打开其详情，不用离开当前页面、不用新开多个标签页\n• 弹窗右上角展开图标可切换到完整详情页\n• 可随时切换点击行为：Settings → Wallet/Profile/Clan Settings → Click Address\n• 钱包弹窗内可直接看盈亏/胜率/盈亏日历/分析/收益与买入市值分布/Phishing check，以及 Recent PnL、Holdings、Activity、Callout、Deployed Tokens，并可 Track、Wallet Copy\n【在推】\n• 减少研究钱包（DD）时反复开标签页、来回跳转，把钱包/主页/战队尽调留在当前交易或追踪页面内完成\n【要做】\n• 适用端（网页 / App / TG）、覆盖哪些链，官方未说明\n• 默认点击是弹窗还是跳转、个人主页与战队弹窗展示哪些内容，官方未细说",
+  "source_url": "https://x.com/gmgnai/status/2133030268714061946",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://pbs.twimg.com/media/HZoLoJ_boAAlhqf.jpg"
+  ],
+  "collected_at": "2026-12-16T15:10:18+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-22-gmgn-notifications-center",
+  "date": "2026-12-22",
+  "datetime": "2026-12-22T15:42:51+08:00",
+  "category": "功能",
+  "title": "官方推出 App「GMGN Notifications（通知中心）」：新提醒和历史提醒集中在一处，按 Social / Orders / Account / Price Alerts 分类，可一键回关、查看订单失败提醒、一键全部已读",
+  "summary": "2026-12-22 15:42:51 Asia/Shanghai（晚于当日 15:07:45 扫描），官方 App 账号 @gmgnapp001 发文（附约 29.5 秒演示视频）：「Meet GMGN Notifications 🔔 / New and past alerts, all in one place.」（https://x.com/gmgnapp001/status/2135279888450126327）。\n16:04:41 官方 @gmgnai 引用该帖：「Swiped away a price alert? / Tap the bell in the GMGN app to catch up on what you missed.」（https://x.com/gmgnai/status/2135285381226799148）。\n视频画面：开头「Notifications in one place」；App 首页右上角铃铛带红色未读点，字幕「Tap the bell」；进入「Notifications」页，顶部分类标签为 All / Social / Orders / Account / Price Alerts，右上角有设置（齿轮）和「全部已读」图标。\n• Social：关注提醒，如「CryptoKal Started following you」旁有「Follow back」按钮，已互关显示「Following」；多人关注合并为「Kai and 21 others followed you」，可展开查看每个人并逐个回关（字幕「Follow back in one tap」）。\n• 账号相关：盈亏排行榜名次变化，如「#1 on the 24h PnL leaderboard — You moved up to first place.」。\n• Orders（字幕「Check order alerts」）：按 Today / Yesterday 分组的订单提醒，示例均为失败订单并带「Failed」标记：「Copy trade on SOL — Your BONK copy trade failed.」（可展开「5 orders」）、「Signal copy trade — Your GOAT buy order failed.」、「Limit buy — Your POPCAT buy order failed.」、「Limit sell — Your WIF sell order failed.」、「Take profit — Your WIF take-profit order failed.」、「Stop loss — Your MEW stop-loss order failed.」。\n• 点「全部已读」弹出确认框「Mark all as read? All notifications will be marked as read. Pins and unread dots will disappear.」，按钮 Cancel / Confirm。\n• 结尾字幕「Key updates」「In one place」，最后是「Get the GMGN app」二维码。\n社区：有用户回复「把新提醒和历史提醒都放进一个地方，这个功能确实切中痛点，不用来回翻记录」。\n此前时间线和基线均未收录 App 通知中心；网页前端多语言文案里有「通知设置 / Notifications Settings」，但没有通知中心相关的新文案变化。\n【已有】\n• GMGN App 新增统一通知中心，入口是首页右上角铃铛（带未读红点）\n• 新提醒和历史提醒集中保存，划掉的价格提醒等可以回来补看\n• 分类标签：All / Social / Orders / Account / Price Alerts\n• Social：关注提醒，一键「Follow back」回关，多人关注合并展示并可展开\n• Orders：跟单、信号跟单、限价买 / 卖、止盈、止损等订单失败提醒，按日期分组\n• Account：盈亏排行榜名次变化等账号通知\n• 一键全部已读（确认后清除置顶和未读点）\n【在推】\n• 提醒不遗漏：把价格提醒、订单结果、社交通知聚合到一个入口，提升盯盘效率\n• 借关注通知促进互相关注，强化 App 内社交关系\n【要做】\n• 官方只展示了 App，网页端是否有同样的通知中心未说明\n• 通知设置（齿轮）里能配置哪些开关、Price Alerts 分类的具体内容，视频未展示\n• 上线版本号、覆盖哪些链，官方未说明",
+  "source_url": "https://x.com/gmgnapp001/status/2135279888450126327",
+  "source_label": "X @gmgnapp001",
+  "related_urls": [
+    "https://x.com/gmgnai/status/2135285381226799148"
+  ],
+  "collected_at": "2026-12-23T09:08:49+08:00"
+}

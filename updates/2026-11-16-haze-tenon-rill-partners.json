@@ -1,0 +1,16 @@
+{
+  "id": "feat-2026-11-16-haze-tenon-rill-partners",
+  "date": "2026-11-16",
+  "datetime": "2026-11-16T14:23:54+08:00",
+  "category": "功能",
+  "title": "Haze：伦敦公布跨链交易合作伙伴 Tenon（无链交易）与基础设施合作伙伴 Rill Wallet（安全合规）",
+  "summary": "2026-11-16 14:14–14:23 Asia/Shanghai（晚于当日 09:08 扫描），@haze0x 连发两条：①「在伦敦我们也公布了我们的跨链交易合作伙伴 TENON。Tenon 会帮助 GMGN 一起打造更好的多链多端平台以及无链交易体验」；②「很高兴在伦敦公布我们新的基础设施合作伙伴 Rill Wallet……Rill 总部位于美国纽约，获得美国多州牌照和欧盟 MiCA 授权，在安全、合规上可以给 GMGN 提供额外的助力」。两家此前（11-07）仅以 GGC London 总决赛 Silver Sponsor 身份出现（@gmgnai：Tenon 做法币出入金、跨链桥、发卡基础设施；Rill 为嵌入式钱包、强化自托管）；本次由联创升级为产品合作伙伴口径。官方未公布具体上线功能与时间。\n【已有】\n• 多链交易 + App 一笔 USDC 买多链（基线已有）；自研跨链桥此前在小范围测试\n【在推】\n• 与 Tenon 合作打造多链多端平台与「无链交易体验」（用户无需关心链）\n• 引入 Rill Wallet 作为基础设施合作伙伴，强化资产安全与合规（美国多州牌照 + 欧盟 MiCA）\n【要做】\n• 观察 Tenon 跨链/法币出入金/发卡能力是否接入 GMGN（官方未说明具体形态）\n• 观察 Rill 嵌入式钱包 / 托管安全方案是否落地到 GMGN 钱包体系\n• 官方 @gmgnai / @gmgnapp001 尚未就合作伙伴发正式产品公告",
+  "source_url": "https://x.com/haze0x/status/2122214055893151985",
+  "source_label": "X @haze0x",
+  "related_urls": [
+    "https://x.com/haze0x/status/2122211737827205608",
+    "https://x.com/gmgnai/status/2118916092324384873",
+    "https://x.com/gmgnai/status/2118916096124440816"
+  ],
+  "collected_at": "2026-11-16T15:07:00+08:00"
+}

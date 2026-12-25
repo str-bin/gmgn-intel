@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-wrapped-trenches-universe-quiz",
+  "date": "2026-12-17",
+  "datetime": "2026-12-17T16:30:56+08:00",
+  "category": "功能",
+  "title": "官方推出 GMGN Wrapped 2026「Trenches Universe（战壕宇宙）」人格测试：12 道二选一题 + 年度链上数据，匹配 18 个交易人格之一，结果卡带 RIVAL / DUO 与邀请链接",
+  "summary": "2026-12-17 16:30:56 Asia/Shanghai（晚于当日 15:04:50 扫描），官方 @gmgnai 发文：「What kind of Degen are you? 💎 / Newton who sells low and buys back higher? / Icarus who buys the exact top? / Or Midas who finds a 100x but only puts in $10? / 18 characters. One Trenches Universe. / GMGN Wrapped 2026 is here. / Take the quiz and find out!」，链接 https://gmgn.ai/2026。该帖随后被设为 @gmgnai 置顶（原置顶为 12-08 Streamers channel）。\n16:49:10 @haze0x 跟进：「GMGN说我像罗宾汉，劫富济贫。我盯着大户的钱包，发现他们偷偷买了什么就发群里。结果群友赚的比我还多。今年你吃到肉了吗？快来测测看，你像战壕宇宙里的谁？」（带自己的邀请链接）；16:56:06 @gmgnai 再发一条晒结果：「I watched a coin climb for eight hours without buying. Finally bought in. Ten seconds without a new high and I'm starting to think this project has no future. / I got Icarus on GMGN. Who's your match?」。配图是一张「GMGN WRAPPED 2026 · @gmgnai」结果卡：「In the Trenches Universe, you are:」伊卡洛斯形象 + 「Icarus」+「That buy closest to the sun? Yours.」，下方 RIVAL「Zeus: He called liftoff. I flew straight to the top.」、DUO「Newton: He told me not to chase. Then he asked where I bought.」，底部 GMGN.AI / gmgn.ai/2026。\n页面 https://gmgn.ai/2026 标题为「GMGN Trenches Universe」，描述「Who are you in the Trenches Universe? View your 2026 on-chain wrapped and discover your trenches character on GMGN.AI.」。从前端代码和活动配置（config 版本 2026-12-14）看：\n• 流程为年度回顾故事页（交易量、交易过的链、按月盈亏、喊单 Callout 表现、买入的热门币等，D2–D7）→ 回顾页提供「开始测试」和「随机」入口 → 12 道二选一题（左右两个选项，可返回、可随机作答）→ 人格结果页。\n• 结果由 12 题答案与年度链上数据（交易量、盈亏、热门币盈亏、喊单数、链数等分档）加权得出；答题越少，链上数据权重越高；交易量分小户 / 中户 / 大户 / 巨鲸档。\n• 18 个人格（配置中的中文名）：牛顿、利弗莫尔、魔豆杰克、摩根、伊卡洛斯、巴菲特、芒格、马可·波罗、宙斯、孙正义、洛克菲勒、黑胡子、罗宾汉、西西弗斯、格雷厄姆、赫尔墨斯、迈达斯、花衣魔笛手。每个人格配一句 slogan、一个 RIVAL（对手）和一个 DUO（搭档）。\n• 需要登录 GMGN 账号读取年度数据；结果会保存到账号（记录人格、答题数、是否直接出结果）；支持中英文切换、背景音乐开关；结果可分享到 X（带邀请码和 #GMGN2026）或保存为图片。\n• 站内有 Wrapped 2026 入口 banner 和弹窗。\n12-13 上线的 GMGN Wrapped 2026 是年度交易回顾（年度称号、PnL 曲线等，生成分享视频）；本次是在 Wrapped 之上新增的人格测试玩法。评论区多为用户晒自己的人格，官方没有补充说明。\n【已有】\n• GMGN Wrapped 2026 新增「Trenches Universe（战壕宇宙）」人格测试，入口 https://gmgn.ai/2026\n• 年度回顾故事页之后进入 12 道二选一测试题，也可随机作答\n• 按答题结果 + 年度链上数据（交易量、盈亏、喊单、链数等）匹配 18 个交易人格之一（牛顿、伊卡洛斯、迈达斯、罗宾汉、摩根、马可·波罗等）\n• 结果卡展示人格形象、slogan、RIVAL（对手）和 DUO（搭档），可分享到 X（带邀请码、#GMGN2026）或保存图片\n• 需登录读取年度数据，结果保存到账号；支持中英文切换\n• 该推广帖已被设为 @gmgnai 置顶\n【在推】\n• 在年终 Wrapped 之上叠加可晒、可比较的人格标签（对手 / 搭档），配合邀请链接和 #GMGN2026 做社交传播与拉新；创始人 @haze0x 同步晒自己的结果带节奏\n【要做】\n• 人格与链上数据的具体计算规则、各人格占比，官方未公开\n• 适用端（网页 / App）、活动截止时间、是否有奖励，官方未说明",
+  "source_url": "https://x.com/gmgnai/status/2133480049986916759",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://gmgn.ai/2026",
+    "https://x.com/haze0x/status/2133484638379315341",
+    "https://x.com/gmgnai/status/2133486381372670222",
+    "https://pbs.twimg.com/media/HZuqhJOaoAE3Lsq.jpg",
+    "https://x.com/gmgnapp001/status/2131986034602950688"
+  ],
+  "collected_at": "2026-12-18T09:07:20+08:00"
+}

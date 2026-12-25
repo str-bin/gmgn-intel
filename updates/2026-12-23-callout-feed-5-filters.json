@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-23-callout-feed-5-filters",
+  "date": "2026-12-23",
+  "datetime": "2026-12-23T11:48:18+08:00",
+  "category": "功能",
+  "title": "官方宣布喊单 Feed 新增 5 个筛选条件：持仓金额、喊单市值、粉丝数、代币创建时间、喊单字数，入口为 Callers → Feed → Filter",
+  "summary": "2026-12-23 11:48:18 Asia/Shanghai（晚于当日 09:08:49 扫描），官方 @gmgnai 发文（配图「CALLOUT FEED NEW FILTERS」）：「Following 30+ callers shouldn't mean drowning in zero-bag shills. / 5 new Callout Feed filters are now live on GMGN — so only real conviction hits your screen: - Holding Amount — verify real skin in the game - Callout MC — lock in your target entry cap - Followers — filter by caller reach - Token Age — catch fresh launches or proven runners - Callout Length — cut out one-word spam / Callers → Feed → Filter」（https://x.com/gmgnai/status/2135583251033169995）。\n配图：网页端 Callers 页，顶部标签 Leaderboard / Following 12 / Feed，右上角筛选图标；筛选面板含 Activity（Trades / Callout）、RWA Token Trades（Show / Hide）、Minimum trade amount、Token market cap，以及新增区域「NEW · 5 FILTERS」：Holding Amount、Callout MC、Followers（Min / Max）、Token Age（Min / Max，单位 m）、Callout Length（Min，单位字），按钮 Apply。\n前端对照：12-19 已收录的网页前端构建条目记录过喊单筛选新增「粉丝数」「代币创建时间」、移除「喊单者持仓 ≥」；当前网页前端 i18n（i18n-callout）已有「持仓金额」「喊单市值」「粉丝数」「代币创建时间」「喊单字数」等文案，且本次网页构建与上次扫描相同（build id v97aVBYoTnSFhFVHVo5Mm），说明这些筛选项此前已在前端代码中，本次是官方首次公开宣布上线。\n评论区：用户问「So I should update my app?」，官方未回复；另有用户在该帖下问 Ink 链，官方回复「soon」（模糊暗示）。\n【已有】\n• 喊单（Callers）Feed 支持 5 个筛选：持仓金额（Holding Amount）、喊单市值（Callout MC）、粉丝数（Followers）、代币创建时间（Token Age）、喊单字数（Callout Length）\n• 入口：Callers → Feed → Filter，设置后点 Apply\n• 持仓金额、粉丝数、代币创建时间、喊单市值等支持区间（Min / Max）设置\n• 与既有筛选项（Activity、RWA Token Trades、Minimum trade amount、Token market cap）并列\n【在推】\n• 过滤「零持仓喊单」和一句话刷屏，让用户只看到有真实持仓、有分析内容的喊单\n• 按喊单市值和代币创建时间锁定目标入场市值、抓新盘或已验证的币\n【要做】\n• 官方配图为网页端，App 是否同步、是否需要更新 App 官方未说明\n• 各筛选项默认值和单位细节（如持仓金额按什么计价）官方未说明",
+  "source_url": "https://x.com/gmgnai/status/2135583251033169995",
+  "source_label": "X @gmgnai",
+  "related_urls": [],
+  "collected_at": "2026-12-23T15:08:10+08:00"
+}

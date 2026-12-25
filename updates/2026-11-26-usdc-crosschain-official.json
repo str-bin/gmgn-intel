@@ -1,0 +1,16 @@
+{
+  "id": "2026-11-26-usdc-crosschain-official",
+  "date": "2026-11-26",
+  "datetime": "2026-11-26T21:05:22+08:00",
+  "category": "功能",
+  "title": "官方宣布 App 跨链 USDC 交易正式上线：一笔余额买多链，官方给出 8 条支持链与 <1 秒成交",
+  "summary": "2026-11-26 20:00 Asia/Shanghai，@gmgnapp001 发演示视频并写「One USDC balance. <1 second fills. Trade tokens across multiple chains。」21:05 官方 @gmgnai 引用该帖正式宣布：「Your USDC goes where the trade is. / Cross-chain trading with USDC, now on the GMGN app。」21:22 官方回复用户「支持的链是哪些」：Solana、BSC、Base、Ethereum、HyperEVM、Avalanche、Robinhood、Elysium。演示是 iOS App：Wallet 1 显示统一 USDC 余额，先用 10 USDC 买 Base 上的 $Bough，余额从 53.68 减到 43.68，再连续用同一余额在 Solana 上买 $CHILLGUY、$Fartcoin，画面打出「<1s fills」，结尾是「Deposit USDC Start Trading Today」。没有展示手续费、Gas 或手动桥接步骤。相对 10-31 @gmgnapp001 回复确认「一笔 USDC 买多链已 live」、当时【要做】里仍缺正式产品公告与适用链清单，本次是官方号正式发文，并首次给出支持链与 <1 秒成交口径。\n【已有】\n• App 内用单一 USDC 余额跨链买代币（官方号正式宣布上线）\n• 官方演示统一余额可在 Base / Solana 连续下单，宣传成交 <1 秒\n• 官方公布支持链：Solana、BSC、Base、Ethereum、HyperEVM、Avalanche、Robinhood、Elysium\n【在推】\n• 用 USDC 作为统一入金/交易余额，省去各链分别备本币和 Gas、交易中途再桥接\n• 把 HyperEVM / Avalanche / Robinhood / Elysium 一并纳入这条 App 买入路径（Elysium 在 CLI/Agent API 仍是只读，尚未宣布交易接口）\n【要做】\n• 网页端是否同步：有用户追问「网页端不行是吗」，官方只说「GMGN app可以直接使用」，未确认 Web\n• 费率、失败退款、额度与风控细则仍未公布；名单未包含 Monad / Tron / Arc（llms.txt 仍写 6 条主链）",
+  "source_url": "https://x.com/gmgnai/status/2125938966239346837",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://x.com/gmgnapp001/status/2125922528573231542",
+    "https://x.com/gmgnai/status/2125943158785855807",
+    "https://x.com/gmgnapp001/status/2125932966912405778"
+  ],
+  "collected_at": "2026-11-27T09:13:11+08:00"
+}

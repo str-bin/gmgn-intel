@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-21-batch-rename-official-live",
+  "date": "2026-12-21",
+  "datetime": "2026-12-21T15:19:42+08:00",
+  "category": "功能",
+  "title": "官方宣布批量备注（Batch Rename）已在 Holders & Top Traders 上线：自定义备注模版自动带排名，一键批量备注最多 TOP 20，可编辑预览，自动跳过已备注地址（承接 12-19 前端发现的跟进 / 官方确认）",
+  "summary": "官方 @gmgnai 于 2026-12-21 15:19:42 Asia/Shanghai 发帖：「Now on GMGN — Batch Rename is live under Holders & Top Traders」。该帖发布于上一轮扫描（2026-12-21 15:06:14）之后。12-19 时间线条目只把「批量备注」作为网页前端代码 / 文案发现记录，并写明「是否已对用户开放、适用端和上线时间官方未说明」；本次官方公告确认该功能已正式上线，因此作为 12-19 条目的跟进 / 确认收录（与 10-31「App 一笔 USDC 买多链代币已正式可用（官方确认 live）」同类）。2026-12-22 上午扫描当时把它判为已收录功能的公告、未计为新增，经复核改为计入本次新增。\n官方原文要点：\n• 开头：「Still renaming top wallets one by one after spotting a runner?」「Tagging 20 top addresses manually takes 60+ clicks. By the time you're done, the next play is already gone.」\n• 「Custom rename template with auto-ranking」\n• 「Batch tag up to TOP 20 wallets in 1 click (editable preview)」\n• 「Auto-skip already renamed wallets — your existing alpha list stays untouched」\n• 「Turn every runner's top wallets into your personal alpha list in 1 seconds.」\n配图：代币页 Holders & Top Traders 标签旁有「Batch Rename」按钮（「1-Click Batch Rename」）；弹窗标题「Batch Rename」，含「Rename Template」（示例 MISANTHROPIC_Holding_TOP）、「Rename Range (Max TOP 20)」（示例 TOP: 10）、勾选项「Skip already renamed addresses」，预览表列为 Rank / Address / Current / Preview (Editable)，按排名 1–10 列出，底部「Submit」；配图底部文案「Custom template · Up to TOP 20 · Skip already renamed」。\n与 12-19 前端文案对应：中文界面为「批量备注」，「备注模版」「备注范围（最多TOP {max}）」「跳过已有备注地址」，预览表「排名 / 已有备注 / 备注预览（可单独修改）」，提交前显示「将提交 {submitCount} 条备注，跳过 {skipCount} 条已有备注」，成功后「已成功备注 {count} 个钱包地址」。\n社区回复：有用户称「auto-skipping wallets I've already labeled is the real W」；有用户希望 App 也有（「I hope so in app version」）；有用户建议以后加一个选项，自动跳过 GMGN 默认打了标签的钱包（如 KOL 等）。\n【已有】\n• 批量备注入口在代币页「Holders & Top Traders」下（官方确认已上线）\n• 自定义备注模版，自动带排名（配图示例：代币名_Holding_TOP）\n• 一键批量备注排名靠前的钱包，最多 TOP 20（范围可选 TOP N）\n• 备注预览可逐条单独修改\n• 可跳过已有备注的地址，保留用户已有备注\n• 提交前显示将提交 / 跳过条数（前端文案），可移除单行\n【在推】\n• 把热门币（runner）的头部持仓 / 交易钱包快速变成自己的「alpha list」，减少逐个备注的点击（官方称手动备注 20 个地址需要 60+ 次点击）\n• 钱包标注与地址追踪效率\n【要做】\n• 官方公告未说明是否支持 App（有用户在评论区询问 App 版）\n• 确切上线时间、支持哪些链、模版可用的变量，官方未说明\n• 12-19 前端发现时的其余待确认项（适用端）仍待官方说明",
+  "source_url": "https://x.com/gmgnai/status/2134911676029837552",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://gmgn.ai/portfolio",
+    "https://pbs.twimg.com/media/HaC6wc1a0AAHwK0.jpg"
+  ],
+  "collected_at": "2026-12-22T09:38:24+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2026-11-27-anti-mev-upgrade",
+  "date": "2026-11-27",
+  "datetime": "2026-11-27T17:26:55+08:00",
+  "category": "功能",
+  "title": "官方宣布 Anti-MEV 升级：开启后三明治攻击损失 100% 赔付，并公布被夹率为行业平均的 0.88 倍",
+  "summary": "2026-11-27 17:26 Asia/Shanghai，官方 @gmgnai 发文「GMGN Anti-MEV just got an upgrade」：开启 Anti-MEV 后，若仍被三明治攻击，损失 100% 覆盖，联系客服即可理赔；并称按链上数据，GMGN 交易者被夹频率仅为行业平均的 0.88 倍。推文指引开启路径为：交易设置 → Anti-MEV → Reduced。配图标题为「Anti-MEV Upgraded / Sandwich Losses 100% Covered」，左侧战壕设置弹出 Sec. 项，标注「Losses 100% Covered」，说明为「Secure: slower landing. Sandwich attack losses 100% covered, contact support to claim。」右侧对比图写「GMGN traders get sandwiched less」，来源 sandwiched.me（Solana）：Terminal 4.9×、Axiom 2.4×、GMGN 0.88×（行业均值 1.0×）。17:45 官方回复用户关于 secure mode 上链是否变慢的提问：「The core principle is to skip malicious nodes, which will not affect the transaction speed too much。」Anti-MEV 原已在交易能力清单中，本次是官方正式宣布升级，并新增赔付承诺、公开被夹率对比，以及 Reduced / Secure 档位说明。\n【已有】\n• Anti-MEV 升级：开启后若被三明治攻击，损失 100% 覆盖，联系客服理赔\n• 官方给出开启路径：交易设置 → Anti-MEV → Reduced\n• 官方配图在战壕设置展示 Sec.（Secure: slower landing），并标注 Losses 100% Covered\n• 官方引用 sandwiched.me（Solana）对比：GMGN 被夹率 0.88× 行业均值，Terminal 4.9×、Axiom 2.4×\n【在推】\n• 用 100% 赔付和公开被夹率数据，提高用户打开 Anti-MEV（尤其是 Secure/Reduced 档）的意愿\n• 通过跳过恶意节点来降低被夹，同时官方称对成交速度影响不大\n【要做】\n• 赔付细则尚未公布：适用链/端、时效、审核标准、是否仅限 Reduced/Secure 档\n• 配图写 Secure 会较慢上链，官方回复称「影响不大」——需观察跟单等场景的实际延迟\n• 未说明 Web / App / 战壕是否同一套设置，以及 Off / Reduced / Secure 等档位如何对应",
+  "source_url": "https://x.com/gmgnai/status/2126246381883170867",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://x.com/gmgnai/status/2126251161640673583"
+  ],
+  "collected_at": "2026-11-28T09:08:35+08:00"
+}

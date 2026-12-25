@@ -1,0 +1,16 @@
+{
+  "id": "feat-2026-11-13-cli-1.7.2-elysium-readonly",
+  "date": "2026-11-13",
+  "datetime": "2026-11-13T17:42:14+08:00",
+  "category": "功能",
+  "title": "gmgn-cli / Skills 1.7.2：Agent 只读接口支持 Elysium 链",
+  "summary": "相对 2026-10-29 Agent API / gmgn-cli 1.7.1（10 条链，Avalanche 已含交易）以及 2026-11-09 Web/App 上 Elysium 交易已 live：2026-11-13 17:42 Asia/Shanghai，官方仓库发布 gmgn-cli / Skills 1.7.2（npm 于 17:45 更新），合并 PR #265。服务端只读接口已提供 elysium（Kinetiq 的 HyperEVM L2，chainId 99901，原生代币 HYPE）。CLI/Skills 的只读命令现可查询 Elysium 代币、行情、持仓、追踪、Gas 与市场信号；swap / 限价单 / cooking 仍会拒绝并提示该链只读。同版本把 avalanche / elysium 补进部分自带链名单的 Skills（holder-analysis / wallet-analysis / wallet-review）。社区讨论 #266 当天反馈「elysium chain not supported」，随后发版覆盖只读侧。\n【已有】\n• Agent API / gmgn-cli 1.7.2 只读支持 Elysium：token / market / portfolio / track / gas-price / market signal / callout\n• 只读支持链现为 11 条：sol / bsc / base / eth / arbitrum / hyperevm / robinhood / arc / stable / avalanche / elysium\n• market trenches 默认平台表新增 elysium 行（服务端 76 个默认，含 montra / eleos 等发射台）\n• gmgn-holder-analysis / gmgn-wallet-analysis / gmgn-wallet-review 的链名单同时补上 avalanche 与 elysium\n【在推】\n• Elysium 的 swap / 限价单 / cooking / token-buy 仍未开放（服务端交易侧也不支持）；CLI 会明确提示该链只读\n【要做】\n• 观察是否补交易侧支持与官方 Announcements；gmgn-heat-rank 尚未纳入 elysium（需重新校准）",
+  "source_url": "https://github.com/GMGNAI/gmgn-skills/commit/9daa9d64ad560bac8ea52c1112831a786cbfe8a0",
+  "source_label": "GitHub GMGNAI/gmgn-skills + npm gmgn-cli 1.7.2",
+  "related_urls": [
+    "https://github.com/GMGNAI/gmgn-skills/pull/265",
+    "https://www.npmjs.com/package/gmgn-cli",
+    "https://github.com/GMGNAI/gmgn-skills/discussions/266"
+  ],
+  "collected_at": "2026-11-14T15:46:56+08:00"
+}

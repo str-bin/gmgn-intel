@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-24-kline-markers-callout-filter-holdings-followers",
+  "date": "2026-12-24",
+  "datetime": "2026-12-24T12:27:09+08:00",
+  "category": "功能",
+  "title": "官方 @gmgnai 宣传 K 线喊单标记新增「Callout Filter」：在 Display → Markers 按喊单持仓（$）和喊单粉丝数设置区间，过滤 $0 持仓、低粉丝的垃圾喊单标记",
+  "summary": "2026-12-24 12:27:09 Asia/Shanghai 官方 @gmgnai 引用自家 Callout Radar 宣传帖：「🧹 $0 holdings, 5 followers — why are they still on your chart? Filter spam callouts on GMGN by min holdings & followers (Display → Markers).」\n配图标注「NEW · K-LINE MARKERS」，标题「Filter Out Spam Callouts. Only real signals on your chart.」，说明「Clear K-line noise by filtering callers on real skin in the game and audience size」：\n• Callout Holdings ($)：Cut zero-skin-in-the-game shillers（按喊单者持仓金额过滤）\n• Callout Followers：Block burner & low-follower spam（按喊单者粉丝数过滤小号/低粉刷屏）\n• Cleaner K-Line：Spot high-conviction entries fast\n路径：Display → Markers → Callout Filter；截图中 Display 菜单的 Markers 面板里有「Callout Holdings ($)」「Callout Followers」两组区间输入（最小值 to 最大值），并标「CALLOUT FILTER」。\n前端早已有对应文案 mark_filter_callout_holding「喊单持仓 ($)」、mark_filter_callout_followers「喊单粉丝数」（12-19 上午的前端快照已存在），此前各轮未单独收录；本次为官方首次以「NEW」宣传该 K 线标记过滤。\n同日 12:20:26 @gmgnai 的 Callout Radar 宣传帖（All-in-One Callout Feed：GMGN / FOMO / PUMP / Axiom + 14 chains；Live Stacking (Conviction)；Chart Callout History）为已有功能的宣传，不另计。\n【已有】\n• K 线喊单标记可按喊单持仓金额（$）和喊单粉丝数设置区间过滤\n• 入口：图表 Display → Markers → Callout Filter\n【在推】\n• 清理 K 线上 $0 持仓、低粉丝小号的垃圾喊单标记，让真正有持仓、有影响力的喊单更容易被看到\n【要做】\n• 适用端（Web / App）、默认是否开启、与喊单 Feed 的 5 个筛选是否共用设置，官方未说明",
+  "source_url": "https://x.com/gmgnai/status/2135955412990238958",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://x.com/gmgnai/status/2135953724434497726",
+    "https://pbs.twimg.com/media/HaRwHaca0AAmuhq.jpg"
+  ],
+  "collected_at": "2026-12-24T15:10:21+08:00"
+}

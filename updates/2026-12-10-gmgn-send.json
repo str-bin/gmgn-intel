@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-10-gmgn-send",
+  "date": "2026-12-10",
+  "datetime": "2026-12-10T20:03:57+08:00",
+  "category": "功能",
+  "title": "官方宣布 GMGN Send 上线：在对方个人主页直接按用户名转账，每笔可附留言",
+  "summary": "2026-12-10 20:03 Asia/Shanghai（晚于当日 15:12 扫描），@gmgnapp001 发文：「GMGN Send is live. Send to any username, straight from their profile. Every send can carry a note. Say gm, say thanks, say anything.」并附约 29 秒演示视频。\n视频内容：开头「Introducing Send」；用户主页（示例 yukaz @0xyukaz）在 Follow 旁新增一个纸飞机按钮；点开后是转账面板，显示收款人 yukaz @0xyukaz，金额下方可选 USDC，来源钱包为 GO Wallet，可用 10% / 25% / 50% / Max 快捷比例；确认页可「Add a note for @0xyukaz (optional)」，示例留言「talk is cheap, send you 100U」（上限 200 字），列出 Amount 100 USDC、To、From GO Wallet；随后显示「Sending 100 USDC」进度；收款方锁屏收到通知「@0xSunNFT sent you 100 USDC · Note: talk is cheap, send you 100U」等；结尾「GMGN Send」和「Send your frens in …」配 App Store / Google Play 下载与二维码。字幕包括 Send right from their / Every send can carry a n… / They'll know it came from you。\n@gmgnai 20:42 转发该帖。Haze 20:16 引用：「留下你在GMGN APP里的@用户名，我随机转点猪脚饭的钱给你。😆测试测试新功能。」之后陆续回复转账截图，21:16 说「都转完啦。今天休息，别留言啦，大家。今天测试的够够的了。」说明按 App 内 @用户名转账已可实际使用。\n【已有】\n• GMGN Send 已上线：在 GMGN App 用户个人主页直接给该用户名转账，不用复制钱包地址\n• 每笔转账可附可选留言（演示中上限 200 字），收款方通知里能看到是谁发的和留言内容\n• 演示金额以 USDC 计，从 GO Wallet 发出，支持 10% / 25% / 50% / Max 快捷比例\n• 演示界面为 App，结尾引导下载 App Store / Google Play\n【在推】\n• 用「按用户名转账 + 留言」把打赏、请客、社区互动做进 App，强化社交属性（配合喊单、战队、主播频道方向）\n【要做】\n• 网页端是否同步、支持哪些链和币种、手续费与限额，官方未说明\n• 收款方在 App 内的到账记录与留言展示位置未说明",
+  "source_url": "https://x.com/gmgnapp001/status/2130996940624293989",
+  "source_label": "X @gmgnapp001",
+  "related_urls": [
+    "https://x.com/haze0x/status/2131000024310186234",
+    "https://x.com/gmgnai/status/2131006741366317304",
+    "https://x.com/haze0x/status/2131015125599752626"
+  ],
+  "collected_at": "2026-12-11T09:09:32+08:00"
+}

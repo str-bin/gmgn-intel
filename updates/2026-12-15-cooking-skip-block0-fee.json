@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-15-cooking-skip-block0-fee",
+  "date": "2026-12-15",
+  "datetime": "2026-12-15T15:59:44+08:00",
+  "category": "功能",
+  "title": "官方宣布 GMGN Cooking 支持跳过 Block-0 费用：在 Pumpfun 发币时可开启「Skip Block-0 fee」，并选择 Same-block swap 或 Direct transfer",
+  "summary": "2026-12-15 15:59:44 Asia/Shanghai（晚于当日 15:04:11 扫描），官方 @gmgnai 发文「⚡️ GMGN Update - Skip Block-0 Fee」：GMGN Cooking now lets you skip the Block-0 fee when you create a memecoin on Pumpfun. Simply enable “Skip Block-0 fee” before launch and choose between Same-block swap and Direct transfer.\n配图标题「Skip Block-0 Fee」，副标题「The creator buys the full bundle allocation in the launch transaction.」。左侧是 Cooking 发币设置：Presets（SOL / Fee Split / Mayhem）、开关行（0B+0S、Auto-sell(0)、Send Supply），下方「Bundle/Sniper Configuration」（Bundle (0/3)、Manual / Random、Group 1–6）；其中「Skip Block-0 fee」开关已打开，下面是「Same-block swap」「Direct transfer」两个选项，再下方列出 Creator（Dev Wallet）与 Wallet 01 / Wallet 02 及各自 SOL 金额。右侧说明两种方式：Same-block swap——Creator 先 Sell，经兑换后 Buy，由 Wallet 01 / Wallet 02 买入，标「SAME BLOCK」；Direct transfer——Creator 直接 Send tokens 给 Wallet 01 / Wallet 02。\n评论区部分用户不满（认为这是在帮开发者隐藏/规避捆绑买入的痕迹），也有「all of these will show on bubblemaps」等说法；官方在帖下没有补充回复。\n【已有】\n• GMGN Cooking 在 Pumpfun 创建 meme 币时，可跳过 Block-0 费用\n• 发币前开启「Skip Block-0 fee」，可选 Same-block swap（创建者卖出、捆绑钱包在同一区块买入）或 Direct transfer（创建者直接把代币转给捆绑钱包）\n• 配图说明：创建者在发币交易中买入全部捆绑份额（creator buys the full bundle allocation in the launch transaction）；入口在 Cooking 的 Bundle/Sniper Configuration 区域\n【在推】\n• 降低 Pumpfun 发币方的发币/捆绑成本，把 Cooking 做成更顺手的开发者发币工具\n【要做】\n• 是否支持 Pumpfun 以外的发射台、具体省多少费用、App/网页端覆盖范围，官方未说明\n• 两种模式对链上痕迹/捆绑检测展示的影响，官方未说明",
+  "source_url": "https://x.com/gmgnai/status/2132747420136309110",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://pbs.twimg.com/media/HZkKFfqaEAAAv69.jpg"
+  ],
+  "collected_at": "2026-12-16T09:10:38+08:00"
+}

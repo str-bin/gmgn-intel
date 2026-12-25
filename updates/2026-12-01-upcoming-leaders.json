@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-01-upcoming-leaders",
+  "date": "2026-12-01",
+  "datetime": "2026-12-01T11:53:54+08:00",
+  "category": "功能",
+  "title": "官方宣布 Upcoming Leaders 上线：实时显示即将出块的 Solana block leader 三明治攻击风险评分，可在设置中开关",
+  "summary": "2026-12-01 11:53 Asia/Shanghai，官方 @gmgnai 发文「Turn On Upcoming Leaders」：对即将出块的 Solana block leader 给出实时三明治攻击风险评分，红色代表高被夹概率；并注明仅供参考、不保证准确。试用链接指向 gmgn.ai。官方配图是市价买卖面板：在余额/已买金额旁弹出即将出块的 leader 截断地址（如 2m1A…oAAb）、倒计时（In about 2 s）以及风险文案「Medium sandwich risk」（橙黄色）。15:02 有用户反馈「新更新后市价买卖看起来难看，旧版更好买更好卖」，官方回复「You can choose to enable or disable it yourself」，并配出设置项截图：Upcoming Leaders 带说明图标，右侧 On/Off 开关（截图为 On）。这是已上线的事前被夹风险提示，与 11 月 27 日 Anti-MEV 升级的事后 100% 赔付互补。\n【已有】\n• Upcoming Leaders 已上线：对即将出块的 Solana block leader 给出实时三明治攻击风险评分\n• 在市价买卖面板展示即将出块的 leader 标识、大约倒计时（如 In about 2 s）和风险等级（配图为 Medium sandwich risk；官方称红色代表高被夹概率）\n• 设置里有 Upcoming Leaders 开关，可自行开启或关闭\n• 官方标明仅供参考，不保证准确；试用入口为 gmgn.ai\n【在推】\n• 用即将出块节点的被夹风险提示，帮助用户在下单前避开高风险出块时段\n• 把风险提示直接放在市价买卖面板上，交易时一眼可见；不想看也可关掉\n【要做】\n• 风险分档规则（低/中/高或颜色对应）和评分算法尚未公布\n• 是否覆盖 App / Telegram / CLI 未说明，官方只给了网页试用链接\n• 未说明是否与 Anti-MEV Reduced/Secure 档联动（例如高风险时自动改路由或切档）\n• 准确性官方明确不保证，实盘有效性还需观察",
+  "source_url": "https://x.com/gmgnai/status/2127612126240158005",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://x.com/gmgnai/status/2127659556864221281"
+  ],
+  "collected_at": "2026-12-01T15:28:00+08:00"
+}

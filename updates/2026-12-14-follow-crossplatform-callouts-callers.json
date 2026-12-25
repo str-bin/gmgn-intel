@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-14-follow-crossplatform-callouts-callers",
+ "date": "2026-12-14",
+ "datetime": "2026-12-14T20:30:30+08:00",
+ "category": "功能",
+ "title": "官方宣布跨平台关注喊单：可关注 FOMO / Pump / Axiom 上的喊单人，并追踪其交易（喊了什么、是否买入、赚了多少）",
+ "summary": "2026-12-14 20:30:30 Asia/Shanghai（晚于当日 15:04 扫描），官方 @gmgnai 发文「Follow Callouts Across Every Platform, and Track the Callers」：GMGN now lets you follow callers on FOMO / Pump / Axiom and track their trades: what they called, whether they bought, and how much they made.\n配图标题「Follow Every Callout」：左侧是追踪流面板，顶部有 Following 101 / Following 105 / Feed 标签和 Trades / Callout 切换；流里按喊单人展示其来源平台（如 lastunknown 带 X 来源图标、Butronmrxpump 带 Pump 图标）、喊单时间、买入/持仓金额与市值、喊单原文；面板底部写「GMGN / FOMO / PUMP / Axiom, all in one feed」。右侧是喊单人主页（xet_X），右上有 Follow 和 Share 按钮；页面展示 7D RPnL +9.07% / +$3,939.09、胜率 51.91%、12 月盈亏日历，以及 Analysis 栏（7D 盈亏、未实现盈亏、平均持仓时长、7D 成本、平均成本、7D 平均卖出额、余额、持仓分布），下方有持仓列表。\n相对 10-27 的 Callout Dashboard / Callout Radar（聚合 GMGN/FOMO/PUMP 喊单），本次新增了 Axiom 来源、对喊单人本身的关注，以及把喊单与喊单人真实交易/盈亏对照起来看。\n评论区用户关注点：「whether they actually bought 是唯一重要的过滤条件」「喊了不买最没意思」；官方在该帖下没有补充回复。\n【已有】\n• 可关注 FOMO / Pump / Axiom 上的喊单人（Follow callers）\n• 追踪喊单人的交易：喊了什么、是否买入、赚了多少\n• GMGN / FOMO / PUMP / Axiom 喊单汇总到一个 Feed；Following / Feed 标签，Trades / Callout 切换\n• 喊单人主页：Follow / Share、7D 已实现盈亏与胜率、盈亏日历、持仓分析与持仓列表\n【在推】\n• 把跨平台喊单情报做成「关注喊单人 → 核对喊单与真实买卖/盈亏」的社交跟单入口，识别「喊了不买」的喊单人\n【要做】\n• 入口位置（网页 / App / TG）、关注后是否有推送提醒、Axiom 喊单的覆盖范围，官方未说明\n• 与既有 Callout Dashboard / Callout Radar、KOL 自动标注的关系未说明",
+ "source_url": "https://x.com/gmgnai/status/2132453172849639740",
+ "source_label": "X @gmgnai",
+ "related_urls": [
+  "https://pbs.twimg.com/media/HZf-1NebEAAxEXF.jpg",
+  "https://x.com/gmgnai/status/2114915062511173650"
+ ],
+ "collected_at": "2026-12-15T09:08:35+08:00"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "2026-11-19-proxima-bundle-detection",
+  "date": "2026-11-19",
+  "datetime": "2026-11-19T01:31:48+08:00",
+  "category": "功能",
+  "title": "GMGN Update：Proxima 捆绑检测（Proxima Bundle Detection）上线",
+  "summary": "2026-11-19 01:31 Asia/Shanghai，@gmgnai 发布「⚡️ GMGN Update - Proxima Bundle Detection」：独家链上检测（only on GMGN），可在毫秒级识别用 Proxima 工具捆绑（bundle）的钱包与交易，并实时打标；附「Try now」指向 gmgn.ai。配图显示：代币详情页右侧 Trades 列表中，被识别的交易者地址旁出现红色骰子图标，悬浮提示「Proxima bundle」。\n【已有】\n• Proxima Bundle Detection：毫秒级识别通过 Proxima 工具捆绑的钱包与交易，并实时标记\n• 标记直接展示在代币页 Trades 列表的交易者地址旁（红色骰子图标 + 「Proxima bundle」提示）\n• 原有 Bundle % / 关联钱包分析（基线已有），本次细化到具体捆绑工具来源\n【在推】\n• 官方以「Exclusive / only on GMGN」强调独家链上检测能力\n【要做】\n• 观察是否扩展到其它捆绑工具，及是否进入筛选器 / 安全评分 / CLI 与 AI 接口（官方未说明）",
+  "source_url": "https://x.com/gmgnai/status/2123106912762052636",
+  "source_label": "X @gmgnai",
+  "collected_at": "2026-11-19T09:09:51+08:00"
+}

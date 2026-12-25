@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-02-perpetual-velio-live",
+  "date": "2026-12-02",
+  "datetime": "2026-12-02T22:28:50+08:00",
+  "category": "功能",
+  "title": "官方宣布网页永续合约上线：Futures（Powered by Velio），支持加密与美股/RWA，BTC 最高 40x",
+  "summary": "2026-12-02 22:28 Asia/Shanghai，官方 @gmgnai 发文「GMGN x @velio_xyz」，宣传领取 50 USDT 合约体验金（加密或 AI 股票均可），持续交易有机会抽 iPhone Duo，活动链接指向 https://gmgn.ai/campaign/vt-2611?channel=banner&chain=bsc。官方随后回复指向两个 Telegram 社群：英文 t.me/gmgndex（GMGN Perp Degens）、中文 t.me/gmgndexcn（GMGN Perp DEX 体验官），社群简介均写「GMGN PREP/Perp DEX」并给出 https://gmgn.ai/perpetual。这是官方号首次就永续合约发声（11-20 仅 @haze0x 宣布 Velio 为合作伙伴，当时尚未宣布接入终端）。\n实地核验：光打开 https://gmgn.ai/perpetual 会 404 并回退到 BSC 战壕；全局导航「Perpetual 40x」进入 https://gmgn.ai/perpetual/BTC.PERP_USDC ，这是 GMGN 网页内的原生合约交易界面（图表、订单簿、最近成交、开多/开空、市价/限价/高级、全仓、默认 5x 杠杆、数量/保证金、只减仓、止盈止损、持仓/委托/历史、资金费、体验金、Whale Insights），页面标注「Futures (Powered by Velio)」，交易留在 gmgn.ai，不是跳转到 Velio 站点。市场分 Crypto 与 RWA（商品/股票）：例如 BTC/USDC 40x、ETH/USDC 25x、SOL/USDC 20x、BNB/USDC 10x、AAVE/USDC 10x，以及 GOLD、QQQ、NVDA（约 20x）等。未登录状态可看盘，下单需连钱包。活动页标题「Go Long or Short / Get 50 USDC to Try Futures / Trade to Win iPhone DUO」，活动期 2026-11-24 00:00 至 2026-12-09 20:00（UTC+8）；体验金与 MEME 交易量门槛、每日抽奖规则写在活动页。评论区有用户反馈「活动火爆，领不到」。\n【已有】\n• GMGN 网页已上线永续合约：在站内原生开多/开空，标注 Futures (Powered by Velio)\n• 导航入口为「Perpetual 40x」，有效地址形如 gmgn.ai/perpetual/BTC.PERP_USDC（光打开 /perpetual 会 404）\n• 界面含图表、订单簿、开多开空、市价/限价、杠杆、止盈止损、持仓与资金费、体验金、Whale Insights\n• 市场覆盖加密（BTC 最高 40x 等）和 RWA/股票（如 NVDA、QQQ、GOLD）\n• 官方同步上线体验金与 iPhone Duo 抽奖活动（活动页 gmgn.ai/campaign/vt-2611）\n【在推】\n• 把永续/合约做成 GMGN 站内能力，并由官方号第一次公开发活动与社群\n• 用体验金和奖品引导用户开合约户、做合约交易量\n• 同时做加密和 AI 股票/RWA 合约\n【要做】\n• App / Telegram / CLI / Agent API 是否同步未说明，目前只确认网页\n• 光访问 /perpetual 会 404，需带具体交易对路径\n• 页面展示两档费率（Taker 0.045%/Maker 0.015% 与 Taker 0.09%/Maker 0.03%），分档规则未核清\n• 限制地区不可用，细则指向 Velio 用户条款\n• 活动部分用户领取失败；活动 12-09 20:00（UTC+8）结束\n• 清算/托管/风控均标注 Powered by Velio，与 GMGN 现货自建路由的边界还需观察",
+  "source_url": "https://x.com/gmgnai/status/2128134298398326892",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://x.com/gmgnai/status/2128134426194591855",
+    "https://gmgn.ai/campaign/vt-2611?channel=banner&chain=bsc",
+    "https://gmgn.ai/perpetual/BTC.PERP_USDC",
+    "https://t.me/gmgndex",
+    "https://t.me/gmgndexcn",
+    "https://x.com/haze0x/status/2123736319545454909"
+  ],
+  "collected_at": "2026-12-03T09:14:17+08:00"
+}

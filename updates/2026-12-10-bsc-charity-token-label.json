@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-10-bsc-charity-token-label",
+  "date": "2026-12-10",
+  "datetime": "2026-12-10T20:25:31+08:00",
+  "category": "功能",
+  "title": "官方宣布 BSC 公益代币标签：代币税流向 Binance Charity 或 Giggle Academy 的代币，GMGN 会打上标签",
+  "summary": "2026-12-10 20:24 Asia/Shanghai @gmgnai 首发（标题误写为「Toke Tax, For Good」），20:25 编辑为「Token Tax, For Good」：On BSC charity tokens, the token's own tax goes to the official Binance Charity address or to Giggle Academy for free children's education. GMGN labels these tokens so you can spot them. 链接指向 gmgn.ai/?chain=bsc。\n配图「GMGN // CHARITY TOKENS」「Token Tax, For Good — on BSC charity tokens, token tax goes to charity」，展示两类代币卡片，税项显示 Tax 3%：\n• Binance Charity Token：Tax revenue is donated to the official Binance Charity address to support global charitable causes.\n• Giggle Charity Token：Tax revenue goes to Giggle Academy for free children's education.\n评论区有用户提到漏了 giggle-mascot，官方未回复。\n【已有】\n• GMGN 会给 BSC 上的公益代币打标签：代币自身的交易税流向 Binance Charity 官方地址，或流向 Giggle Academy（免费儿童教育）\n• 标签配说明文案，区分 Binance Charity Token 与 Giggle Charity Token 两种去向\n【在推】\n• 用代币税去向标签帮用户识别「税用在哪」，延续 BSC Token Tax、同名/仿冒代币提示等风险与属性识别能力\n【要做】\n• 标签出现在哪些页面（战壕卡片、代币详情）、是否支持筛选公益代币、是否覆盖 BSC 以外的链，官方未说明",
+  "source_url": "https://x.com/gmgnai/status/2131002366841504004",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://x.com/gmgnai/status/2131002138285527191",
+    "https://gmgn.ai/?chain=bsc"
+  ],
+  "collected_at": "2026-12-11T09:09:32+08:00"
+}

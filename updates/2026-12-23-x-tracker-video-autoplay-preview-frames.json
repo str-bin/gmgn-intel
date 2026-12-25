@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-23-x-tracker-video-autoplay-preview-frames",
+  "date": "2026-12-23",
+  "datetime": "2026-12-23T14:03:37+08:00",
+  "category": "功能",
+  "title": "官方宣布 X Tracker 支持视频自动播放和点击预览帧：推文视频在信息流内直接播放，点帧条可跳到关键画面",
+  "summary": "2026-12-23 14:03:37 Asia/Shanghai（晚于当日 09:08:49 扫描），官方 @gmgnai 发文（配图「X TRACKER VIDEO」，标「LIVE NOW」）：「Breaking news hits video first — clicking out to X costs you the entry. / GMGN X Tracker now supports: ▸ Auto-Play Videos right in your feed ▸ Click-to-Preview Frames to jump straight to key moments / Catch breaking news faster, before CT reacts. / Live now」（https://x.com/gmgnai/status/2135617302871842986）。\n配图：X Tracker 面板（Mine / Featured / Recommended 标签）内一条带视频的推文，视频下方显示进度 1:13 / 2:54、倍速 1x、音量和全屏按钮，视频下方有一排预览帧缩略图，标注「Auto-Play」；右侧放大展示帧条，提示「Click any frame to preview」。\n前端对照：网页前端多语言文案此前已有「开启自动播放 / Enable auto-play：开启后，社媒视频预览会静音自动播放；关闭后不自动播放，点击播放时带声音」设置项；本次网页构建与上次扫描相同（build id v97aVBYoTnSFhFVHVo5Mm）。时间线和基线此前未收录 X Tracker 视频自动播放 / 预览帧。\n评论区只有用户互动（如「预览栏」），官方无补充。\n【已有】\n• X Tracker 信息流内视频自动播放，不必跳转到 X 观看\n• 视频下方显示预览帧条，点击任意帧可预览 / 跳到关键画面\n• 播放控件：进度、倍速 1x、音量、全屏\n【在推】\n• 突发消息往往先出现在视频里，在 GMGN 内直接看视频和关键帧，比跳去 X 更快捕捉消息\n【要做】\n• 官方未说明适用端（网页 / App）和覆盖哪些链\n• 自动播放默认开启还是关闭、是否静音，官方未说明（前端已有自动播放开关）",
+  "source_url": "https://x.com/gmgnai/status/2135617302871842986",
+  "source_label": "X @gmgnai",
+  "related_urls": [],
+  "collected_at": "2026-12-23T15:08:10+08:00"
+}

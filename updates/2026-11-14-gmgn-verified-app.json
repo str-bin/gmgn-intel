@@ -1,0 +1,16 @@
+{
+  "id": "feat-2026-11-14-gmgn-verified-app",
+  "date": "2026-11-14",
+  "datetime": "2026-11-14T16:38:39+08:00",
+  "category": "功能",
+  "title": "App 上线 GMGN Verified：官方合约打勾，搜索优先展示真合约",
+  "summary": "相对既有「同名 / 头像复用代币预警」（尤其 Robinhood）：2026-11-14 16:38 Asia/Shanghai（晚于当日 15:46 扫描），@gmgnapp001 宣布「GMGN Verified is live on the app」。同一个 ticker 可能对应几十个合约，官方合约会打勾；该标记会在代币出现的各处展示，搜索会优先排出官方合约。首批覆盖 PEPE、FARTCOIN、BONK、WIF 及另外 53 个（共 57 个）。官方强调「勾选表示官方合约，不是推荐」。@haze0x 随后确认「App已经有代币验证功能」，并追问覆盖范围；@gmgnapp001 回复可在 App 查看 Verified Token 名单。@gmgnai 转发示例：PEPE 有很多链上「表亲」，现在能分清哪条是 PEPE。\n【已有】\n• App 已上线 GMGN Verified（官方合约认证勾选）\n• 代币出现的各处展示官方勾选标记\n• 搜索优先展示官方合约\n• 首批：PEPE、FARTCOIN、BONK、WIF 及另外 53 个（共 57 个）\n• 官方口径：勾选表示官方合约，不是推荐\n【在推】\n• 覆盖名单仍为首批，后续扩量节奏未说明\n• Web 是否同步上线未说明（官方口径为 App）\n【要做】\n• 观察 Web 端是否跟上、认证规则 / 申请入口，以及名单更新频率",
+  "source_url": "https://x.com/gmgnapp001/status/2121523191965487547",
+  "source_label": "X @gmgnapp001 + @gmgnai + @haze0x",
+  "related_urls": [
+    "https://x.com/haze0x/status/2121527226265116967",
+    "https://x.com/gmgnai/status/2121535475492225102",
+    "https://x.com/gmgnapp001/status/2121535620782895429"
+  ],
+  "collected_at": "2026-11-15T09:08:57+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-02-bsc-bundle-buy",
+  "date": "2026-12-02",
+  "datetime": "2026-12-02T12:10:19+08:00",
+  "category": "功能",
+  "title": "官方宣布 BSC Bundle Buy 上线：多钱包买入打成一包一起发出，中间插不进别人的单",
+  "summary": "2026-12-02 12:10 Asia/Shanghai，官方 @gmgnai 发文「BSC Bundle Buy is Live」：支持从多个钱包一次性捆绑买入（Buy from multiple wallets in one bundle），由 GMGN 打包一起发出，中间插不进别人的单（so no one can cut in between）。试用链接指向 https://gmgn.ai/?chain=bsc。官方配图标题同为「BSC Bundle Buy is Live」，界面是战壕（Trenches）里的 Quick Trade Settings 弹窗，当前在 Buy Settings：在 Multi wallet trading 区块中新增 Bundle Buy（带说明图标），右侧有 P1 / P2 / P3 预设和 On/Off 开关（截图为 On）；其下可见 Buys value spread（配图 100%）、Buys delay（配图 0.2s）、Slippage Mode（配图 100%）。官方线程内暂无官方补充回复。多钱包交易原已在能力清单中，本次是官方宣布 BSC 上线「捆绑打包提交」，避免多笔买入之间被插队。\n【已有】\n• BSC Bundle Buy 已上线：多钱包买入打成一包一起发出，中间插不进别人的单\n• 入口在战壕 Quick Trade Settings → Buy Settings → Multi wallet trading\n• Bundle Buy 可 On/Off，并提供 P1 / P2 / P3 预设\n• 同区块还可调 Buys value spread、Buys delay（配图 0.2s）、Slippage Mode（配图 100%）\n• 官方试用入口为 gmgn.ai/?chain=bsc\n【在推】\n• 用捆绑提交保护多钱包同时买入不被插队\n• 把该能力放进战壕快捷交易设置，可开关、可走预设\n【要做】\n• Sell Settings 页签在配图中未展开，是否同样支持捆绑卖出未说明\n• 是否覆盖 App / Telegram / CLI 未说明，官方只给了网页 BSC 入口\n• P1 / P2 / P3 预设的具体含义，以及 value spread / delay / slippage 的精确规则尚未公布\n• 未说明与 Anti-MEV，或与其它链（如 Solana bundle）是否打通\n• 官方未回应评论区关于「给 bundler 提供工具」的质疑，实盘用途与风控边界还需观察",
+  "source_url": "https://x.com/gmgnai/status/2127978645843267682",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://gmgn.ai/?chain=bsc"
+  ],
+  "collected_at": "2026-12-02T15:09:57+08:00"
+}

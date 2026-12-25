@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-25-ink-chain-live",
+  "date": "2026-12-25",
+  "datetime": "2026-12-25T01:23:29+08:00",
+  "category": "功能",
+  "title": "官方 @gmgnai 宣布 GMGN 已在 Ink 链上线：可交易 Ink 上的新代币，入口 gmgn.ai/?chain=ink；网页前端同步把 USDC 钱包支持链加上 Ink，并新增 InkySwap 等 DEX 名称",
+  "summary": "2026-12-25 01:23:29 Asia/Shanghai，官方 @gmgnai 发文：「GMGN is now live on @inkonchain 🟣 / Trade new tokens on Ink / Start trading 👉🏻 https://gmgn.ai/?chain=ink」（https://x.com/gmgnai/status/2136150786631770193）。配图为 GMGN × INK，底部「NOW LIVE」。此前官方对 Ink 只回复过「Soon! Ing ink」「soon」，以及 Haze「我们在做2.0升级，所以接链有点麻烦。不过也在接了。」，均未宣布上线；12-24 19:18:34 @gmgnai 仍回复询问 Ink 的用户「soon」。本次是首次正式宣布 Ink 上线。\n网页前端对照：本次扫描 build id 由 wZyr9QOjfgJ9rUJUnf8LZ 变为 pyKq2cgHLLAycISv4slsY，构建标记由 20261224-2453-main-7b4b286b 变为 20261224-2490-main-1b77fb90，路由无增减。i18n 无新增键，仅 2 条 USDC 钱包文案改动：支持链由「SOL, BSC, ETH, Base, Robinhood」改为「SOL, BSC, ETH, Base, Robinhood, Ink」（中/英/繁等语言同步）。代码新增网络枚举 Ink，并把它和 Avalanche、Elysium 一起列入 toDexNetwork 不识别的网络集合。池子/交易所显示名新增 Calamari V4、DyorSwap V2、InkySwap V2、Squidswap V2、Tsunami V3、Velodrome，Aerodrome 计数增加。docs、llms.txt、博客未同步写明 Ink。\n评论区有用户表示 App 看不到 Ink，也有人在公告后仍询问何时接入，开放范围未获官方补充。\n【已有】\n• GMGN 已支持 Ink 链，官方称可交易 Ink 上的新代币\n• 入口：https://gmgn.ai/?chain=ink\n• 网页 USDC 钱包文案的支持链新增 Ink\n• 前端新增 Ink 相关交易所显示名，如 InkySwap V2、Squidswap V2、Tsunami V3\n【在推】\n• 把此前多次「soon / 也在接了」的 Ink 链正式接入多链 Meme 交易\n• USDC 钱包跨链交易范围扩展到 Ink\n【要做】\n• 官方未说明 App / Telegram / Agent API 是否同步支持；有用户反馈 App 看不到\n• Ink 上支持哪些发射平台、交易类型（买卖、限价、跟单）官方未逐项说明\n• docs 与 llms.txt 尚未列出 Ink",
+  "source_url": "https://x.com/gmgnai/status/2136150786631770193",
+  "source_label": "X @gmgnai",
+  "related_urls": [
+    "https://gmgn.ai/?chain=ink",
+    "https://gmgn.ai/?build=pyKq2cgHLLAycISv4slsY"
+  ],
+  "collected_at": "2026-12-25T09:12:28+08:00"
+}
